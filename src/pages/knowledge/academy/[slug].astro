@@ -1,0 +1,36 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import MapTileDiagram from '../../../components/MapTileDiagram.astro';
+import lessons from '../../../data/repositories/academy-lessons.js';
+import perks from '../../../data/repositories/perks.js';
+import killers from '../../../data/repositories/killers.js';
+import references from '../../../data/repositories/references.js';
+
+export function getStaticPaths() {
+  return lessons.map((lesson) => ({ params: { slug: lesson.slug }, props: { lesson } }));
+}
+const { lesson } = Astro.props;
+const sourceById = new Map(references.map((source) => [source.id, source]));
+const relatedPerks = (lesson.related?.perkIds || []).map((id) => perks.find((item) => item.id === id)).filter(Boolean);
+const relatedKillers = (lesson.related?.killerIds || []).map((id) => killers.find((item) => item.id === id)).filter(Boolean);
+const relatedLessons = (lesson.related?.lessonIds || []).map((id) => lessons.find((item) => item.slug === id)).filter(Boolean);
+const lessonSources = (lesson.verifiedMechanics?.sourceIds || []).map((id) => sourceById.get(id)).filter(Boolean);
+const title = `${lesson.title} | FogLog Academy`;
+---
+<SiteLayout title={title} description={lesson.summary}>
+  <main id="main-content" class="directory-page page-width academy-lesson-page">
+    <a class="knowledge-back-link" href="/knowledge/academy/">← Toàn bộ Academy</a>
+    <header class="academy-lesson-header"><div><p class="eyebrow">{lesson.section} · {lesson.level} · {lesson.role === 'both' ? 'Killer & Survivor' : lesson.role === 'killer' ? 'Killer' : 'Survivor'}</p><h1>{lesson.title}</h1><p class="page-lead">{lesson.summary}</p></div><div class="academy-lesson-version"><span>Cơ chế đối chiếu</span><strong>{lesson.verifiedMechanics.version}</strong></div></header>
+    <div class="academy-lesson-layout">
+      <article class="academy-lesson-main">
+        <section class="academy-objective"><p class="eyebrow">MỤC TIÊU HỌC</p><p>{lesson.objective}</p></section>
+        <section class="academy-verified-block"><div class="academy-content-heading"><span class="academy-status-mark" aria-hidden="true">✓</span><div><p class="eyebrow">GAME MECHANICS / VERIFIED</p><h2>Cơ chế trong game</h2></div></div><ul>{lesson.verifiedMechanics.notes.map((note) => <li>{note}</li>)}</ul><small>Đối chiếu theo patch {lesson.verifiedMechanics.version}; hướng dẫn áp dụng bên dưới là nhận định biên tập.</small></section>
+        <section class="academy-practice-block"><div class="academy-content-heading"><span class="academy-status-mark is-editorial" aria-hidden="true">↳</span><div><p class="eyebrow">EDITORIAL / IN A MATCH</p><h2>Thực hành tình huống</h2></div></div><div class="academy-scenario"><strong>{lesson.practice.scenario}</strong><ol>{lesson.practice.steps.map((step) => <li>{step}</li>)}</ol></div><div class="academy-two-angles"><div><h3>Lỗi thường gặp</h3><p>{lesson.practice.commonMistake}</p></div><div><h3>Đối thủ có thể làm gì?</h3><p>{lesson.practice.counterplay}</p></div></div></section>
+        {lesson.diagrams?.length > 0 && <section class="academy-diagrams"><div class="academy-content-heading"><span class="academy-status-mark is-diagram" aria-hidden="true">⌖</span><div><p class="eyebrow">MAP READING / CONCEPT</p><h2>Nhìn route từ trên xuống</h2></div></div><p class="academy-diagram-note">Các sơ đồ chỉ dạy cách quan sát và chọn đường; không phải bản đồ game đúng tỉ lệ hay vị trí spawn đảm bảo.</p><div class="academy-diagram-grid">{lesson.diagrams.map((diagram) => <MapTileDiagram type={diagram} />)}</div></section>}
+        {relatedPerks.length + relatedKillers.length > 0 && <section class="academy-related"><h2>Liên hệ với game</h2><div>{relatedPerks.map((perk) => <a href={`/perks/${perk.slug}/`}>Perk · {perk.name}</a>)}{relatedKillers.map((killer) => <a href={`/killers/${killer.slug}/`}>Killer · {killer.name}</a>)}</div></section>}
+        <details class="knowledge-source-disclosure academy-source-disclosure"><summary>Nguồn cơ chế ({lessonSources.length})</summary><ul>{lessonSources.map((source) => <li><a href={source.url} target="_blank" rel="noreferrer">{source.title}</a><small>{source.publisher} · checked for {source.checkedVersion}</small></li>)}</ul><p>Gameplay examples and decision advice are FOGLOG editorial material, not official rules or measured results.</p></details>
+      </article>
+      <aside class="academy-lesson-aside"><p class="eyebrow">KEEP LEARNING</p>{relatedLessons.map((next) => <a href={`/knowledge/academy/${next.slug}/`}><small>{next.section}</small><strong>{next.title}</strong><span>{next.summary}</span></a>)}<a class="academy-aside-glossary" href="/knowledge/glossary/">Cần giải nghĩa thuật ngữ? Mở Gameplay Glossary ↗</a><a class="academy-aside-glossary" href="/knowledge/training/">Luyện Skill Check ↗</a></aside>
+    </div>
+  </main>
+</SiteLayout>

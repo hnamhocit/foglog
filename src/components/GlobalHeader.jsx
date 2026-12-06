@@ -102,7 +102,7 @@ export default function GlobalHeader({ path = '/' }) {
         <img className="brand-mark" src="/images/foglog-logo.png" width="256" height="256" alt="" aria-hidden="true" />
         <span>FOGLOG</span><small>DBD field archive</small>
       </a>
-      <button className="mobile-menu-button" type="button" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((value) => !value)}>{open ? 'Đóng' : 'Menu'}<span aria-hidden="true">{open ? '−' : '+'}</span></button>
+      <button className="mobile-menu-button" type="button" aria-label={open ? 'Đóng menu chính' : 'Mở menu chính'} aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((value) => !value)}><span className="mobile-menu-label">{open ? 'Đóng' : 'Menu'}</span><span aria-hidden="true">{open ? '×' : '☰'}</span></button>
       <nav className={`site-nav${open ? ' is-open' : ''}`} id="site-nav" aria-label="Điều hướng chính">
         {navigation.map((href, index) => <a className={isNavigationCurrent(href, path) ? 'is-current' : ''} href={href} key={href} onClick={() => setOpen(false)}>{copy.nav[index]}</a>)}
       </nav>

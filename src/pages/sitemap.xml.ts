@@ -3,6 +3,7 @@ import survivorsData from '../data/repositories/survivors.js';
 import perks from '../data/repositories/perks.js';
 import addons from '../data/repositories/addons.js';
 import lore from '../data/repositories/lore.js';
+import academyLessons from '../data/repositories/academy-lessons.js';
 
 export const prerender = true;
 
@@ -19,6 +20,9 @@ const staticRoutes = [
   '/knowledge/',
   '/knowledge/items/',
   '/knowledge/offerings-status/',
+  '/knowledge/academy/',
+  '/knowledge/glossary/',
+  '/knowledge/training/',
   '/updates/',
   '/coverage/',
 ];
@@ -31,6 +35,7 @@ const detailRoutes = [
     const killer = killers.find((entry) => entry.id === killerId);
     return killer ? `/lore/${killer.slug}/` : null;
   }).filter((route): route is string => Boolean(route)),
+  ...academyLessons.map(({ slug }) => `/knowledge/academy/${slug}/`),
 ];
 const routes = [...new Set([...staticRoutes, ...detailRoutes])];
 const escapeXml = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');

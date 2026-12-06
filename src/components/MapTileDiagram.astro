@@ -1,0 +1,24 @@
+---
+const { type = 'shack' } = Astro.props;
+const labels = {
+  shack: { title: 'Shack · nhìn cửa và đường nối', sub: 'Route minh họa — cửa, Window và Pallet có thể đổi theo map.' },
+  'jungle-gym': { title: 'Jungle Gym · xác nhận variant', sub: 'Vị trí Window và lối mở khác nhau giữa các biến thể.' },
+  'tl-wall': { title: 'T-L Wall · chọn cửa trước khi bị ép', sub: 'Hai đoạn tường là mốc đọc đường; hình vẽ không theo tỉ lệ.' },
+  'chase-route': { title: 'Chase · nối route, không chạy vòng mù', sub: 'Đường chạy khái niệm — Killer có thể cắt ngang thay vì bám theo.' },
+};
+const meta = labels[type] || labels.shack;
+---
+<figure class={`map-concept map-concept-${type}`}>
+  <svg viewBox="0 0 560 300" role="img" aria-labelledby={`map-title-${type} map-desc-${type}`}>
+    <title id={`map-title-${type}`}>{meta.title}</title>
+    <desc id={`map-desc-${type}`}>Sơ đồ nhìn từ trên xuống minh họa tường, lối đi, điểm tương tác và hướng chạy khái niệm.</desc>
+    <rect x="8" y="8" width="544" height="284" rx="4" class="map-ground" />
+    <path class="map-wall" d={type === 'shack' ? 'M145 64H412V96H440V236H305V211H160V240H108V112H145Z' : type === 'jungle-gym' ? 'M115 70H254V112H180V230H124ZM315 70H445V112H376V230H310ZM254 104H315V229H254Z' : type === 'tl-wall' ? 'M160 64V232M400 64V232M160 148H400' : 'M110 185H450M180 90V220M370 70V200'} />
+    <path class="map-path-survivor" d={type === 'shack' ? 'M66 244C92 210 105 182 109 151C113 116 143 109 178 116C230 126 235 183 275 186C318 190 351 158 393 158C439 158 475 177 497 202' : type === 'jungle-gym' ? 'M68 240C115 221 132 190 130 158C128 126 165 119 204 124C245 130 268 160 300 178C338 200 380 182 418 146C445 120 472 104 498 102' : type === 'tl-wall' ? 'M66 236C116 218 154 195 165 168C174 143 203 134 238 140C280 147 309 177 348 184C387 192 436 177 493 131' : 'M74 245C130 218 135 164 192 148C246 132 298 155 350 140C394 128 419 98 489 79'} />
+    <path class="map-path-killer" d={type === 'shack' ? 'M500 58C459 71 435 98 430 128C425 162 391 177 350 176' : type === 'jungle-gym' ? 'M496 239C446 217 431 186 430 158C428 129 400 116 369 121C337 126 321 155 297 175' : type === 'tl-wall' ? 'M497 239C447 214 412 192 401 164C389 135 364 124 330 129C294 135 265 160 232 176' : 'M492 244C446 222 415 186 377 170C332 151 283 170 242 178'} />
+    {type === 'shack' ? <><rect x="111" y="124" width="15" height="40" class="map-window"/><rect x="279" y="63" width="56" height="10" class="map-pallet"/><text x="93" y="115">Window</text><text x="280" y="52">Pallet</text></> : type === 'jungle-gym' ? <><rect x="125" y="146" width="12" height="36" class="map-window"/><rect x="363" y="101" width="44" height="10" class="map-pallet"/><text x="92" y="140">Window</text><text x="370" y="92">Pallet</text></> : type === 'tl-wall' ? <><rect x="153" y="176" width="14" height="36" class="map-window"/><rect x="393" y="112" width="14" height="36" class="map-window"/><rect x="262" y="143" width="38" height="12" class="map-pallet"/><text x="105" y="221">Window</text><text x="414" y="136">Window</text></> : <><circle cx="184" cy="148" r="12" class="map-marker"/><text x="164" y="126">Chase</text><text x="85" y="267">Survivor</text><text x="445" y="65">Killer</text></>}
+    <text x="18" y="32" class="map-label">FOGLOG / CONCEPT</text>
+    <g class="map-legend"><line x1="324" y1="266" x2="354" y2="266" class="map-path-survivor"/><text x="362" y="271">Route Survivor</text><line x1="454" y1="266" x2="484" y2="266" class="map-path-killer"/><text x="492" y="271">Killer</text></g>
+  </svg>
+  <figcaption><strong>{meta.title}</strong><span>{meta.sub}</span></figcaption>
+</figure>

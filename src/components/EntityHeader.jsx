@@ -9,6 +9,7 @@ export default function EntityHeader({
   iconClass,
   priority = false,
   sizes = '128px',
+  frameRarity,
   eyebrow,
   name,
   localizedName,
@@ -22,7 +23,7 @@ export default function EntityHeader({
   return <>
     <a className="back-link" href={backHref}>{backLabel}</a>
     <header className={`entity-reference-header ${className}`}>
-      <GameAsset entityId={entityId} assetId={assetId} alt={alt} fit="contain" className={`${iconClass} entity-reference-art`} priority={priority} sizes={sizes} />
+      <GameAsset entityId={entityId} assetId={assetId} alt={alt} fit="contain" className={`${iconClass} entity-reference-art`} priority={priority} sizes={sizes} frameRarity={frameRarity} />
       <div className="entity-reference-identity">
         <p className="eyebrow">{eyebrow}</p>
         <h1>{name}</h1>

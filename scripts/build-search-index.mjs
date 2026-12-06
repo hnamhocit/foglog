@@ -13,6 +13,8 @@ const addons = read('addons');
 const builds = read('builds');
 const lore = read('lore');
 const updates = read('updates');
+const academyLessons = read('academy-lessons');
+const glossary = read('gameplay-glossary');
 const runtimeAssets = read('runtime-assets');
 const outputPath = path.join(root, 'src/data/generated/search-index.json');
 
@@ -128,6 +130,21 @@ const groups = [
       type: 'Lore',
     };
   }), '/lore/'),
+  makeGroup('Academy', 5, academyLessons.map((item) => ({
+    label: item.title,
+    description: `${item.section} · ${item.level} · ${item.summary}`,
+    href: `/knowledge/academy/${item.slug}/`,
+    search: `${item.title} ${item.titleEn} ${item.section} ${item.summary} ${item.objective} ${item.role}`,
+    type: 'Academy',
+  })), '/knowledge/academy/'),
+  makeGroup('Glossary', 5, glossary.map((item) => ({
+    id: item.id,
+    label: `${item.term} · ${item.localizedTerm}`,
+    description: item.definition,
+    href: `/knowledge/glossary/#${item.id}`,
+    search: `${item.term} ${item.localizedTerm} ${item.definition} ${item.example} ${item.category} ${(item.aliases || []).join(' ')}`,
+    type: 'Glossary',
+  })), '/knowledge/glossary/'),
   makeGroup('Patch', 3, updates.map((item) => ({
     label: `${item.id} · ${item.title}`,
     description: item.summary,

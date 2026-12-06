@@ -1,0 +1,16 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import GlossaryBrowser from '../../../components/GlossaryBrowser.jsx';
+import glossary from '../../../data/repositories/gameplay-glossary.js';
+import perks from '../../../data/repositories/perks.js';
+import killers from '../../../data/repositories/killers.js';
+import lessons from '../../../data/repositories/academy-lessons.js';
+import references from '../../../data/repositories/references.js';
+---
+<SiteLayout title="Gameplay Glossary | FOGLOG" description="Glossary Dead by Daylight song ngữ: chase, loop, Hook stage, Gen pressure, map tiles, status effects và tiếng lóng cộng đồng.">
+  <main id="main-content" class="directory-page page-width academy-page glossary-page">
+    <a class="knowledge-back-link" href="/knowledge/">← Knowledge Archive</a>
+    <header class="knowledge-reference-header academy-index-header"><p class="eyebrow">FIELD LANGUAGE / VI + EN</p><h1>Gameplay <span>Glossary</span></h1><p class="page-lead">Tên gốc tiếng Anh, cách gọi tiếng Việt và ví dụ trong trận. Tiếng lóng cộng đồng được phân biệt với cơ chế chính thức.</p><div class="knowledge-reference-stats"><span><strong>{glossary.length}</strong> thuật ngữ</span><span><strong>10.3.1</strong> mốc gameplay</span><span>Search không phân biệt dấu</span></div></header>
+    <GlossaryBrowser entries={glossary} perks={perks} killers={killers} lessons={lessons} references={references} client:visible />
+  </main>
+</SiteLayout>

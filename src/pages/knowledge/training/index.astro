@@ -1,0 +1,12 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import SkillCheckTrainer from '../../../components/SkillCheckTrainer.jsx';
+---
+<SiteLayout title="Skill Check Training | FOGLOG Academy" description="Mô phỏng luyện phản xạ Skill Check bằng bàn phím và cảm ứng. Simulator giáo dục, không phải bản sao chính xác của Dead by Daylight.">
+  <main id="main-content" class="directory-page page-width academy-training-page">
+    <a class="knowledge-back-link" href="/knowledge/academy/">← FogLog Academy</a>
+    <header class="knowledge-reference-header academy-index-header"><p class="eyebrow">INTERACTIVE TRAINING / APPROXIMATE</p><h1>Skill Check <span>Practice</span></h1><p class="page-lead">Dùng vài lượt ngắn để tập nhìn kim rồi bấm đúng thời điểm. Tốc độ, góc bắt đầu và vùng Good/Great ở đây là cố định để luyện thao tác; Skill Check trong game thay đổi theo tình huống, Perk và Power.</p></header>
+    <SkillCheckTrainer client:visible />
+    <section class="academy-training-notes"><h2>Áp dụng vào trận</h2><p>Trong game, giữ mắt ở vòng báo và phản ứng với vùng thật đang hiển thị. Trượt Skill Check Generator làm mất tiến độ và báo vị trí; Great cho một lượng tiến độ thưởng theo luật hiện hành. Đọc kỹ mô tả Perk/Power nếu chúng thay đổi vùng, tốc độ hoặc hậu quả.</p><a class="text-link" href="/knowledge/academy/repair-and-skill-checks/">Đọc bài Sửa máy và Skill Check ↗</a></section>
+  </main>
+</SiteLayout>

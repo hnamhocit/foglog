@@ -1,6 +1,11 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import BuildWorkshop from '../../components/BuildWorkshop.jsx';
+import SurvivorBuildLibrary from '../../components/SurvivorBuildLibrary.jsx';
 import builds from '../../data/repositories/builds.js';
+import survivorBuildData from '../../data/repositories/survivor-builds.js';
+import survivorsData from '../../data/repositories/survivors.js';
+import perks from '../../data/repositories/perks.js';
+import references from '../../data/repositories/references.js';
 ---
-<SiteLayout title="Killer Build Workshop | FOGLOG" description="Tạo, kiểm tra, lưu local và chia sẻ Killer build từ Perk/Add-on records có nguồn."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">LOADOUT LAB / NO ACCOUNT</p><h1>Build <span>Workshop</span></h1><p class="page-lead">Ghép bốn Perk khác nhau, Add-on tương thích theo Killer, xem synergy, lưu trong trình duyệt hoặc tạo link chia sẻ. Build mẫu là gợi ý biên tập, không phải meta tuyệt đối.</p></div><div class="directory-count"><strong>{builds.length}</strong><span>CURATED BUILDS</span><small>version 10.3.1</small></div></div><BuildWorkshop curatedBuilds={builds} client:load /></main></SiteLayout>
+<SiteLayout title="Build Workshop | FOGLOG" description="Khám phá Killer và Survivor builds đã được biên tập theo mục tiêu trận đấu, cơ chế có nguồn, điểm yếu và lựa chọn thay thế."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">LOADOUT LAB / NO ACCOUNT</p><h1>Build <span>Workshop</span></h1><p class="page-lead">Tạo và chia sẻ Killer loadout; đọc chiến thuật đầy đủ cho các build Killer và Survivor đã biên tập. Không build nào được gắn nhãn meta khi thiếu bằng chứng.</p></div><div class="directory-count"><strong>{builds.length + survivorBuildData.records.length}</strong><span>CURATED BUILDS</span><small>{builds.length} Killer · {survivorBuildData.records.length} Survivor · 10.3.1</small></div></div><BuildWorkshop curatedBuilds={builds} client:load /><SurvivorBuildLibrary builds={survivorBuildData.records} survivors={survivorsData.records} perks={perks} references={references} client:visible /></main></SiteLayout>

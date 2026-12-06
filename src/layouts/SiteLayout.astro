@@ -21,6 +21,9 @@ const breadcrumbLabels = {
   knowledge: 'Knowledge Archive',
   items: 'Items & Item Add-ons',
   'offerings-status': 'Offerings & Status Effects',
+  academy: 'FogLog Academy',
+  glossary: 'Gameplay Glossary',
+  training: 'Skill Check Training',
   updates: 'Patch Tracker',
   coverage: 'Data Coverage',
 };
@@ -161,6 +164,93 @@ const structuredDataJson = JSON.stringify({ '@context': 'https://schema.org', '@
       document.addEventListener('astro:page-load', bindSectionTracking);
       bindSectionTracking();
     </script>
+    <script>
+      let perkPreviewCloseTimer: ReturnType<typeof setTimeout> | undefined;
+      const perkPreviewSelector = 'details[data-perk-quick-preview]';
+      const activePerkPreview = () => document.querySelector<HTMLDetailsElement>(`${perkPreviewSelector}[open]`);
+      const positionPerkPreview = (preview: HTMLDetailsElement) => {
+        const trigger = preview.querySelector<HTMLElement>('summary');
+        const panel = preview.querySelector<HTMLElement>('.perk-quick-preview-panel');
+        if (!trigger || !panel || !preview.open) return;
+        const rect = trigger.getBoundingClientRect();
+        const gutter = 12;
+        const width = Math.min(360, window.innerWidth - gutter * 2);
+        panel.style.width = `${width}px`;
+        const height = Math.min(panel.scrollHeight, window.innerHeight * .7);
+        const left = Math.max(gutter, Math.min(rect.left + rect.width / 2 - width / 2, window.innerWidth - width - gutter));
+        const below = window.innerHeight - rect.bottom - gutter;
+        const top = below >= height + 12 ? rect.bottom + 10 : Math.max(gutter, rect.top - height - 10);
+        panel.style.left = `${left}px`;
+        panel.style.top = `${top}px`;
+      };
+      const closePerkPreviews = (except?: HTMLDetailsElement) => document.querySelectorAll<HTMLDetailsElement>(`${perkPreviewSelector}[open]`).forEach((preview) => {
+        if (preview !== except) preview.open = false;
+      });
+      const openPerkPreview = (preview: HTMLDetailsElement, fromHover = false) => {
+        if (perkPreviewCloseTimer) clearTimeout(perkPreviewCloseTimer);
+        closePerkPreviews(preview);
+        if (!preview.open) preview.open = true;
+        if (fromHover) preview.dataset.previewHover = 'true';
+        requestAnimationFrame(() => positionPerkPreview(preview));
+      };
+      const schedulePerkPreviewClose = (preview: HTMLDetailsElement) => {
+        if (perkPreviewCloseTimer) clearTimeout(perkPreviewCloseTimer);
+        perkPreviewCloseTimer = setTimeout(() => {
+          if (!preview.matches(':hover') && !preview.contains(document.activeElement)) {
+            preview.open = false;
+            delete preview.dataset.previewHover;
+          }
+        }, 150);
+      };
+      document.addEventListener('pointerover', (event) => {
+        if (event.pointerType === 'touch') return;
+        const preview = (event.target as Element | null)?.closest<HTMLDetailsElement>(perkPreviewSelector);
+        if (preview && activePerkPreview() !== preview) openPerkPreview(preview, true);
+      }, true);
+      document.addEventListener('pointerout', (event) => {
+        if (event.pointerType === 'touch') return;
+        const preview = (event.target as Element | null)?.closest<HTMLDetailsElement>(perkPreviewSelector);
+        const next = event.relatedTarget as Node | null;
+        if (preview && (!next || !preview.contains(next))) schedulePerkPreviewClose(preview);
+      }, true);
+      document.addEventListener('focusin', (event) => {
+        const preview = (event.target as Element | null)?.closest<HTMLDetailsElement>(perkPreviewSelector);
+        if (preview) openPerkPreview(preview);
+      }, true);
+      document.addEventListener('focusout', (event) => {
+        const preview = (event.target as Element | null)?.closest<HTMLDetailsElement>(perkPreviewSelector);
+        if (preview) requestAnimationFrame(() => {
+          if (!preview.contains(document.activeElement) && !preview.matches(':hover')) schedulePerkPreviewClose(preview);
+        });
+      }, true);
+      document.addEventListener('click', (event) => {
+        const target = event.target as Element | null;
+        const trigger = target?.closest<HTMLElement>('summary[data-perk-preview-trigger]');
+        if (trigger) {
+          const preview = trigger.closest<HTMLDetailsElement>(perkPreviewSelector);
+          if (preview?.dataset.previewHover === 'true') {
+            event.preventDefault();
+            preview.open = true;
+            requestAnimationFrame(() => positionPerkPreview(preview));
+          } else if (preview) requestAnimationFrame(() => preview.open ? openPerkPreview(preview) : delete preview.dataset.previewHover);
+          return;
+        }
+        if (!target?.closest(perkPreviewSelector)) closePerkPreviews();
+      }, true);
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && activePerkPreview()) {
+          closePerkPreviews();
+          event.stopPropagation();
+        }
+      }, true);
+      const repositionPerkPreview = () => {
+        const preview = activePerkPreview();
+        if (preview) positionPerkPreview(preview);
+      };
+      window.addEventListener('resize', repositionPerkPreview);
+      window.addEventListener('scroll', repositionPerkPreview, true);
+      document.addEventListener('astro:before-preparation', () => closePerkPreviews());
+    </script>
     <div class="site-grain" aria-hidden="true"></div>
     <GlobalHeader path={path} client:load />
     <slot />
@@ -184,6 +274,8 @@ const structuredDataJson = JSON.stringify({ '@context': 'https://schema.org', '@
             <a href="/builds/">Build workshop <span>↗</span></a>
             <a href="/tier-list/">Tier archive <span>↗</span></a>
             <a href="/lore/">Lore archive <span>↗</span></a>
+            <a href="/knowledge/academy/">FogLog Academy <span>↗</span></a>
+            <a href="/knowledge/glossary/">Gameplay Glossary <span>↗</span></a>
           </nav>
           <nav class="footer-nav footer-reference-nav" aria-label="Nguồn và điều khoản">
             <h2>Sources & terms</h2>

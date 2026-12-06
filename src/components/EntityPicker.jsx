@@ -126,7 +126,7 @@ export default function EntityPicker({
         const isSelected = multiple ? selectedIds.includes(item.id) : item.id === value;
         const isDisabled = disabled.has(item.id);
         return <div role="option" aria-selected={isSelected} aria-disabled={isDisabled || undefined} id={`${id}-option-${index}`} ref={(node) => { optionRefs.current[index + offset] = node; }} key={item.id} className={`entity-picker-option${activeIndex === index + offset ? ' is-active' : ''}${isSelected ? ' is-selected' : ''}${isDisabled ? ' is-disabled' : ''}`} onMouseDown={(event) => event.preventDefault()} onMouseEnter={() => setActiveIndex(index + offset)} onClick={() => choose(item)}>
-          <GameAsset entityId={getEntityId(item)} assetId={imageIdOf(item)} alt="" decorative fit={item.artwork ? 'cover' : 'contain'} className={`entity-picker-image${item.artwork ? ' is-portrait' : ''}`} sizes={item.artwork ? '44px' : '40px'} />
+          <GameAsset entityId={getEntityId(item)} assetId={imageIdOf(item)} alt="" decorative fit={item.artwork ? 'cover' : 'contain'} className={`entity-picker-image${item.artwork ? ' is-portrait' : ''}`} sizes={item.artwork ? '44px' : '40px'} frameRarity={item.rarity} />
           <span className="entity-picker-copy"><strong>{getName(item)}</strong>{getSecondary(item) && <small>{getSecondary(item)}</small>}{getDetail(item) && <span>{getDetail(item)}</span>}</span>
           {isSelected && <span className="entity-picker-check" aria-hidden="true">✓</span>}
         </div>;
@@ -139,7 +139,7 @@ export default function EntityPicker({
 
   return <div className={`entity-picker${compact ? ' is-compact' : ''}${className ? ` ${className}` : ''}`}>
     <button ref={triggerRef} type="button" className={`entity-picker-trigger${unavailable ? ' is-unavailable' : ''}`} aria-label={`${label}${selected ? `: ${getName(selected)}` : unavailable ? ': selection unavailable' : ''}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={open ? listId : undefined} onClick={() => setOpen((current) => !current)}>
-      {selected && <GameAsset entityId={getEntityId(selected)} assetId={imageIdOf(selected)} alt="" decorative fit={selected.artwork ? 'cover' : 'contain'} className={`entity-picker-selected-image${selected.artwork ? ' is-portrait' : ''}`} sizes="44px" />}
+      {selected && <GameAsset entityId={getEntityId(selected)} assetId={imageIdOf(selected)} alt="" decorative fit={selected.artwork ? 'cover' : 'contain'} className={`entity-picker-selected-image${selected.artwork ? ' is-portrait' : ''}`} sizes="44px" frameRarity={selected.rarity} />}
       <span className="entity-picker-trigger-copy"><strong>{displayName}</strong>{selected && getSecondary(selected) && <small>{getSecondary(selected)}</small>}</span>
       <span className="entity-picker-chevron" aria-hidden="true">⌄</span>
     </button>

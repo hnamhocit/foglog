@@ -6,6 +6,7 @@ import addonsData from '../data/repositories/addons.js';
 import powersData from '../data/repositories/powers.js';
 import GameAsset from './GameAsset.jsx';
 import EntityPicker from './EntityPicker.jsx';
+import PerkQuickPreview from './PerkQuickPreview.jsx';
 import { getPerkRole } from '../lib/perk-role.js';
 import { playFoglogAudioEvent } from '../audio/audio-manager.js';
 
@@ -306,7 +307,8 @@ export default function EntityRoulette({ killers = killersData, perks = perksDat
           {busy && spinPlan && <div className="entity-roulette-lanes">{Object.values(spinPlan.plan).map((lane) => <RouletteLane key={`${lane.key}-${spinPlan.activeKeys.join('-')}`} lane={lane} reducedMotion={window.matchMedia('(prefers-reduced-motion: reduce)').matches} onComplete={onComplete} onCross={onCross} />)}</div>}
           {!busy && results[slotKeys[0]] && <div className="entity-roulette-results" aria-live="polite">{slotKeys.map((key) => { const item = entityForSlot(key, results[key], killers, perks, addons); if (!item) return null; const revealed = revealQueue.includes(key) || !finished.length; return <article className={`entity-roulette-result${revealed ? ' is-revealed' : ''}`} key={key}>
             <button type="button" className={`entity-roulette-lock${locks[key] ? ' is-locked' : ''}`} aria-pressed={locks[key]} aria-label={`${locks[key] ? 'Mở khóa' : 'Khóa'} ${key}`} onClick={(event) => toggleLock(key, event)} data-audio-silent>{locks[key] ? '▣' : '□'}</button>
-            <a href={detailHref(key, item)} className="entity-roulette-result-link"><GameAsset entityId={item.id} assetId={item.artwork?.assetId || item.assetId} alt="" decorative fit="contain" className={key === 'killer' ? 'entity-roulette-result-portrait' : 'entity-roulette-result-icon'} sizes={key === 'killer' ? '88px' : '64px'} /><span className="eyebrow">{key === 'killer' ? 'KILLER' : key.startsWith('perk') ? 'PERK' : 'ADD-ON'}</span><strong>{item.name}</strong><small>{item.localizedName || item.powerName || item.sourceKiller || item.killerName || ''}</small><span className="entity-roulette-result-detail">{detailSummary(key, item)} ↗</span></a>
+            {key.startsWith('perk') && <PerkQuickPreview perk={item} iconSize="roulette" />}
+            <a href={detailHref(key, item)} className="entity-roulette-result-link">{!key.startsWith('perk') && <GameAsset entityId={item.id} assetId={item.artwork?.assetId || item.assetId} alt="" decorative fit="contain" className={key === 'killer' ? 'entity-roulette-result-portrait' : 'entity-roulette-result-icon'} sizes={key === 'killer' ? '88px' : '64px'} frameRarity={item.rarity} />}<span className="eyebrow">{key === 'killer' ? 'KILLER' : key.startsWith('perk') ? 'PERK' : 'ADD-ON'}</span><strong>{item.name}</strong><small>{item.localizedName || item.powerName || item.sourceKiller || item.killerName || ''}</small><span className="entity-roulette-result-detail">{detailSummary(key, item)} ↗</span></a>
           </article>; })}</div>}
           {!busy && !results[slotKeys[0]] && <div className="entity-roulette-idle"><span aria-hidden="true">𖤐</span><p>Mở pool nếu cần tinh chỉnh.<br/>Mỗi kết quả được chọn đồng đều trước khi quay.</p></div>}
         </div>

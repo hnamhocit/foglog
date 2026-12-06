@@ -13,7 +13,7 @@ for (const asset of assets) {
   if (asset.sourceType === 'user-provided-local' && asset.renderAllowed && !localDbdByEntityId.has(asset.entityId)) localDbdByEntityId.set(asset.entityId, asset);
 }
 
-export default function GameAsset({ assetId, entityId, alt, className = '', fit = 'cover', priority = false, showCredit = false, decorative = false, sizes }) {
+export default function GameAsset({ assetId, entityId, alt, className = '', fit = 'cover', priority = false, showCredit = false, decorative = false, sizes, frameRarity }) {
   // A current local DBD match takes precedence over older remote/placeholder
   // registrations for the same stable gameplay ID. No filename scan happens in
   // the browser; this map is built from the generated runtime manifest.
@@ -37,7 +37,8 @@ export default function GameAsset({ assetId, entityId, alt, className = '', fit 
         : className.includes('perk-icon') || className.includes('addon-icon') ? '80px'
           : '72px';
   const iconFrame = isGameplayIcon || /(?:perk|addon)-icon/.test(className) || /(?:perk|add-on) icon/i.test(alt || '');
-  const classes = `game-asset game-asset-${fit}${className ? ` ${className}` : ''}${iconFrame ? ' game-asset-icon' : ''}${asset ? '' : ' game-asset-missing'}${iconName ? ' game-asset-functional' : ''}`;
+  const rarityClass = frameRarity ? ` game-asset-rarity rarity-${frameRarity.toLowerCase().replaceAll(' ', '-')}` : '';
+  const classes = `game-asset game-asset-${fit}${className ? ` ${className}` : ''}${iconFrame ? ' game-asset-icon' : ''}${rarityClass}${asset ? '' : ' game-asset-missing'}${iconName ? ' game-asset-functional' : ''}`;
 
   return <span className={classes} data-game-asset={asset?.id || ''} data-functional-icon={iconName || ''}>
     {asset ? <img data-asset-image src={assetSrc} srcSet={srcSet} sizes={sizes || (isGameplayIcon ? iconSizes : portraitTypes ? '(max-width: 640px) 80vw, 360px' : undefined)} width={asset.width || undefined} height={asset.height || undefined} alt={label} style={{ objectPosition: asset.cropPosition || 'center' }} loading={priority ? 'eager' : 'lazy'} decoding="async" fetchPriority={priority ? 'high' : 'auto'} /> : null}

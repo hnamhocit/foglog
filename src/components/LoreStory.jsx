@@ -1,5 +1,6 @@
 import references from '../data/repositories/references.js';
 import GameAsset from './GameAsset.jsx';
+import GlossaryText from './GlossaryText.jsx';
 
 const sourceLabel = (source) => source?.title || 'Nguồn tham khảo';
 const resolveSources = (ids = []) => ids.map((id) => references.find((source) => source.id === id)).filter(Boolean);
@@ -22,7 +23,7 @@ function LongLoreStory({ killer, entry, relatedCharacters = [], relatedAddons = 
         <a className="back-link" href="/lore/">← Kho truyện</a>
         <p className="eyebrow">{killer.localizedName || killer.name} · {killer.name}</p>
         <h1>{entry.editorialTitle}</h1>
-        <p className="lore-article-hook">{entry.openingHook}</p>
+        <p className="lore-article-hook"><GlossaryText text={entry.openingHook} maxTerms={1} /></p>
         {entry.canonScope && <p className="lore-canon-scope">{entry.canonScope}</p>}
         <p className="lore-reading-time">Bài kể · {entry.readingTimeMinutes} phút</p>
       </div>
@@ -65,7 +66,7 @@ function LongLoreStory({ killer, entry, relatedCharacters = [], relatedAddons = 
           </a>)}
           {relatedAddons.length > 0 && <div className="lore-artifact-list">
             {relatedAddons.map(({ addon, note }) => <a href={`/addons/${addon.slug}/`} key={addon.id}>
-              <GameAsset assetId={addon.assetId} entityId={addon.id} alt="" decorative fit="contain" className="addon-icon-small" />
+              <GameAsset assetId={addon.assetId} entityId={addon.id} alt="" decorative fit="contain" className="addon-icon-small" frameRarity={addon.rarity} />
               <span><strong>{addon.name}</strong><small>{note}</small></span>
             </a>)}
           </div>}
@@ -99,7 +100,7 @@ export default function LoreStory({ killer, entry, relatedCharacters, relatedAdd
     <h1 className="lore-story-title">{killer.name}<span>{killer.localizedName}</span></h1>
     <div className="lore-story-art"><GameAsset assetId={killer.backgroundAssetId} decorative fit="cover" className="lore-story-bg"/><GameAsset assetId={killer.artwork?.assetId} alt={`${killer.name} — ${killer.localizedName} character portrait`} fit="contain" className="lore-story-portrait"/></div>
     <p className="section-lead reading-content">Bản tóm tắt được biên soạn lại từ các nguồn ở cuối trang; không phải trích dẫn chính thức.</p>
-    <div className="lore-chapter"><div><span>01</span><p className="eyebrow">LIFE BEFORE THE FOG · CANON SUMMARY</p></div><div><h2>Trước khi Trial bắt đầu</h2><p className="lore-text reading-content">{entry.canonicalSummary}</p></div></div>
+    <div className="lore-chapter"><div><span>01</span><p className="eyebrow">LIFE BEFORE THE FOG · CANON SUMMARY</p></div><div><h2>Trước khi Trial bắt đầu</h2><p className="lore-text reading-content"><GlossaryText text={entry.canonicalSummary} maxTerms={1} /></p></div></div>
     <div className="lore-chapter interpretive"><div><span>02</span><p className="eyebrow">THE ENTITY · EDITORIAL INTERPRETATION</p></div><div><h2>Góc nhìn biên tập</h2><p className="lore-text reading-content">{entry.entityPerspective}</p><p className="classification-note">Đây là cách diễn giải của FOGLOG; chỉ chi tiết được nguồn xác nhận mới được coi là canonical.</p></div></div>
     <section className="source-list"><p className="eyebrow">SOURCES · REVIEWED {entry.verifiedAt}</p>{sources.map((source)=><a href={source.url} target="_blank" rel="noreferrer" key={source.id}>{source.title}<span>↗</span></a>)}</section>
   </main>;

@@ -13,6 +13,8 @@ const powers = read('powers.json');
 const guides = read('guides.json');
 const lore = read('lore.json');
 const builds = read('builds.json');
+const survivorBuildData = read('survivor-builds.json');
+const survivorBuilds = survivorBuildData.records || [];
 const references = read('references.json');
 const killerTierRanking = read('killer-tier-rankings.json');
 const chapters = read('chapters.json');
@@ -42,7 +44,7 @@ const unique = (items, key, label) => {
 };
 
 unique(killers, 'id', 'Killer'); unique(killers, 'slug', 'Killer'); unique(perks, 'id', 'Perk'); unique(perks, 'slug', 'Perk');
-unique(addons, 'id', 'Add-on'); unique(addons, 'slug', 'Add-on'); unique(builds, 'id', 'Build'); unique(guides, 'killerId', 'Guide'); unique(lore, 'killerId', 'Lore');
+unique(addons, 'id', 'Add-on'); unique(addons, 'slug', 'Add-on'); unique(builds, 'id', 'Killer Build'); unique(survivorBuilds, 'id', 'Survivor Build'); unique(guides, 'killerId', 'Guide'); unique(lore, 'killerId', 'Lore');
 unique(addonCatalogs, 'killerId', 'Add-on catalog');
 unique(powers, 'id', 'Power'); unique(powers, 'killerId', 'Power owner');
 unique(lore, 'id', 'Lore');
@@ -216,22 +218,48 @@ for (const killer of killers) {
   if (!guides.some((guide) => guide.killerId === killer.id)) errors.push(`${killer.id}: missing gameplay guide`);
   if (!lore.some((entry) => entry.killerId === killer.id)) errors.push(`${killer.id}: missing lore summary`);
   if (!powers.some((power) => power.killerId === killer.id && power.id === killer.powerId)) errors.push(`${killer.id}: missing core Power record`);
-  if (!builds.some((build) => build.killerId === killer.id)) errors.push(`${killer.id}: missing editorial build`);
 }
-for (const build of builds) {
-  if (!killerIds.has(build.killerId)) errors.push(`${build.id}: unknown Killer ${build.killerId}`);
-  if (!build.description?.trim() || !build.whyItWorks?.trim() || !build.advantages?.length || !build.weaknesses?.length || build.status !== 'editorial-recommendation' || build.version !== version.supportedVersion || !build.sourceIds?.length) errors.push(`${build.id}: incomplete editorial build explanation or current version/source review`);
-  if (build.perkIds.length !== 4 || new Set(build.perkIds).size !== 4) errors.push(`${build.id}: must have four distinct Perks`);
-  if (build.addonIds.length !== 2 || new Set(build.addonIds).size !== build.addonIds.length) errors.push(`${build.id}: must have two distinct Add-ons`);
-  for (const id of build.perkIds) {
-    const perk = perkById.get(id);
-    if (!perk) errors.push(`${build.id}: unknown Perk ${id}`);
-    else if (!(perk.role === 'killer' || (perk.role !== 'survivor' && perk.sourceKiller))) errors.push(`${build.id}: incompatible or unclassified Killer Perk ${id}`);
-  }
-  for (const id of build.addonIds) if (!addonIds.has(id)) errors.push(`${build.id}: unknown Add-on ${id}`);
-  if (build.addonIds.some((id) => addons.find((addon) => addon.id === id)?.killerId !== build.killerId)) errors.push(`${build.id}: incompatible Add-on owner`);
+const validateCuratedBuild = (build, role) => {
+  const editorial = build.editorial;
+  if (build.role && build.role !== role) errors.push(`${build.id}: role must be ${role}`);
+  if (!build.nameEn?.trim() || !build.name?.trim() || !build.description?.trim() || !build.whyItWorks?.trim() || !build.advantages?.length || !build.weaknesses?.length || build.status !== 'editorial-recommendation') errors.push(`${build.id}: incomplete bilingual summary or editorial explanation`);
+  if (build.version !== version.supportedVersion || !build.verifiedAt || !build.sourceIds?.length) errors.push(`${build.id}: needs current gameplay version, verification date, and source references`);
   checkSources(build, build.id);
-}
+  if (!editorial || !editorial.objective?.trim() || !editorial.synergyExplanation?.trim() || (role === 'killer' && !editorial.powerSynergy?.trim()) || !editorial.difficultyBasis?.trim() || !editorial.avoidWhen?.trim() || !Array.isArray(editorial.alternatives) || !editorial.alternatives.length) errors.push(`${build.id}: missing structured objective, synergy, strategy context, or alternatives`);
+  if (!['beginner-friendly', 'competitive-oriented', 'general-purpose', 'power-synergy', 'experimental', 'meme-challenge'].includes(editorial?.classification)) errors.push(`${build.id}: invalid or unsupported editorial classification`);
+  if (editorial?.classification === 'competitive-oriented' && !editorial.classificationBasis?.match(/verified|source|evidence/i)) errors.push(`${build.id}: competitive classification needs evidence`);
+  if (!['beginner-friendly', 'competitive-oriented', 'general-purpose', 'power-synergy', 'experimental', 'meme-challenge'].includes(editorial?.classification)) errors.push(`${build.id}: classification must not make unsupported meta/optimal claims`);
+  if (editorial?.verification?.status !== 'verified' || editorial.verification.version !== version.supportedVersion || editorial.verification.checkedAt !== build.verifiedAt) errors.push(`${build.id}: verification metadata does not match supported version/date`);
+  checkSources({ sourceIds: editorial?.verification?.sourceIds || [] }, `${build.id} verification`);
+  if (build.perkIds?.length !== 4 || new Set(build.perkIds).size !== 4) errors.push(`${build.id}: must have four distinct Perks`);
+  const rationaleIds = editorial?.perkRationale?.map((entry) => entry.perkId) || [];
+  if (rationaleIds.length !== 4 || rationaleIds.some((id, index) => id !== build.perkIds[index]) || editorial?.perkRationale?.some((entry) => !entry.rationale?.trim())) errors.push(`${build.id}: every selected Perk needs a matching specific rationale`);
+  if (!editorial?.strategy?.early?.trim() || !editorial?.strategy?.mid?.trim() || !editorial?.strategy?.late?.trim()) errors.push(`${build.id}: missing practical early/mid/late strategy`);
+  if (role === 'killer') {
+    if (!killerIds.has(build.killerId)) errors.push(`${build.id}: unknown Killer ${build.killerId}`);
+    if (build.addonIds?.length !== 2 || new Set(build.addonIds).size !== build.addonIds.length) errors.push(`${build.id}: must have two distinct Add-ons`);
+    for (const id of build.perkIds || []) {
+      const perk = perkById.get(id);
+      if (!perk) errors.push(`${build.id}: unknown Perk ${id}`);
+      else if (!(perk.role === 'killer' || (perk.role !== 'survivor' && perk.sourceKiller))) errors.push(`${build.id}: incompatible or unclassified Killer Perk ${id}`);
+    }
+    for (const id of build.addonIds || []) if (!addonIds.has(id)) errors.push(`${build.id}: unknown Add-on ${id}`);
+    if ((build.addonIds || []).some((id) => addons.find((addon) => addon.id === id)?.killerId !== build.killerId)) errors.push(`${build.id}: incompatible Add-on owner`);
+    const equipmentIds = editorial?.equipmentRationale?.map((entry) => entry.addonId) || [];
+    if (equipmentIds.length !== 2 || equipmentIds.some((id, index) => id !== build.addonIds[index]) || editorial?.equipmentRationale?.some((entry) => !entry.rationale?.trim())) errors.push(`${build.id}: each Add-on needs a matching rationale`);
+  } else {
+    if (build.mechanicsStatus !== 'verified') errors.push(`${build.id}: Survivor build references unverified Perk mechanics`);
+    for (const id of build.perkIds || []) {
+      const perk = perkById.get(id);
+      if (!perk || perk.role !== 'survivor' || perk.detailsStatus !== 'verified') errors.push(`${build.id}: incompatible or unverified Survivor Perk ${id}`);
+    }
+    if ((build.itemId && !items.some((item) => item.id === build.itemId)) || (build.itemAddonIds || []).some((id) => !items.some((item) => item.id === id))) errors.push(`${build.id}: unknown or unverified Item/Item Add-on reference`);
+    if (!build.itemConfiguration?.trim() || (editorial?.equipmentRationale || []).length !== 0) errors.push(`${build.id}: Survivor Item configuration must be explicit without unsupported compatibility claims`);
+  }
+  if (/^(Bộ thử nghiệm:|Build học cơ chế cho)|ghép ba Perk liên quan đến nhân vật/i.test(`${build.name} ${build.description}`)) errors.push(`${build.id}: generic template description must not be published`);
+};
+for (const build of builds) validateCuratedBuild(build, 'killer');
+for (const build of survivorBuilds) validateCuratedBuild(build, 'survivor');
 for (const chapter of chapters) {
   chapter.killerIds.forEach((id) => { if (!killerIds.has(id)) errors.push(`${chapter.id}: unknown Killer ${id}`); });
   if (chapter.releaseDate && !/^\d{4}-\d{2}-\d{2}$/.test(chapter.releaseDate)) errors.push(`${chapter.id}: releaseDate must use YYYY-MM-DD`);
@@ -452,7 +480,7 @@ const survivorLoreCount = survivors.filter((survivor) => survivor.loreSummary).l
 console.log(`Survivor roster: ${survivors.length} records (${survivorOriginalCount} Original / ${survivorLicensedCount} Licensed; ${survivors.filter((survivor) => survivor.availability === 'retired-owner-only').length} retired owner-only). Counts are derived from the records.`);
 console.log(`Survivor coverage: ${survivors.reduce((sum, survivor) => sum + survivor.uniquePerks.length, 0)} unique Perk name references; ${survivorLoreCount}/${survivors.length} paraphrased lore summaries; ${survivorPortraitCount}/${survivors.length} registered Survivor portraits.`);
 console.log(`Perk coverage: ${perks.length} records (${perks.length - survivorPerkRecords.length} existing Killer/general records; ${survivorPerkRecords.length} Survivor records = ${survivorUniquePerkRecords.length} character-owned + ${survivorGeneralPerkRecords.length} General Pool; ${perks.filter((perk) => perk.detailsStatus === 'verified').length} mechanics verified; ${survivorPendingMechanics} Survivor mechanics pending; ${iconOnlyPerks.length} icon-only; ${perkIconCount} image icons + ${perkFunctionalFallbacks} original functional fallbacks).`);
-console.log(`Other content records: ${addons.length} Add-ons, ${guides.length} guides, ${lore.length} lore entries, ${builds.length} curated builds.`);
+console.log(`Other content records: ${addons.length} Add-ons, ${guides.length} guides, ${lore.length} lore entries, ${builds.length + survivorBuilds.length} curated builds (${builds.length} Killer, ${survivorBuilds.length} Survivor).`);
 console.log(`Supporting entities: ${chapters.length} Chapters, ${offerings.length} Offerings, ${mediaAssets.length} centralized media assets (${portraitAssets} portraits, ${perkIconCount} usable perk icons, ${powerIconCount} usable Power icons, ${addonIconCount} usable add-on icons), ${Object.keys(functionalIcons.entityIcons || {}).length} original functional icon mappings (${addonFunctionalFallbacks} Add-on fallbacks), ${references.length} source references.`);
 if (localDbdIndex) console.log(`Local DBD assets: ${localDbdIndex.summary.files} user-provided files, ${localDbdIndex.summary.matchedEntities} matched gameplay entities, ${localDbdIndex.summary.ambiguousFiles} ambiguous files left unassigned, ${localDbdIndex.summary.duplicateFiles} exact duplicate file; local rights are not independently verified.`);
 console.log(`Artwork manifest: ${missingArtwork.length} Licensed Killer portraits documented as unresolved; no placeholder is counted as completed artwork.`);

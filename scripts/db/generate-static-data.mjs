@@ -99,7 +99,7 @@ const repositoryNames = [...output.keys()];
 fs.mkdirSync(repoDir, { recursive: true });
 const allowedRepositories = new Set(repositoryNames.flatMap((name) => [`${name}.js`, `${name}.d.ts`]).concat(['index.js', 'index.d.ts']));
 for (const filename of fs.readdirSync(repoDir)) if ((filename.endsWith('.js') || filename.endsWith('.d.ts')) && !allowedRepositories.has(filename)) fs.rmSync(path.join(repoDir, filename), { force: true });
-const arrayDatasets = new Set(['killers', 'perks', 'addons', 'powers', 'builds', 'chapters', 'guides', 'lore', 'references', 'media-assets', 'items', 'offerings', 'status-effects', 'item-interactions', 'addon-catalogs', 'archetypes', 'missing-artwork-manifest', 'survivor-playstyles', 'updates', 'runtime-assets']);
+const arrayDatasets = new Set(['killers', 'perks', 'addons', 'powers', 'builds', 'chapters', 'guides', 'lore', 'references', 'media-assets', 'items', 'offerings', 'status-effects', 'item-interactions', 'addon-catalogs', 'archetypes', 'missing-artwork-manifest', 'survivor-playstyles', 'updates', 'runtime-assets', 'academy-lessons', 'gameplay-glossary']);
 const functionDeclarations = {
   killers: 'export declare function getKillers(): DataRecord[];\nexport declare function getKillerBySlug(slug: string): DataRecord | undefined;\nexport declare function getKillerById(id: string): DataRecord | undefined;',
   survivors: 'export declare function getSurvivors(): DataRecord[];\nexport declare function getSurvivorBySlug(slug: string): DataRecord | undefined;\nexport declare function getSurvivorById(id: string): DataRecord | undefined;',

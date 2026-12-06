@@ -1,0 +1,14 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import lessons from '../../../data/repositories/academy-lessons.js';
+const sections = [...new Set(lessons.map((lesson) => lesson.section))];
+---
+<SiteLayout title="FogLog Academy | Gameplay Lessons" description="Lộ trình học Dead by Daylight từ mục tiêu Trial, sửa Generator và Chase tới rescue, Killer pressure, map tiles và Endgame.">
+  <main id="main-content" class="directory-page page-width academy-page">
+    <a class="knowledge-back-link" href="/knowledge/">← Knowledge Archive</a>
+    <header class="knowledge-reference-header academy-index-header"><p class="eyebrow">LEARN THE MATCH / VERSION 10.3.1</p><h1>FogLog <span>Academy</span></h1><p class="page-lead">Bài học ngắn theo tình huống thực chiến. Mỗi trang tách phần cơ chế đã đối chiếu khỏi quyết định chiến thuật do FOGLOG biên tập.</p><div class="knowledge-reference-stats"><span><strong>{lessons.length}</strong> bài học</span><span><strong>2</strong> góc nhìn</span><span><strong>10.3.1</strong> dữ liệu tham chiếu</span></div></header>
+    <nav class="academy-section-nav" aria-label="Chủ đề bài học">{sections.map((section) => <a href={`#${section.toLowerCase().replaceAll(' ', '-')}`}>{section}</a>)}</nav>
+    {sections.map((section) => <section class="knowledge-reference-section academy-section" id={section.toLowerCase().replaceAll(' ', '-')} aria-labelledby={`heading-${section.toLowerCase().replaceAll(' ', '-')}`}><div class="knowledge-section-heading"><div><p class="eyebrow">{section === 'Getting Started' ? 'START HERE' : section === 'Killer Academy' ? 'KILLER PERSPECTIVE' : section === 'Survivor Academy' ? 'SURVIVOR PERSPECTIVE' : 'FIELD LESSONS'}</p><h2 id={`heading-${section.toLowerCase().replaceAll(' ', '-')}`}>{section}</h2></div></div><div class="academy-lesson-list">{lessons.filter((lesson) => lesson.section === section).map((lesson) => <a class="academy-lesson-row" href={`/knowledge/academy/${lesson.slug}/`}><span class="academy-lesson-role">{lesson.role === 'both' ? 'Hai phe' : lesson.role === 'killer' ? 'Killer' : 'Survivor'}</span><span class="academy-lesson-row-copy"><strong>{lesson.title}</strong><small>{lesson.summary}</small></span><span class="academy-lesson-level">{lesson.level}</span><span aria-hidden="true">↗</span></a>)}</div></section>)}
+    <section class="academy-training-callout"><div><p class="eyebrow">PRACTICE</p><h2>Luyện Skill Check</h2><p>Vùng và tốc độ cố định để luyện phản xạ, không tái tạo chính xác vòng trong game.</p></div><a class="button button-primary" href="/knowledge/training/">Mở simulator</a></section>
+  </main>
+</SiteLayout>

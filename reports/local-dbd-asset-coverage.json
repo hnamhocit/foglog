@@ -4,13 +4,13 @@
   "sourceDirectory": "public/DBD/",
   "supportedGameDataVersion": "10.3.1",
   "sourceInventory": {
-    "totalLocalImageFiles": 1733,
-    "totalLocalSourceBytes": 205551493,
+    "totalLocalImageFiles": 1751,
+    "totalLocalSourceBytes": 206435172,
     "localAssetFilesByExactDirectoryCase": {
       "CharPortraits": 99,
       "Perks": 332,
-      "Powers": 111,
-      "ItemAddons": 969,
+      "Powers": 112,
+      "ItemAddons": 986,
       "Items": 43,
       "items": 18,
       "Favors": 127,
@@ -22,13 +22,13 @@
     ],
     "dimensions": {
       "128x128": 41,
-      "256x256": 1593,
+      "256x256": 1611,
       "512x512": 99
     },
-    "filesWithAlpha": 1733,
+    "filesWithAlpha": 1751,
     "opaqueFiles": 0,
     "presentation": {
-      "precomposited-game-icon": 1634,
+      "precomposited-game-icon": 1652,
       "transparent-character-foreground": 99
     },
     "exactDuplicateGroups": 1,
@@ -37,11 +37,11 @@
   },
   "currentGameplayEntities": {
     "total": 1375,
-    "matchedLocalDbd": 1318,
-    "localDbdCoveragePercent": 95.85,
-    "registeredImageCoverage": 1347,
-    "registeredImageCoveragePercent": 97.96,
-    "fallbackOrMissingArtwork": 28,
+    "matchedLocalDbd": 1336,
+    "localDbdCoveragePercent": 97.16,
+    "registeredImageCoverage": 1365,
+    "registeredImageCoveragePercent": 99.27,
+    "fallbackOrMissingArtwork": 10,
     "remoteImageRecordsNotLiveChecked": 19
   },
   "localUnmatchedEntities": [
@@ -339,16 +339,6 @@
     {
       "id": "power.slasher",
       "name": "Omnipresent Evil",
-      "slug": null,
-      "entityType": "power-icon",
-      "role": null,
-      "owner": null,
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "power.terrifier",
-      "name": "Bag of Toys",
       "slug": null,
       "entityType": "power-icon",
       "role": null,
@@ -682,179 +672,9 @@
       "possibleLocalFiles": []
     },
     {
-      "id": "addon.terrifier.art-crispies",
-      "name": "Art Crispies",
-      "slug": "terrifier-art-crispies",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.duct-tape",
-      "name": "Duct Tape",
-      "slug": "terrifier-duct-tape",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.wacky-jacks",
-      "name": "Wacky Jacks",
-      "slug": "terrifier-wacky-jacks",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.blackened-heart",
-      "name": "Blackened Heart",
-      "slug": "terrifier-blackened-heart",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.explosive-gift",
-      "name": "Explosive Gift",
-      "slug": "terrifier-explosive-gift",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.candy-head-bowl",
-      "name": "Candy Head Bowl",
-      "slug": "terrifier-candy-head-bowl",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.dead-opossum",
-      "name": "Dead Opossum",
-      "slug": "terrifier-dead-opossum",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.emily",
-      "name": "Emily",
-      "slug": "terrifier-emily",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.thornton-salt",
-      "name": "Thornton Salt",
-      "slug": "terrifier-thornton-salt",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
       "id": "addon.terrifier.victoria-s-eye",
       "name": "Victoria's Eye",
       "slug": "terrifier-victoria-s-eye",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.bloodstained-bullet",
-      "name": "Bloodstained Bullet",
-      "slug": "terrifier-bloodstained-bullet",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.brooke-s-pustule",
-      "name": "Brooke's Pustule",
-      "slug": "terrifier-brooke-s-pustule",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.burnt-wings",
-      "name": "Burnt Wings",
-      "slug": "terrifier-burnt-wings",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.shiny-tricycle",
-      "name": "Shiny Tricycle",
-      "slug": "terrifier-shiny-tricycle",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.sienna-s-flesh",
-      "name": "Sienna's Flesh",
-      "slug": "terrifier-sienna-s-flesh",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.allie-s-scalp",
-      "name": "Allie's Scalp",
-      "slug": "terrifier-allie-s-scalp",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.bottle-of-bleach",
-      "name": "Bottle of Bleach",
-      "slug": "terrifier-bottle-of-bleach",
-      "entityType": "addon-icon",
-      "role": null,
-      "owner": "The Terrifier",
-      "currentArtwork": null,
-      "possibleLocalFiles": []
-    },
-    {
-      "id": "addon.terrifier.mike-s-phone",
-      "name": "Mike's Phone",
-      "slug": "terrifier-mike-s-phone",
       "entityType": "addon-icon",
       "role": null,
       "owner": "The Terrifier",
@@ -983,21 +803,21 @@
     },
     "killerPowers": {
       "entityCount": 45,
-      "localDbdMatches": 30,
-      "localDbdCoveragePercent": 66.67,
-      "registeredImageCoverage": 43,
-      "registeredImageCoveragePercent": 95.56,
-      "functionalOrPlaceholderFallbacks": 2,
-      "localSourceFiles": 111
+      "localDbdMatches": 31,
+      "localDbdCoveragePercent": 68.89,
+      "registeredImageCoverage": 44,
+      "registeredImageCoveragePercent": 97.78,
+      "functionalOrPlaceholderFallbacks": 1,
+      "localSourceFiles": 112
     },
     "killerPowerAddons": {
       "entityCount": 900,
-      "localDbdMatches": 869,
-      "localDbdCoveragePercent": 96.56,
-      "registeredImageCoverage": 880,
-      "registeredImageCoveragePercent": 97.78,
-      "functionalOrPlaceholderFallbacks": 20,
-      "localSourceFiles": 969
+      "localDbdMatches": 886,
+      "localDbdCoveragePercent": 98.44,
+      "registeredImageCoverage": 897,
+      "registeredImageCoveragePercent": 99.67,
+      "functionalOrPlaceholderFallbacks": 3,
+      "localSourceFiles": 986
     },
     "survivorItems": {
       "entityCount": 6,
@@ -1016,8 +836,8 @@
       "localDbdMatches": 0,
       "localDbdCoveragePercent": 0,
       "functionalOrPlaceholderFallbacks": 0,
-      "localSourceFiles": 969,
-      "roleUnclassifiedFiles": 969,
+      "localSourceFiles": 986,
+      "roleUnclassifiedFiles": 986,
       "sourceSnapshotVersion": "10.2.2",
       "status": "Compatibility-group counts are referenced; individual Survivor Item Add-ons and their local art are not ingested. ItemAddons files remain classified as Killer Power Add-ons only when exact matching succeeded."
     },
@@ -1052,14 +872,14 @@
     }
   },
   "matching": {
-    "matchedEntityMappings": 1344,
-    "matchedSourceFiles": 1346,
+    "matchedEntityMappings": 1362,
+    "matchedSourceFiles": 1364,
     "ambiguousFiles": 0,
     "unusedOrNotSelectedFiles": 387,
-    "localUnmatchedEntityCount": 57,
+    "localUnmatchedEntityCount": 39,
     "statusCounts": {
       "duplicate-source-file": 2,
-      "matched": 1344,
+      "matched": 1362,
       "recognized-alias-not-selected": 4,
       "unmatched": 383
     },
@@ -1148,9 +968,9 @@
     ]
   },
   "optimizedAssets": {
-    "matchedLocalRecords": 1344,
-    "responsiveDerivativeCount": 2865,
-    "responsiveDerivativeBytes": 41576164,
+    "matchedLocalRecords": 1362,
+    "responsiveDerivativeCount": 2901,
+    "responsiveDerivativeBytes": 41871602,
     "generation": "Hash-addressed WebP derivatives are reused when the local source hash is unchanged; original PNGs remain untouched."
   }
 }
