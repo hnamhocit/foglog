@@ -1,0 +1,28 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import KillerDetails from '../../components/KillerDetails.jsx';
+import killers from '../../data/repositories/killers.js';
+import powers from '../../data/repositories/powers.js';
+import perks from '../../data/repositories/perks.js';
+import addons from '../../data/repositories/addons.js';
+import builds from '../../data/repositories/builds.js';
+import guides from '../../data/repositories/guides.js';
+import loreEntries from '../../data/repositories/lore.js';
+import chapters from '../../data/repositories/chapters.js';
+
+export function getStaticPaths() {
+  return killers.map((killer, index) => ({ params: { slug: killer.slug }, props: { killer, caseNumber: String(index + 1).padStart(2, '0') } }));
+}
+
+const { killer, caseNumber } = Astro.props;
+const power = powers.find((entry) => entry.killerId === killer.id);
+const killerPerks = perks;
+const killerAddons = addons.filter((entry) => entry.killerId === killer.id);
+const killerBuilds = builds.filter((entry) => entry.killerId === killer.id);
+const guide = guides.find((entry) => entry.killerId === killer.id);
+const lore = loreEntries.find((entry) => entry.killerId === killer.id);
+const chapter = chapters.find((entry) => entry.id === killer.chapterId);
+---
+<SiteLayout title={`${killer.localizedName || killer.name} (${killer.name}) — Killer Guide | FOGLOG`} description={`Hồ sơ ${killer.name} trong Dead by Daylight: sức mạnh, Perk riêng, Add-on, hướng dẫn chơi và lore. Mức xác minh được ghi rõ theo phiên bản 10.3.1.`}>
+  <KillerDetails killer={killer} chapter={chapter} power={power} perks={killerPerks} addons={killerAddons} builds={killerBuilds} guide={guide} lore={lore} caseNumber={caseNumber} />
+</SiteLayout>

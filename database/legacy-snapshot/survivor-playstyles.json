@@ -1,0 +1,14 @@
+[
+  { "id": "chase", "name": "Truy đuổi", "nameEn": "Chase" },
+  { "id": "generator", "name": "Tiến độ máy", "nameEn": "Generator progression" },
+  { "id": "stealth", "name": "Ẩn nấp", "nameEn": "Stealth" },
+  { "id": "healing", "name": "Hồi máu", "nameEn": "Healing" },
+  { "id": "altruism", "name": "Cứu trợ", "nameEn": "Altruism" },
+  { "id": "information", "name": "Thông tin", "nameEn": "Information" },
+  { "id": "team-support", "name": "Hỗ trợ đội", "nameEn": "Team support" },
+  { "id": "item", "name": "Quản lý vật phẩm", "nameEn": "Item use" },
+  { "id": "endgame", "name": "Cuối trận", "nameEn": "Endgame" },
+  { "id": "anti-tunnel", "name": "Chống bám đuổi", "nameEn": "Anti-tunnel" },
+  { "id": "solo-queue", "name": "Solo Queue", "nameEn": "Solo Queue" },
+  { "id": "swf", "name": "Phối hợp nhóm", "nameEn": "Coordinated team" }
+]

@@ -1,0 +1,12 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import KillerRoster from '../../components/KillerRoster.jsx';
+import killers from '../../data/repositories/killers.js';
+---
+<SiteLayout title="Killer Roster | FOGLOG" description="Tìm kiếm và lọc toàn bộ Killer trong Dead by Daylight. Dữ liệu thiếu được đánh dấu theo trạng thái kiểm chứng.">
+  <main id="main-content" class="directory-page page-width">
+    <div class="page-title-row"><div><p class="eyebrow">DATABASE / CHARACTER FILES</p><h1>Killer <span>Roster</span></h1><p class="page-lead">Danh sách nhân vật có thể chơi. Roster được xác minh theo nguồn; chapter, độ khó, power và guide được đánh dấu riêng theo tình trạng nội dung.</p></div><div class="directory-count"><strong>{killers.length}</strong><span>KILLER RECORDS</span><small>as of 10.3.1</small></div></div>
+    <KillerRoster killers={killers} client:load />
+    <div class="completeness-callout"><span class="status-flag status-partial">CONTENT COVERAGE</span><p>25 Killer Original có portrait, power icon và bộ 3 unique Perk icon từ trang nhân vật BHVR; 20 Killer Licensed vẫn cần quyền từ bên giữ IP. Cơ chế unique Perk đang được biên tập riêng, nên icon-only chưa được đưa vào Build Creator. Catalog Add-on đầy đủ hiện có cho Trapper, Huntress và Blight.</p></div>
+  </main>
+</SiteLayout>

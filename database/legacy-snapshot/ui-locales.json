@@ -1,0 +1,17 @@
+{
+  "vi": {
+    "nav": ["Trang chủ", "Nhân vật", "Perks", "Loadouts", "Kiến thức", "Lore", "Cập nhật"],
+    "search": "Tìm kiếm",
+    "searchLabel": "Tìm Killer, Perk, Add-on hoặc Build",
+    "searchPlaceholder": "Tên nhân vật, power, chapter…",
+    "localeName": "Tiếng Việt"
+  },
+  "en": {
+    "nav": ["Home", "Characters", "Perks", "Loadouts", "Knowledge", "Lore", "Updates"],
+    "search": "Search",
+    "searchLabel": "Search Killer, Perk, Add-on, or Build",
+    "searchPlaceholder": "Character, power, chapter…",
+    "localeName": "English"
+  },
+  "contentCoverage": "Navigation and search labels are bilingual. Character descriptions, guides, and most reference copy are currently Vietnamese-first."
+}

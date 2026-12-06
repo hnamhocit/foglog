@@ -1,0 +1,18 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import survivorsData from '../../data/repositories/survivors.js';
+import killers from '../../data/repositories/killers.js';
+const survivors = survivorsData.records;
+const originalSurvivors = survivors.filter((entry) => entry.origin === 'original').length;
+const licensedSurvivors = survivors.filter((entry) => entry.origin === 'licensed').length;
+---
+<SiteLayout title="Character Archive | FOGLOG" description="Danh mục nhân vật Dead by Daylight, chia theo Killer và Survivor, với dữ liệu có nguồn và trạng thái xác minh.">
+  <main id="main-content" class="directory-page page-width character-hub">
+    <div class="page-title-row"><div><p class="eyebrow">CHARACTER FILES / ROLE SELECT</p><h1>Character <span>Archive</span></h1><p class="page-lead">Chọn vai trò để duyệt hồ sơ. Killer và Survivor giữ các trường gameplay riêng; dữ liệu chưa có nguồn được ghi rõ.</p></div><div class="directory-count"><strong>{killers.length + survivors.length}</strong><span>CHARACTER FILES</span><small>hai vai trò · version 10.3.1</small></div></div>
+    <div class="character-role-grid">
+      <a class="character-role-card" href="/killers/"><span class="eyebrow">ROLE / 01</span><strong>{killers.length}</strong><h2>Killers</h2><p>Power, Power Add-ons, unique Perks, counterplay và gameplay guides.</p><span class="button button-secondary">Mở Killer roster ↗</span></a>
+      <a class="character-role-card" href="/survivors/"><span class="eyebrow">ROLE / 02</span><strong>{survivors.length}</strong><h2>Survivors</h2><p>{originalSurvivors} Original · {licensedSurvivors} Licensed · gồm Survivor legacy vẫn chơi được với người đã sở hữu.</p><span class="button button-secondary">Mở Survivor roster ↗</span></a>
+    </div>
+    <p class="classification-note">Chọn nhân vật không tạo chỉ số tốc độ, sức khỏe hay Power riêng cho Survivor. Khác biệt xây dựng đến từ Perks và Item được trang bị.</p>
+  </main>
+</SiteLayout>

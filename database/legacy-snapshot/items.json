@@ -1,0 +1,134 @@
+[
+  {
+    "id": "item.med-kit",
+    "slug": "med-kit",
+    "name": "Med-kit",
+    "localizedName": "Bộ cứu thương",
+    "aliases": [
+      "Medkit",
+      "First Aid Kit"
+    ],
+    "family": "healing",
+    "role": "survivor",
+    "summary": "Vật phẩm hỗ trợ hồi máu. Số charge, tốc độ và hiệu quả phụ thuộc vào biến thể cùng Add-on được trang bị.",
+    "addonCountInSourceSnapshot": 14,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.med-kit"
+  },
+  {
+    "id": "item.toolbox",
+    "slug": "toolbox",
+    "name": "Toolbox",
+    "localizedName": "Hộp dụng cụ",
+    "aliases": [
+      "Tool Box",
+      "Toolbox item"
+    ],
+    "family": "repair-and-sabotage",
+    "role": "survivor",
+    "summary": "Có thể dùng cho sửa Máy phát hoặc phá Móc; charge và tốc độ phụ thuộc vào biến thể cùng Add-on.",
+    "addonCountInSourceSnapshot": 11,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.toolbox"
+  },
+  {
+    "id": "item.flashlight",
+    "slug": "flashlight",
+    "name": "Flashlight",
+    "localizedName": "Đèn pin",
+    "aliases": [
+      "Flash light"
+    ],
+    "family": "utility",
+    "role": "survivor",
+    "summary": "Chùm sáng có thể làm Killer bị mù nếu chiếu trúng trong điều kiện thích hợp; pin, độ sáng và độ chính xác thay đổi theo biến thể/Add-on.",
+    "addonCountInSourceSnapshot": 14,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.flashlight"
+  },
+  {
+    "id": "item.map",
+    "slug": "map",
+    "name": "Map",
+    "localizedName": "Bản đồ",
+    "aliases": [
+      "Maps"
+    ],
+    "family": "aura-tracking",
+    "role": "survivor",
+    "summary": "Theo dõi Aura của một số mục tiêu. Phạm vi, loại mục tiêu và cách kích hoạt tùy theo biến thể cùng Add-on.",
+    "addonCountInSourceSnapshot": 9,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.map"
+  },
+  {
+    "id": "item.key",
+    "slug": "key",
+    "name": "Key",
+    "localizedName": "Chìa khóa",
+    "aliases": [
+      "Keys",
+      "Dull Key",
+      "Broken Key",
+      "Skeleton Key"
+    ],
+    "family": "aura-tracking-and-hatch",
+    "role": "survivor",
+    "summary": "Một số biến thể cho phép đọc Aura hoặc mở Hatch khi điều kiện trong Trial cho phép; charge và công dụng khác nhau theo loại chìa khóa.",
+    "addonCountInSourceSnapshot": 9,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.key"
+  },
+  {
+    "id": "item.fog-vial",
+    "slug": "fog-vial",
+    "name": "Fog Vial",
+    "localizedName": "Lọ Sương",
+    "aliases": [
+      "Vigo's Fog Vial",
+      "Vigo’s Fog Vial"
+    ],
+    "family": "concealment",
+    "role": "survivor",
+    "summary": "Tạo một vùng sương có thể che Aura, dấu chân và âm thanh của Survivor bên trong; thời lượng, kích cỡ và charge tùy biến thể/Add-on.",
+    "addonCountInSourceSnapshot": 5,
+    "sourceSnapshotVersion": "10.2.2",
+    "sourceIds": [
+      "dbd-source-items",
+      "patch-10-3-1"
+    ],
+    "verifiedVersion": "10.2.2",
+    "verificationStatus": "source-snapshot; 10.3.1 item interaction cross-check only",
+    "assetId": "local.dbd.item-icon.item.fog-vial"
+  }
+]

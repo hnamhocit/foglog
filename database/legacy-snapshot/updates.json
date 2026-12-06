@@ -1,0 +1,5 @@
+[
+  {"id":"10.3.1","date":"2026-11-27","dateMeaning":"Patch notes published","title":"Patch Notes 10.3.1","summary":"Bản ghi notes chính thức mới nhất được đối chiếu. Trang nguồn tập trung vào thay đổi perk Survivor và sửa lỗi; không thấy thay đổi cân bằng Killer được liệt kê trong ghi chú đã xem.","sourceId":"patch-10-3-1","scope":"official patch notes","verifiedAt":"2026-12-05"},
+  {"id":"10.3.0","date":null,"title":"Patch Notes 10.3.0","summary":"Patch notes có đề cập realm The Subdivisions cùng Hartshorne Mall và nội dung môi trường mới. Ngày phát hành không được chép ở đây vì trường ngày của nguồn chưa được xác minh riêng.","sourceId":"patch-10-3-0","scope":"official patch notes","verifiedAt":"2026-12-05"},
+  {"id":"10.2.0","date":"2026-10-06","title":"10.2.0 Mid-Chapter","summary":"Mid-chapter có nhiều cập nhật Perk. Trong Hex: Blood Favor, điều kiện hiện hành được mô tả là Basic Attack làm Survivor khỏe mạnh bị thương; pallet upright trong 32 m bị khóa 13/14/15 giây theo Tier.","sourceId":"bhvr-10-2","scope":"official mid-chapter notes","verifiedAt":"2026-12-05"}
+]

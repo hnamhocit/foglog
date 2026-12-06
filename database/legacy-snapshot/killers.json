@@ -1,0 +1,3245 @@
+[
+  {
+    "id": "killer.trapper",
+    "slug": "the-trapper",
+    "name": "The Trapper",
+    "localizedName": "Kẻ Gài Bẫy",
+    "realName": "Evan MacMillan",
+    "origin": "original",
+    "chapter": "Base Game",
+    "difficulty": "Easy",
+    "archetypes": [
+      "trap-setup",
+      "map-control",
+      "anti-loop"
+    ],
+    "powerId": "power.trapper",
+    "powerName": "Bear Trap",
+    "weapon": "Cleaver",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-killer-roster",
+        "official-trapper"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.unnerving-presence",
+      "perk.brutal-strength",
+      "perk.agitation"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.trapper",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "official-trapper",
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "verified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.base-game",
+    "backgroundAssetId": "art.trapper.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.trapper",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K01"
+  },
+  {
+    "id": "killer.wraith",
+    "slug": "the-wraith",
+    "name": "The Wraith",
+    "localizedName": "Bóng Ma",
+    "realName": "Philip Ojomo",
+    "origin": "original",
+    "chapter": "Base Game",
+    "difficulty": "Easy",
+    "archetypes": [
+      "stealth",
+      "mobility",
+      "tracking"
+    ],
+    "powerId": "power.wraith",
+    "powerName": "Wailing Bell",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "alternateMovementMps": 6,
+      "alternateMovementLabel": "Cloaked movement",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-wraith"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.wraith-predator",
+      "perk.wraith-bloodhound",
+      "perk.wraith-shadowborn"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.wraith",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "official-wraith",
+      "wiki-wraith",
+      "wiki-release-base-game"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "verified",
+      "power": "verified",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.base-game",
+    "backgroundAssetId": "art.wraith.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.wraith",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K02"
+  },
+  {
+    "id": "killer.hillbilly",
+    "slug": "the-hillbilly",
+    "name": "The Hillbilly",
+    "localizedName": "Kẻ Đồi Trọc",
+    "realName": "Max Thompson Jr.",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.hillbilly",
+    "powerName": "Chainsaw",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 40,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-hillbilly"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.hillbilly.enduring",
+      "perk.hillbilly.lightborn",
+      "perk.hillbilly.tinkerer"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.hillbilly",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-the-hillbilly"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.hillbilly.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.hillbilly",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K03"
+  },
+  {
+    "id": "killer.nurse",
+    "slug": "the-nurse",
+    "name": "The Nurse",
+    "localizedName": "Y Tá",
+    "realName": "Sally Smithson",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase"
+    ],
+    "powerId": "power.nurse",
+    "powerName": "Spencer's Last Breath",
+    "weapon": null,
+    "stats": {
+      "movementMps": 3.85,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "alternateMovementLabel": "Blink movement is variable by charge and pitch; no single speed value",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-nurse"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.nurse.stridor",
+      "perk.nurse.thanatophobia",
+      "perk.nurse.a-nurse-s-calling"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.nurse",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-the-nurse"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.nurse.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.nurse",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K04"
+  },
+  {
+    "id": "killer.shape",
+    "slug": "the-shape",
+    "name": "The Shape",
+    "localizedName": "Kẻ Đeo Mặt Nạ",
+    "realName": "Michael Myers",
+    "origin": "licensed",
+    "chapter": "The HALLOWEEN® Chapter",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "tracking",
+      "chase"
+    ],
+    "powerId": "power.shape",
+    "powerName": "Evil Within",
+    "weapon": "Clawed Kitchen Knife",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "modes": [
+        {
+          "name": "Stalker Mode",
+          "movementMps": 4.2,
+          "terrorRadiusM": 0
+        },
+        {
+          "name": "Pursuer Mode",
+          "movementMps": 4.6,
+          "terrorRadiusM": 16
+        },
+        {
+          "name": "Evil Incarnate",
+          "movementMps": 4.6,
+          "terrorRadiusM": 32
+        }
+      ],
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-shape"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.shape.keep-them-waiting",
+      "perk.shape.see-how-they-run",
+      "perk.shape.cull-the-weak"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.shape",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-shape-stats",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-shape"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.shape",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.shape",
+    "gameAssetCode": "K06"
+  },
+  {
+    "id": "killer.hag",
+    "slug": "the-hag",
+    "name": "The Hag",
+    "localizedName": "Phù Thủy Đầm Lầy",
+    "realName": "Lisa Sherwood",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "trap-setup",
+      "mobility",
+      "map-control"
+    ],
+    "powerId": "power.hag",
+    "powerName": "Blackened Catalyst",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 24,
+      "height": null,
+      "status": "partial",
+      "sourceIds": [
+        "wiki-the-hag"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05",
+      "missingFields": [
+        "height"
+      ]
+    },
+    "uniquePerkIds": [
+      "perk.hag.hex-the-third-seal",
+      "perk.hag.hex-ruin",
+      "perk.hag.hex-devour-hope"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.hag",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-the-hag"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "partial"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.hag.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.hag",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K05"
+  },
+  {
+    "id": "killer.doctor",
+    "slug": "the-doctor",
+    "name": "The Doctor",
+    "localizedName": "Bác Sĩ",
+    "realName": "Herman Carter",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "tracking",
+      "area-denial",
+      "map-control"
+    ],
+    "powerId": "power.doctor",
+    "powerName": "Carter's Spark",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": null,
+      "status": "partial",
+      "sourceIds": [
+        "wiki-the-doctor"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05",
+      "missingFields": [
+        "height"
+      ]
+    },
+    "uniquePerkIds": [
+      "perk.doctor.overwhelming-presence",
+      "perk.doctor.monitor-and-abuse",
+      "perk.doctor.overcharge"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.doctor",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-the-doctor"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "partial"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.doctor.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.doctor",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K07"
+  },
+  {
+    "id": "killer.huntress",
+    "slug": "the-huntress",
+    "name": "The Huntress",
+    "localizedName": "Nữ Thợ Săn",
+    "realName": "Anna",
+    "origin": "original",
+    "chapter": "A Lullaby for the Dark",
+    "difficulty": "Moderate",
+    "archetypes": [
+      "ranged",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.huntress",
+    "powerName": "Hunting Hatchets",
+    "weapon": "Broad Axe",
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 20,
+      "lullabyRadiusM": 45,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-killer-roster",
+        "official-huntress"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.beast-of-prey",
+      "perk.territorial-imperative",
+      "perk.huntress-lullaby"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.huntress",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "official-huntress",
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "verified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.a-lullaby-for-the-dark",
+    "backgroundAssetId": "art.huntress.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.huntress",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K08"
+  },
+  {
+    "id": "killer.cannibal",
+    "slug": "the-cannibal",
+    "name": "The Cannibal",
+    "localizedName": "Kẻ Ăn Thịt",
+    "realName": "Bubba Sawyer",
+    "origin": "licensed",
+    "chapter": "LEATHERFACE™",
+    "difficulty": null,
+    "archetypes": [
+      "chase",
+      "area-denial"
+    ],
+    "powerId": "power.cannibal",
+    "powerName": "Bubba's Chainsaw",
+    "weapon": "Chainsaw",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-cannibal"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05",
+      "missingFields": [
+        "height"
+      ]
+    },
+    "uniquePerkIds": [
+      "perk.cannibal.barbecue-and-chilli",
+      "perk.cannibal.franklins-demise",
+      "perk.cannibal.knock-out"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.cannibal",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-cannibal",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-cannibal"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.cannibal",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.cannibal",
+    "gameAssetCode": "K09"
+  },
+  {
+    "id": "killer.nightmare",
+    "slug": "the-nightmare",
+    "name": "The Nightmare",
+    "localizedName": "Ác Mộng",
+    "realName": "Freddy Krueger",
+    "origin": "licensed",
+    "chapter": "A Nightmare on Elm Street™",
+    "difficulty": null,
+    "archetypes": [
+      "map-control",
+      "stealth",
+      "area-denial"
+    ],
+    "powerId": "power.nightmare",
+    "powerName": "Dream Demon",
+    "weapon": "Clawed Glove",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-nightmare"
+      ],
+      "lullabyRadiusM": 32,
+      "alternateMovementMps": 4,
+      "alternateMovementLabel": "Placing Dream Snares in the Dream World",
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.nightmare.fire-up",
+      "perk.nightmare.remember-me",
+      "perk.nightmare.blood-warden"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.nightmare",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-nightmare"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.nightmare",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K10",
+    "powerAssetId": "local.dbd.power-icon.power.nightmare"
+  },
+  {
+    "id": "killer.pig",
+    "slug": "the-pig",
+    "name": "The Pig",
+    "localizedName": "Kẻ Đeo Mặt Nạ Lợn",
+    "realName": "Amanda Young",
+    "origin": "licensed",
+    "chapter": "The SAW™ Chapter",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "trap-setup",
+      "map-control"
+    ],
+    "powerId": "power.pig",
+    "powerName": "Jigsaw's Baptism",
+    "weapon": "Hidden Blade",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 24,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-pig"
+      ],
+      "modes": [
+        {
+          "name": "Crouched",
+          "movementMps": 4,
+          "note": "Undetectable; Terror Radius fades after 3 seconds"
+        },
+        {
+          "name": "Ambush Dash",
+          "movementMps": 7.1,
+          "note": "Duration 2.3 seconds"
+        }
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.pig.hangmans-trick",
+      "perk.pig.surveillance",
+      "perk.pig.make-your-choice"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.pig",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-pig"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.pig",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K11",
+    "powerAssetId": "local.dbd.power-icon.power.pig"
+  },
+  {
+    "id": "killer.clown",
+    "slug": "the-clown",
+    "name": "The Clown",
+    "localizedName": "Gã Hề",
+    "realName": "Kenneth Chase",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "chase",
+      "area-denial"
+    ],
+    "powerId": "power.clown",
+    "powerName": "The Afterpiece Tonic",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-clown"
+      ],
+      "alternateMovementMps": 2.3,
+      "alternateMovementLabel": "Reloading bottles",
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.clown.bamboozle",
+      "perk.clown.coulrophobia",
+      "perk.clown.pop-goes-the-weasel"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.clown",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.clown.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.clown",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K12"
+  },
+  {
+    "id": "killer.spirit",
+    "slug": "the-spirit",
+    "name": "The Spirit",
+    "localizedName": "Linh Hồn",
+    "realName": "Rin Yamaoka",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "tracking"
+    ],
+    "powerId": "power.spirit",
+    "powerName": "Yamaoka's Haunting",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 24,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-spirit"
+      ],
+      "alternateMovementMps": 7.04,
+      "alternateMovementLabel": "Phase-Walk; Husk emits a 24 m Terror Radius",
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.spirit.spirit-fury",
+      "perk.spirit.hex-haunted-ground",
+      "perk.spirit.rancor"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.spirit",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.spirit.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.spirit",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K13"
+  },
+  {
+    "id": "killer.legion",
+    "slug": "the-legion",
+    "name": "The Legion",
+    "localizedName": "Băng Đảng",
+    "realName": "Frank, Julie, Susie, and Joey",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "tracking",
+      "chase"
+    ],
+    "powerId": "power.legion",
+    "powerName": "Feral Frenzy",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-legion"
+      ],
+      "modes": [
+        {
+          "name": "Feral Frenzy",
+          "movementMps": 5.2,
+          "terrorRadiusM": 40,
+          "note": "Power state"
+        }
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.legion.discordance",
+      "perk.legion.mad-grit",
+      "perk.legion.iron-maiden"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.legion",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.legion.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.legion",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K14"
+  },
+  {
+    "id": "killer.plague",
+    "slug": "the-plague",
+    "name": "The Plague",
+    "localizedName": "Dịch Bệnh",
+    "realName": "Adiris",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "area-denial",
+      "map-control"
+    ],
+    "powerId": "power.plague",
+    "powerName": "Vile Purge",
+    "weapon": null,
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-the-plague"
+      ],
+      "modes": [
+        {
+          "name": "Charging Purge",
+          "movementMps": 3.6,
+          "note": "Vile Purge or Corrupt Purge"
+        },
+        {
+          "name": "Holding / vomiting",
+          "movementMps": 4.4,
+          "note": "Vile Purge or Corrupt Purge"
+        }
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.corrupt-intervention",
+      "perk.plague.infectious-fright",
+      "perk.plague.dark-devotion"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.plague",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.plague.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.plague",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K15"
+  },
+  {
+    "id": "killer.ghost-face",
+    "slug": "the-ghost-face",
+    "name": "The Ghost Face",
+    "localizedName": "Kẻ Mặt Ma",
+    "realName": "Danny Johnson (alias Jed Olsen)",
+    "origin": "licensed",
+    "chapter": "Ghost Face®",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "tracking",
+      "chase"
+    ],
+    "powerId": "power.ghost-face",
+    "powerName": "Night Shroud",
+    "weapon": "Tactical Knife",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 24,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-ghost-face"
+      ],
+      "alternateMovementMps": 4,
+      "alternateMovementLabel": "Crouching",
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.ghost-face.furtive-chase",
+      "perk.ghost-face.im-all-ears",
+      "perk.ghost-face.thrilling-tremors"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.ghost-face",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-ghost-face"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.ghost-face",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K16"
+  },
+  {
+    "id": "killer.demogorgon",
+    "slug": "the-demogorgon",
+    "name": "The Demogorgon",
+    "localizedName": "Demogorgon",
+    "realName": null,
+    "origin": "licensed",
+    "chapter": "Stranger Things",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "tracking"
+    ],
+    "powerId": "power.demogorgon",
+    "powerName": "Of the Abyss",
+    "weapon": "Barbarous Claw",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-demogorgon"
+      ],
+      "alternateMovementMps": 3.86,
+      "alternateMovementLabel": "Channeling Of the Abyss",
+      "notes": [
+        "Shred speed is omitted: the page infobox lists 18.4 m/s while its power trivia lists 19 m/s."
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.demogorgon.cruel-limits",
+      "perk.demogorgon.mindbreaker",
+      "perk.demogorgon.surge"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.demogorgon",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-demogorgon"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "not-applicable",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.demogorgon",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.demogorgon",
+    "gameAssetCode": "K17"
+  },
+  {
+    "id": "killer.oni",
+    "slug": "the-oni",
+    "name": "The Oni",
+    "localizedName": "Quỷ Oni",
+    "realName": "Kazan Yamaoka",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "tracking"
+    ],
+    "powerId": "power.oni",
+    "powerName": "Yamaoka's Wrath",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.oni.zanshin-tactics",
+      "perk.oni.blood-echo",
+      "perk.oni.nemesis"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.oni",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.oni.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.oni",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K18"
+  },
+  {
+    "id": "killer.deathslinger",
+    "slug": "the-deathslinger",
+    "name": "The Deathslinger",
+    "localizedName": "Xạ Thủ",
+    "realName": "Caleb Quinn",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.deathslinger",
+    "powerName": "The Redeemer",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.deathslinger.gearhead",
+      "perk.deathslinger.dead-man-s-switch",
+      "perk.deathslinger.hex-retribution"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.deathslinger",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.deathslinger.chapter-background",
+    "powerAssetId": "power.deathslinger.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K19"
+  },
+  {
+    "id": "killer.executioner",
+    "slug": "the-executioner",
+    "name": "The Executioner",
+    "localizedName": "Đao Phủ",
+    "realName": "Pyramid Head",
+    "origin": "licensed",
+    "chapter": "Silent Hill",
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "anti-loop",
+      "area-denial"
+    ],
+    "powerId": "power.executioner",
+    "powerName": "Rites of Judgement",
+    "weapon": "Great Knife",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-executioner"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.executioner.deathbound",
+      "perk.executioner.forced-penance",
+      "perk.executioner.trail-of-torment"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.executioner",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-executioner"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.executioner",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.executioner",
+    "gameAssetCode": "K20"
+  },
+  {
+    "id": "killer.blight",
+    "slug": "the-blight",
+    "name": "The Blight",
+    "localizedName": "Kẻ Đột Biến",
+    "realName": "Talbot Grimes",
+    "origin": "original",
+    "chapter": "Descend Beyond",
+    "difficulty": "Very Hard",
+    "archetypes": [
+      "mobility",
+      "chase",
+      "map-control"
+    ],
+    "powerId": "power.blight",
+    "powerName": "Blighted Corruption",
+    "weapon": "Bonebuster",
+    "stats": {
+      "movementMps": 4.4,
+      "rushMps": 9.2,
+      "terrorRadiusM": 40,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-killer-roster",
+        "patch-history-2026"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.dragons-grip",
+      "perk.hex-blood-favor",
+      "perk.hex-undying"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.blight",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "official-blight",
+      "wiki-killer-roster",
+      "patch-history-2026"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "verified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.descend-beyond",
+    "backgroundAssetId": "art.blight.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.blight",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K21"
+  },
+  {
+    "id": "killer.twins",
+    "slug": "the-twins",
+    "name": "The Twins",
+    "localizedName": "Cặp Song Sinh",
+    "realName": "Charlotte and Victor Deshayes",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "tracking",
+      "map-control",
+      "mobility"
+    ],
+    "powerId": "power.twins",
+    "powerName": "Blood Bond",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.twins.hoarder",
+      "perk.twins.oppression",
+      "perk.twins.coup-de-grace"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.twins",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.twins.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.twins",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K22"
+  },
+  {
+    "id": "killer.trickster",
+    "slug": "the-trickster",
+    "name": "The Trickster",
+    "localizedName": "Ảo Thuật Gia",
+    "realName": "Hak Ji-woon",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.trickster",
+    "powerName": "Showstopper",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.trickster.starstruck",
+      "perk.trickster.hex-crowd-control",
+      "perk.trickster.no-way-out"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.trickster",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.trickster.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.trickster",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K23"
+  },
+  {
+    "id": "killer.nemesis",
+    "slug": "the-nemesis",
+    "name": "The Nemesis",
+    "localizedName": "Kẻ Báo Thù",
+    "realName": "Nemesis T-Type",
+    "origin": "licensed",
+    "chapter": "Resident Evil™",
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "tracking",
+      "anti-loop"
+    ],
+    "powerId": "power.nemesis",
+    "powerName": "T-Virus",
+    "weapon": "Raw Fists",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-nemesis"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.nemesis.eruption",
+      "perk.nemesis.hysteria",
+      "perk.lethal-pursuer"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.nemesis",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-nemesis"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.nemesis",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K24",
+    "powerAssetId": "local.dbd.power-icon.power.nemesis"
+  },
+  {
+    "id": "killer.cenobite",
+    "slug": "the-cenobite",
+    "name": "The Cenobite",
+    "localizedName": "Kẻ Xiềng Xích",
+    "realName": "Elliot Spencer",
+    "origin": "licensed",
+    "chapter": "Hellraiser™",
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "map-control",
+      "tracking"
+    ],
+    "powerId": "power.cenobite",
+    "powerName": "Summons of Pain",
+    "weapon": "Hook & Chain",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-cenobite"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.cenobite.deadlock",
+      "perk.cenobite.hex-plaything",
+      "perk.cenobite.gift-of-pain"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.cenobite",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-cenobite"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.cenobite",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.cenobite",
+    "gameAssetCode": "K25"
+  },
+  {
+    "id": "killer.artist",
+    "slug": "the-artist",
+    "name": "The Artist",
+    "localizedName": "Nghệ Sĩ",
+    "realName": "Carmina Mora",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "map-control",
+      "tracking"
+    ],
+    "powerId": "power.artist",
+    "powerName": "Birds of Torment",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.artist.grim-embrace",
+      "perk.pain-resonance",
+      "perk.artist.hex-pentimento"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.artist",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.artist.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.artist",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K26"
+  },
+  {
+    "id": "killer.onryo",
+    "slug": "the-onryo",
+    "name": "The Onryō",
+    "localizedName": "Oán Linh",
+    "realName": "Sadako Yamamura",
+    "origin": "licensed",
+    "chapter": "Ringu",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "mobility",
+      "map-control"
+    ],
+    "powerId": "power.onryo",
+    "powerName": "Deluge of Fear",
+    "weapon": "Ring of Fury",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-onryo"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.onryo.call-of-brine",
+      "perk.onryo.merciless-storm",
+      "perk.onryo.floods-of-rage"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.onryo",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-onryo"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.onryo",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.onryo",
+    "gameAssetCode": "K27"
+  },
+  {
+    "id": "killer.dredge",
+    "slug": "the-dredge",
+    "name": "The Dredge",
+    "localizedName": "Khối U Ám",
+    "realName": null,
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "stealth",
+      "map-control"
+    ],
+    "powerId": "power.dredge",
+    "powerName": "Reign of Darkness",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.dredge.darkness-revealed",
+      "perk.dredge.dissolution",
+      "perk.dredge.septic-touch"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.dredge",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.dredge.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.dredge",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K28"
+  },
+  {
+    "id": "killer.mastermind",
+    "slug": "the-mastermind",
+    "name": "The Mastermind",
+    "localizedName": "Thiên Tài",
+    "realName": "Albert Wesker",
+    "origin": "licensed",
+    "chapter": "Resident Evil: Project W",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.mastermind",
+    "powerName": "Virulent Bound",
+    "weapon": "Combat Knife",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-mastermind"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.mastermind.awakened-awareness",
+      "perk.mastermind.superior-anatomy",
+      "perk.mastermind.terminus"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.mastermind",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-mastermind"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.mastermind",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.mastermind",
+    "gameAssetCode": "K29"
+  },
+  {
+    "id": "killer.knight",
+    "slug": "the-knight",
+    "name": "The Knight",
+    "localizedName": "Hiệp Sĩ",
+    "realName": "Tarhos Kovács",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "map-control",
+      "tracking",
+      "area-denial"
+    ],
+    "powerId": "power.knight",
+    "powerName": "Guardia Compagnia",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.knight.nowhere-to-hide",
+      "perk.knight.hex-face-the-darkness",
+      "perk.knight.hubris"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.knight",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.knight.chapter-background",
+    "powerAssetId": "power.knight.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K30"
+  },
+  {
+    "id": "killer.skull-merchant",
+    "slug": "the-skull-merchant",
+    "name": "The Skull Merchant",
+    "localizedName": "Thương Nhân Sọ",
+    "realName": "Adriana Imai",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "tracking",
+      "map-control",
+      "area-denial"
+    ],
+    "powerId": "power.skull-merchant",
+    "powerName": "Eyes in the Sky",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.skull-merchant.game-afoot",
+      "perk.skull-merchant.thwack",
+      "perk.skull-merchant.leverage"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.skull-merchant",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.skull-merchant.chapter-background",
+    "powerAssetId": "power.skull-merchant.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K31"
+  },
+  {
+    "id": "killer.singularity",
+    "slug": "the-singularity",
+    "name": "The Singularity",
+    "localizedName": "Điểm Kỳ Dị",
+    "realName": "HUX-A7-13",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "tracking",
+      "mobility",
+      "map-control"
+    ],
+    "powerId": "power.singularity",
+    "powerName": "Quantum Instantiation",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.singularity.genetic-limits",
+      "perk.singularity.forced-hesitation",
+      "perk.singularity.machine-learning"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.singularity",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.singularity.chapter-background",
+    "powerAssetId": "local.dbd.power-icon.power.singularity",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K32"
+  },
+  {
+    "id": "killer.xenomorph",
+    "slug": "the-xenomorph",
+    "name": "The Xenomorph",
+    "localizedName": "Sinh Vật Ngoài Hành Tinh",
+    "realName": null,
+    "origin": "licensed",
+    "chapter": "Alien™",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "anti-loop",
+      "map-control"
+    ],
+    "powerId": "power.xenomorph",
+    "powerName": "Hidden Pursuit",
+    "weapon": "Lithe Arm",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-xenomorph"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.xenomorph.alien-instinct",
+      "perk.xenomorph.rapid-brutality",
+      "perk.xenomorph.ultimate-weapon"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.xenomorph",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-xenomorph"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "not-applicable",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.xenomorph",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K33",
+    "powerAssetId": "local.dbd.power-icon.power.xenomorph"
+  },
+  {
+    "id": "killer.good-guy",
+    "slug": "the-good-guy",
+    "name": "The Good Guy",
+    "localizedName": "Chucky",
+    "realName": "Charles Lee Ray",
+    "origin": "licensed",
+    "chapter": "CHUCKY™",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.good-guy",
+    "powerName": "Playtime's Over",
+    "weapon": "Kitchen Knife",
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 32,
+      "height": "Short",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-good-guy"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.good-guy.two-can-play",
+      "perk.good-guy.friends-til-the-end",
+      "perk.good-guy.batteries-included"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-source-unverified",
+      "assetId": "art.good-guy.portrait",
+      "url": null,
+      "sourceType": "user-provided",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-good-guy"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-source-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.good-guy",
+    "addonCatalogStatus": "complete"
+  },
+  {
+    "id": "killer.unknown",
+    "slug": "the-unknown",
+    "name": "The Unknown",
+    "localizedName": "Kẻ Chưa Biết",
+    "realName": null,
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "mobility",
+      "tracking"
+    ],
+    "powerId": "power.unknown",
+    "powerName": "UVX",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.unknown.unbound",
+      "perk.unknown.unforeseen",
+      "perk.unknown.undone"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.unknown",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.unknown.chapter-background",
+    "powerAssetId": "power.unknown.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K35"
+  },
+  {
+    "id": "killer.lich",
+    "slug": "the-lich",
+    "name": "The Lich",
+    "localizedName": "Lich",
+    "realName": "Vecna",
+    "origin": "licensed",
+    "chapter": "Dungeons & Dragons™",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "ranged",
+      "tracking"
+    ],
+    "powerId": "power.lich",
+    "powerName": "Vile Darkness",
+    "weapon": "Afterthought Dagger",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-lich"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.lich.weave-attunement",
+      "perk.lich.languid-touch",
+      "perk.lich.dark-arrogance"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.lich",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-lich"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.lich",
+    "addonCatalogStatus": "complete",
+    "powerAssetId": "local.dbd.power-icon.power.lich",
+    "gameAssetCode": "K36"
+  },
+  {
+    "id": "killer.dark-lord",
+    "slug": "the-dark-lord",
+    "name": "The Dark Lord",
+    "localizedName": "Chúa Tể Bóng Tối",
+    "realName": "Dracula",
+    "origin": "licensed",
+    "chapter": "Castlevania",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "ranged",
+      "stealth"
+    ],
+    "powerId": "power.dark-lord",
+    "powerName": "Vampiric Shift",
+    "weapon": "Pale Claws",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-dark-lord"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.dark-lord.wretched-fate",
+      "perk.dark-lord.human-greed",
+      "perk.dark-lord.dominance"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-source-unverified",
+      "assetId": "art.dark-lord.portrait",
+      "url": null,
+      "sourceType": "user-provided",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-dark-lord"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-source-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.dark-lord",
+    "addonCatalogStatus": "complete"
+  },
+  {
+    "id": "killer.houndmaster",
+    "slug": "the-houndmaster",
+    "name": "The Houndmaster",
+    "localizedName": "Chủ Nhân Chó Săn",
+    "realName": "Portia Maye",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "tracking",
+      "mobility",
+      "chase"
+    ],
+    "powerId": "power.houndmaster",
+    "powerName": "Scent of Blood",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.houndmaster.all-shaking-thunder",
+      "perk.houndmaster.scourge-hook-jagged-compass",
+      "perk.houndmaster.no-quarter"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.houndmaster",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.houndmaster.chapter-background",
+    "powerAssetId": "power.houndmaster.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K38"
+  },
+  {
+    "id": "killer.ghoul",
+    "slug": "the-ghoul",
+    "name": "The Ghoul",
+    "localizedName": "Ngạ Quỷ",
+    "realName": "Ken Kaneki",
+    "origin": "licensed",
+    "chapter": "Tokyo Ghoul",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "chase",
+      "anti-loop"
+    ],
+    "powerId": "power.ghoul",
+    "powerName": "One-Eyed Terror",
+    "weapon": "Kagune",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 40,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-ghoul"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.ghoul.nothing-but-misery",
+      "perk.ghoul.forever-entwined",
+      "perk.ghoul.none-are-free"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.ghoul",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-ghoul"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.ghoul",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K39"
+  },
+  {
+    "id": "killer.animatronic",
+    "slug": "the-animatronic",
+    "name": "The Animatronic",
+    "localizedName": "Người Máy Rạp Hát",
+    "realName": "William Afton",
+    "origin": "licensed",
+    "chapter": "Five Nights at Freddy’s",
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "tracking",
+      "map-control"
+    ],
+    "powerId": "power.animatronic",
+    "powerName": "Fazbear's Fright",
+    "weapon": "Fire Axe",
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 32,
+      "height": "Tall",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-animatronic"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.animatronic.help-wanted",
+      "perk.animatronic.phantom-fear",
+      "perk.animatronic.haywire"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.animatronic",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-animatronic"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.animatronic",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K40"
+  },
+  {
+    "id": "killer.krasue",
+    "slug": "the-krasue",
+    "name": "The Krasue",
+    "localizedName": "Krasue",
+    "realName": "Burong Sukapat",
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "mobility",
+      "tracking"
+    ],
+    "powerId": "power.krasue",
+    "powerName": "Unbodied Flesh",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.krasue.hex-overture-of-doom",
+      "perk.krasue.ravenous",
+      "perk.krasue.wandering-eye"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.krasue",
+      "url": null,
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceType": "user-provided-local",
+      "permissionStatus": "user-provided-local-unverified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": null,
+    "powerAssetId": "power.krasue.icon",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K41"
+  },
+  {
+    "id": "killer.first",
+    "slug": "the-first",
+    "name": "The First",
+    "localizedName": "Kẻ Đầu Tiên",
+    "realName": "Henry Creel",
+    "origin": "licensed",
+    "chapter": "Stranger Things Chapter 2",
+    "difficulty": null,
+    "archetypes": [
+      "mobility",
+      "tracking",
+      "area-denial"
+    ],
+    "powerId": "power.first",
+    "powerName": "Test Subject #001",
+    "weapon": "Foul Intent",
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-first"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.first.turn-back-the-clock",
+      "perk.first.secret-project",
+      "perk.first.hive-mind"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.first",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-first"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.first",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K42"
+  },
+  {
+    "id": "killer.slasher",
+    "slug": "the-slasher",
+    "name": "The Slasher",
+    "localizedName": "Kẻ Chém Giết",
+    "realName": "Jason Voorhees",
+    "origin": "licensed",
+    "chapter": "Jason",
+    "difficulty": null,
+    "archetypes": [
+      "stealth",
+      "tracking",
+      "chase"
+    ],
+    "powerId": "power.slasher",
+    "powerName": "Omnipresent Evil",
+    "weapon": "Classic Machete",
+    "stats": {
+      "movementMps": 4.4,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-slasher"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.slasher.scared-to-death",
+      "perk.slasher.silent-shadow",
+      "perk.slasher.rampage"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-local-unverified",
+      "assetId": "local.dbd.killer-portrait.killer.slasher",
+      "url": null,
+      "sourceType": "user-provided-local",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh.",
+      "permissionStatus": "user-provided-local-unverified",
+      "attribution": "User-provided local artwork; creator and rights not independently verified",
+      "sourceNote": "User-provided local DBD collection in public/DBD, included at the project owner’s explicit instruction. Original creator, copyright status, and license are not independently verified."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-slasher"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-local-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.slasher",
+    "addonCatalogStatus": "complete",
+    "gameAssetCode": "K43"
+  },
+  {
+    "id": "killer.judgment",
+    "slug": "the-judgment",
+    "name": "The Judgment",
+    "localizedName": "Phán Quan",
+    "realName": null,
+    "origin": "original",
+    "chapter": null,
+    "difficulty": null,
+    "archetypes": [
+      "ranged",
+      "area-denial",
+      "tracking"
+    ],
+    "powerId": "power.judgment",
+    "powerName": "Will of the Gods",
+    "weapon": null,
+    "stats": {
+      "movementMps": null,
+      "terrorRadiusM": null,
+      "height": null,
+      "status": "unverified",
+      "sourceIds": []
+    },
+    "uniquePerkIds": [
+      "perk.judgment.celestial-witness",
+      "perk.judgment.hex-under-your-thumb",
+      "perk.judgment.lay-waste"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "displayed-under-noncommercial-guidance",
+      "assetId": "art.judgment.portrait",
+      "url": "https://deadbydaylight.com/static/31dfb99c3863c874547592463c4785b7/77ac4/DBD_UDON_CHAPTER_STAND_ALONE_RENDERS_WEB_ASSETS_THE_JUDGMENT_CHARACTER_ONLY_af1b049c5a.png",
+      "attribution": "Behaviour Interactive · fan-content guidance, noncommercial use"
+    },
+    "sourceIds": [
+      "wiki-killer-roster"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "unverified",
+      "difficulty": "unverified",
+      "power": "partial",
+      "uniquePerks": "verified",
+      "artwork": "noncommercial-fan-content-guidance",
+      "archetypes": "editorial-classification",
+      "realName": "unverified",
+      "weapon": "unverified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "unverified"
+    },
+    "chapterId": null,
+    "backgroundAssetId": "art.judgment.chapter-background",
+    "powerAssetId": "power.judgment.icon",
+    "addonCatalogStatus": "complete"
+  },
+  {
+    "id": "killer.terrifier",
+    "slug": "the-terrifier",
+    "name": "The Terrifier",
+    "localizedName": "Gã Hề Sát Nhân",
+    "realName": "Art the Clown",
+    "origin": "licensed",
+    "chapter": "Terrifier",
+    "difficulty": null,
+    "archetypes": [
+      "chase",
+      "ranged",
+      "area-denial"
+    ],
+    "powerId": "power.terrifier",
+    "powerName": "Bag of Toys",
+    "weapon": "Spiked Table Leg",
+    "stats": {
+      "movementMps": 4.6,
+      "terrorRadiusM": 32,
+      "height": "Average",
+      "status": "verified",
+      "sourceIds": [
+        "wiki-profile-terrifier"
+      ],
+      "verifiedVersion": "10.3.1",
+      "lastVerifiedAt": "2026-12-05"
+    },
+    "uniquePerkIds": [
+      "perk.terrifier.laughingstock",
+      "perk.terrifier.kill-spree",
+      "perk.terrifier.funny-business"
+    ],
+    "contentStatus": "partial",
+    "artwork": {
+      "status": "user-provided-source-unverified",
+      "assetId": "art.terrifier.portrait",
+      "url": null,
+      "sourceType": "user-provided",
+      "note": "Ảnh do người dùng cung cấp; nguồn và quyền sử dụng gốc chưa được xác minh."
+    },
+    "sourceIds": [
+      "wiki-killer-roster",
+      "wiki-licensed-character-franchises",
+      "bhvr-fan-content-guidelines",
+      "bhvr-terms-of-use-fan-content",
+      "wiki-profile-terrifier"
+    ],
+    "verification": {
+      "roster": "verified",
+      "name": "verified",
+      "origin": "verified",
+      "localizedName": "editorial-translation",
+      "chapter": "verified",
+      "difficulty": "unverified",
+      "power": "verified-core",
+      "uniquePerks": "verified",
+      "artwork": "user-provided-source-unverified",
+      "archetypes": "editorial-classification",
+      "realName": "verified",
+      "weapon": "verified",
+      "addons": "verified",
+      "guides": "editorial-guide",
+      "lore": "editorial-summary",
+      "stats": "verified"
+    },
+    "chapterId": "chapter.terrifier",
+    "addonCatalogStatus": "complete"
+  }
+]

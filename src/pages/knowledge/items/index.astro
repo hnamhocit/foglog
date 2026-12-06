@@ -1,0 +1,66 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import GameAsset from '../../../components/GameAsset.jsx';
+import items from '../../../data/repositories/items.js';
+import itemInteractions from '../../../data/repositories/item-interactions.js';
+import references from '../../../data/repositories/references.js';
+
+const itemAddonCount = items.reduce((sum, item) => sum + item.addonCountInSourceSnapshot, 0);
+const itemById = new Map(items.map((item) => [item.id, item]));
+const source = (id) => references.find((entry) => entry.id === id);
+---
+<SiteLayout title="Items & Item Add-ons | FOGLOG" description="Tra cứu nhóm Survivor Item, tương thích Item Add-on và thay đổi Item trong Dead by Daylight.">
+  <main id="main-content" class="directory-page page-width knowledge-reference-page">
+    <a class="knowledge-back-link" href="/knowledge/">← Knowledge Archive</a>
+    <header class="knowledge-reference-header">
+      <p class="eyebrow">SURVIVOR EQUIPMENT / FIELD REFERENCE</p>
+      <h1>Items <span>&amp; Add-ons</span></h1>
+      <p class="page-lead">Sáu nhóm vật phẩm mang vào Trial, cách phân chia Add-on tương thích và các tương tác được ghi rõ trong patch 10.3.1.</p>
+      <div class="knowledge-reference-stats"><span><strong>{items.length}</strong> nhóm Item</span><span><strong>{itemAddonCount}</strong> Add-on trong snapshot 10.2.2</span><span>Game data <strong>10.3.1</strong></span></div>
+    </header>
+
+    <section class="knowledge-reference-section" aria-labelledby="item-groups-title">
+      <div class="knowledge-section-heading"><div><p class="eyebrow">SURVIVOR LOADOUT</p><h2 id="item-groups-title">Vật phẩm theo công dụng</h2></div><p>Biến thể Item có charge và thông số khác nhau; nội dung dưới đây mô tả nhóm, không gộp chúng thành một giá trị cơ bản.</p></div>
+      <div class="knowledge-item-grid">
+        {items.map((item) => <article class="knowledge-item-entry">
+          <GameAsset entityId={item.id} assetId={item.assetId} alt={`${item.name} item icon`} fit="contain" className="knowledge-entry-icon" sizes="72px" />
+          <div class="knowledge-entry-content">
+            <p class="knowledge-entry-meta">{item.family.replaceAll('-', ' ')} <span>· Survivor</span></p>
+            <h3>{item.name}</h3>
+            <p class="knowledge-entry-localized">{item.localizedName}</p>
+            <p>{item.summary}</p>
+            <span class="knowledge-addon-count">{item.addonCountInSourceSnapshot} Add-on tương thích trong snapshot 10.2.2</span>
+          </div>
+        </article>)}
+      </div>
+    </section>
+
+    <section class="knowledge-reference-section knowledge-patch-section" aria-labelledby="item-patch-title">
+      <div class="knowledge-section-heading"><div><p class="eyebrow">OFFICIAL PATCH / 10.3.1</p><h2 id="item-patch-title">Tương tác với Best Gift Ever</h2></div><p>Perk này bắt đầu Trial với 4/5/6 Token. Lần đầu thả một Item thuộc mỗi loại sẽ tiêu hao 1 Token và Item bị tiêu thụ.</p></div>
+      <div class="knowledge-patch-grid">
+        {itemInteractions.map((entry) => { const item = itemById.get(entry.id); return <article class="knowledge-patch-entry">
+          <GameAsset entityId={item.id} assetId={item.assetId} alt="" decorative fit="contain" className="knowledge-patch-icon" sizes="48px" />
+          <div><h3>{item.name}</h3><p>{entry.effect}</p></div>
+        </article>; })}
+      </div>
+      <p class="knowledge-source-note">Nguồn chính thức ghi nhận các hiệu ứng này cho Best Gift Ever; chúng không phải hiệu ứng mặc định của Item.</p>
+    </section>
+
+    <section class="knowledge-reference-section" aria-labelledby="addon-groups-title">
+      <div class="knowledge-section-heading"><div><p class="eyebrow">COMPATIBILITY</p><h2 id="addon-groups-title">Nhóm Item Add-on</h2></div><p>Add-on chỉ tương thích với đúng loại Item. Các số dưới đây là số lượng của bản dữ liệu nguồn 10.2.2, không phải bản đếm đã xác minh lại cho 10.3.1.</p></div>
+      <div class="knowledge-addon-groups">
+        {items.map((item) => <div class="knowledge-addon-group">
+          <GameAsset entityId={item.id} assetId={item.assetId} alt="" decorative fit="contain" className="knowledge-addon-group-icon" sizes="48px" />
+          <strong>{item.name}</strong><span>{item.addonCountInSourceSnapshot} Add-ons</span>
+        </div>)}
+      </div>
+      <div class="knowledge-catalog-note"><p>FOGLOG đã ghi nhận nhóm tương thích, nhưng chưa nhập từng bản ghi Add-on, hiệu ứng, độ hiếm hoặc icon riêng. Bộ local hiện có chưa phân loại được ảnh Survivor Item Add-on một cách an toàn; các ảnh trong <code>ItemAddons/</code> chỉ được gán cho Killer khi khớp chính xác.</p><a href={source('dbd-source-items')?.url} target="_blank" rel="noreferrer">Mở danh mục Items/Add-ons của DBD Source ↗</a></div>
+    </section>
+
+    <details class="knowledge-source-disclosure"><summary>Nguồn và tình trạng đối chiếu</summary><ul>
+      <li><a href={source('patch-10-3-1')?.url} target="_blank" rel="noreferrer">Patch Notes 10.3.1 — Behaviour Interactive</a>: hiệu ứng Best Gift Ever được trích thành tóm tắt tiếng Việt.</li>
+      <li><a href={source('dbd-source-items')?.url} target="_blank" rel="noreferrer">Items — DBD Source</a>: snapshot build 10.2.2-3889370, dùng cho nhóm công dụng và đếm Add-on. Đây là nguồn cộng đồng không chính thức, chưa tái xác minh từng biến thể ở 10.3.1.</li>
+      <li>Icon là file local do chủ dự án cung cấp; tác giả và quyền sử dụng chưa được xác minh độc lập.</li>
+    </ul></details>
+  </main>
+</SiteLayout>

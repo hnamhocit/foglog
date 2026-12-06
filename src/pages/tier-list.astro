@@ -1,0 +1,9 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import TierSwitcher from '../components/TierSwitcher.jsx';
+import killers from '../data/repositories/killers.js';
+import ranking from '../data/repositories/killer-tier-rankings.js';
+import references from '../data/repositories/references.js';
+const sourceRefs = ranking.sourceIds.map((id) => references.find((reference) => reference.id === id)).filter(Boolean);
+---
+<SiteLayout title="Killer Tier Workshop | FOGLOG" description="Bảng Killer theo tier list Patch 10.3.0 bạn cung cấp; tạo bảng cá nhân bằng cách kéo thả."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">DEFAULT REFERENCE / PERSONAL BOARD</p><h1>Killer <span>Tier Board</span></h1><p class="page-lead">Bảng mặc định theo tier list Patch 10.3.0 trong ảnh bạn gửi. Kéo thả để tạo bảng riêng; ranking cá nhân và bảng lore được lưu riêng.</p></div><div class="directory-count"><strong>{killers.length}</strong><span>KILLERS</span><small>{ranking.version} roster</small></div></div><TierSwitcher killers={killers} ranking={ranking} sourceRefs={sourceRefs} client:load /><div class="completeness-callout"><span class="status-flag status-partial">THAM KHẢO · KHÔNG CHÍNH THỨC</span><p>Bảng mặc định chép lại các hạng trong ảnh Patch 10.3.0 bạn cung cấp; tên tác giả và đường dẫn nguồn không hiển thị trong ảnh nên FOGLOG không gán bảng này cho nguồn khác. Đây là ranking tham khảo, không phải đánh giá độc lập hay thống kê chính thức. Độ khó thao tác, như flick của The Judgment, không tự quyết định tier sức mạnh.</p></div></main></SiteLayout>

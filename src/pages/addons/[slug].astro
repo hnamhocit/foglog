@@ -1,0 +1,9 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import AddonDetails from '../../components/AddonDetails.jsx';
+import addons from '../../data/repositories/addons.js';
+import builds from '../../data/repositories/builds.js';
+export function getStaticPaths(){return addons.map((addon)=>({params:{slug:addon.slug},props:{addon}}));}
+const {addon}=Astro.props;
+---
+<SiteLayout title={`${addon.name} — ${addon.killerName} Add-on | FOGLOG`} description={`Tra cứu Add-on ${addon.name} của ${addon.killerName} trong Dead by Daylight: độ hiếm, hiệu ứng, điều kiện, tương thích và nguồn theo phiên bản ${addon.verifiedVersion || 'hiện có'}.`}><AddonDetails addon={addon} builds={builds} /></SiteLayout>

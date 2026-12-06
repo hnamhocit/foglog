@@ -1,0 +1,81 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import HomePage from '../components/HomePage.jsx';
+import killers from '../data/repositories/killers.js';
+import survivorData from '../data/repositories/survivors.js';
+import perks from '../data/repositories/perks.js';
+import addons from '../data/repositories/addons.js';
+import builds from '../data/repositories/builds.js';
+import survivorBuildData from '../data/repositories/survivor-builds.js';
+import guides from '../data/repositories/guides.js';
+import lore from '../data/repositories/lore.js';
+import updates from '../data/repositories/updates.js';
+import version from '../data/repositories/game-version.js';
+import functionalIcons from '../data/repositories/functional-icons.js';
+
+const survivors = survivorData.records;
+const featuredCharacter = killers.find((killer) => killer.id === 'killer.huntress') || killers[0];
+const featuredGuides = guides.filter((guide) => {
+  const killer = killers.find((item) => item.id === guide.killerId);
+  return guide.killerId !== featuredCharacter?.id && killer?.artwork?.sourceType === 'user-provided-local';
+}).slice(0, 3);
+const guideKillerIds = new Set(featuredGuides.map((guide) => guide.killerId));
+const featuredKillers = killers.filter((killer) => killer.id !== featuredCharacter?.id && !guideKillerIds.has(killer.id)).slice(0, 6);
+const featuredSurvivors = survivors.slice(0, 6);
+const featuredPerks = [
+  ...perks.filter((perk) => perk.role !== 'survivor').slice(0, 4),
+  ...perks.filter((perk) => perk.role === 'survivor').slice(0, 4),
+];
+const featuredKillerIds = new Set(featuredKillers.map((killer) => killer.id));
+const featuredBuilds = builds.filter((build) => build.killerId !== featuredCharacter?.id && !guideKillerIds.has(build.killerId) && !featuredKillerIds.has(build.killerId)).slice(0, 3);
+const featuredSurvivorBuilds = survivorBuildData.records.slice(0, 3);
+const buildKillerIds = new Set(featuredBuilds.map((build) => build.killerId));
+const buildSurvivorIds = new Set(featuredSurvivorBuilds.map((build) => build.displaySurvivorId));
+const featuredSurvivorIds = new Set(featuredSurvivors.map((survivor) => survivor.id));
+const excludedLoreKillerIds = new Set([featuredCharacter?.id, ...featuredKillerIds, ...guideKillerIds, ...buildKillerIds]);
+const featuredKillerLore = lore.find((entry) => {
+  const killer = killers.find((item) => item.id === entry.killerId);
+  return killer && !excludedLoreKillerIds.has(killer.id) && killer.artwork?.sourceType === 'user-provided-local';
+});
+const loreKiller = featuredKillerLore && killers.find((item) => item.id === featuredKillerLore.killerId);
+const featuredSurvivorLore = survivors.filter((survivor) => !featuredSurvivorIds.has(survivor.id) && !buildSurvivorIds.has(survivor.id) && survivor.loreSummary && survivor.artwork?.sourceType === 'user-provided-local').slice(0, 2);
+const featuredLore = [
+  ...(featuredKillerLore && loreKiller ? [{ id: featuredKillerLore.id, slug: loreKiller.slug, name: loreKiller.name, role: 'killer', entityId: loreKiller.id, assetId: loreKiller.artwork?.assetId, summary: featuredKillerLore.canonicalSummary, href: `/lore/#${loreKiller.slug}` }] : []),
+  ...featuredSurvivorLore.map((survivor) => ({ id: survivor.id, slug: survivor.slug, name: survivor.name, role: 'survivor', entityId: survivor.id, assetId: survivor.artwork?.assetId, summary: survivor.loreSummary, href: `/survivors/${survivor.slug}/#lore` })),
+];
+const featuredUpdates = updates.slice(0, 3);
+
+const homePerkIds = new Set([...featuredPerks.map((perk) => perk.id), ...featuredBuilds.flatMap((build) => build.perkIds), ...featuredSurvivorBuilds.flatMap((build) => build.perkIds)]);
+const homeAddonIds = new Set(featuredBuilds.flatMap((build) => build.addonIds));
+const homePerks = perks.filter((perk) => homePerkIds.has(perk.id));
+const homeAddons = addons.filter((addon) => homeAddonIds.has(addon.id));
+const verifiedPerkCount = perks.filter((perk) => perk.detailsStatus === 'verified').length;
+const perkImageCount = perks.filter((perk) => perk.assetId).length;
+const perkFallbackCount = perks.filter((perk) => !perk.assetId && functionalIcons.entityIcons[perk.id]).length;
+---
+<SiteLayout title="FOGLOG — Dead by Daylight Field Archive" description="Tra cứu Killer, Survivor, Perk, vật phẩm, build, chiến thuật và lore Dead by Daylight bằng tiếng Việt.">
+  <HomePage
+    featuredCharacter={featuredCharacter}
+    featuredKillers={featuredKillers}
+    killerCount={killers.length}
+    featuredSurvivors={featuredSurvivors}
+    survivorCount={survivors.length}
+    featuredPerks={featuredPerks}
+    perkCount={perks.length}
+    verifiedPerkCount={verifiedPerkCount}
+    perkImageCount={perkImageCount}
+    perkFallbackCount={perkFallbackCount}
+    perks={homePerks}
+    addons={homeAddons}
+    killerBuilds={featuredBuilds}
+    survivorBuilds={featuredSurvivorBuilds}
+    buildKillers={killers.filter((killer) => buildKillerIds.has(killer.id))}
+    buildSurvivors={survivors.filter((survivor) => buildSurvivorIds.has(survivor.id))}
+    guideItems={featuredGuides}
+    guideKillers={killers.filter((killer) => guideKillerIds.has(killer.id))}
+    loreItems={featuredLore}
+    updates={featuredUpdates}
+    version={version}
+    client:idle
+  />
+</SiteLayout>

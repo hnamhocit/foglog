@@ -1,0 +1,6 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import BuildWorkshop from '../../components/BuildWorkshop.jsx';
+import builds from '../../data/repositories/builds.js';
+---
+<SiteLayout title="Killer Build Workshop | FOGLOG" description="Tạo, kiểm tra, lưu local và chia sẻ Killer build từ Perk/Add-on records có nguồn."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">LOADOUT LAB / NO ACCOUNT</p><h1>Build <span>Workshop</span></h1><p class="page-lead">Ghép bốn Perk khác nhau, Add-on tương thích theo Killer, xem synergy, lưu trong trình duyệt hoặc tạo link chia sẻ. Build mẫu là gợi ý biên tập, không phải meta tuyệt đối.</p></div><div class="directory-count"><strong>{builds.length}</strong><span>CURATED BUILDS</span><small>version 10.3.1</small></div></div><BuildWorkshop curatedBuilds={builds} client:load /></main></SiteLayout>

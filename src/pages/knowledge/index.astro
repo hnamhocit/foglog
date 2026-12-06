@@ -1,0 +1,36 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import GameAsset from '../../components/GameAsset.jsx';
+import items from '../../data/repositories/items.js';
+import offerings from '../../data/repositories/offerings.js';
+import statusEffects from '../../data/repositories/status-effects.js';
+
+const itemAddonCount = items.reduce((sum, item) => sum + item.addonCountInSourceSnapshot, 0);
+const examples = offerings.slice(0, 3);
+const statusIcons = statusEffects.slice(0, 3);
+---
+<SiteLayout title="Knowledge Archive | FOGLOG" description="Tra cứu Items, Offerings, Status Effects và các hệ thống gameplay Dead by Daylight.">
+  <main id="main-content" class="directory-page page-width knowledge-hub">
+    <div class="page-title-row"><div><p class="eyebrow">FIELD REFERENCE / GAMEPLAY SYSTEMS</p><h1>Knowledge <span>Archive</span></h1><p class="page-lead">Tra cứu vật phẩm và hiệu ứng trong Trial, kèm trạng thái nguồn đối chiếu theo phiên bản.</p></div></div>
+    <div class="character-role-grid knowledge-grid">
+      <a class="character-role-card" href="/addons/"><span class="eyebrow">KILLER LOADOUTS</span><h2>Add-ons</h2><p>900 Add-on cho Power của Killer, chia theo chủ sở hữu.</p><span class="button button-secondary">Mở Add-on index ↗</span></a>
+      <a class="character-role-card" href="/tier-list/"><span class="eyebrow">EDITORIAL ARCHIVE</span><h2>Tier Archive</h2><p>Bảng xếp hạng ghi nguồn tham khảo; không đại diện cho thống kê meta đã đo.</p><span class="button button-secondary">Mở Tier Archive ↗</span></a>
+      <a class="character-role-card knowledge-module-card" href="/knowledge/items/">
+        <span class="eyebrow">SURVIVOR EQUIPMENT</span>
+        <div class="knowledge-module-icons" aria-hidden="true">{items.slice(0, 4).map((item) => <GameAsset entityId={item.id} assetId={item.assetId} alt="" decorative fit="contain" className="knowledge-module-icon" sizes="48px" />)}</div>
+        <h2>Items &amp; Item Add-ons</h2>
+        <p>6 nhóm Item, nhóm tương thích Add-on và thay đổi Item được ghi trong patch 10.3.1.</p>
+        <span class="button button-secondary">Mở tra cứu Items ↗</span>
+        <span class="knowledge-module-count">{itemAddonCount} Add-on trong snapshot 10.2.2</span>
+      </a>
+      <a class="character-role-card knowledge-module-card" href="/knowledge/offerings-status/">
+        <span class="eyebrow">TRIAL REFERENCE</span>
+        <div class="knowledge-module-icons" aria-hidden="true">{examples.map((item) => <GameAsset entityId={item.id} assetId={item.assetId} alt="" decorative fit="contain" className="knowledge-module-icon" sizes="48px" />)}{statusIcons.map((item) => <GameAsset entityId={item.id} assetId={item.assetId} alt="" decorative fit="contain" className="knowledge-module-icon" sizes="48px" />)}</div>
+        <h2>Offerings &amp; Status Effects</h2>
+        <p>Ví dụ Offering có icon local và 15 Status Effect được mô tả theo HUD.</p>
+        <span class="button button-secondary">Mở tra cứu Effects ↗</span>
+        <span class="knowledge-module-count">Offering snapshot 10.2.2 · Status HUD 10.3.1</span>
+      </a>
+    </div>
+  </main>
+</SiteLayout>

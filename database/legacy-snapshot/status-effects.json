@@ -1,0 +1,221 @@
+[
+  {
+    "id": "status.blessed",
+    "slug": "blessed",
+    "name": "Blessed",
+    "localizedName": "Được ban phước",
+    "aliases": [
+      "Boon"
+    ],
+    "role": "survivor",
+    "kind": "buff",
+    "summary": "Hiệu ứng của Boon tác động lên Survivor trong vùng ảnh hưởng của Totem đang được ban phước; nội dung cụ thể tùy Perk Boon.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.blessed"
+  },
+  {
+    "id": "status.bloodlust",
+    "slug": "bloodlust",
+    "name": "Bloodlust",
+    "localizedName": "Cuồng sát",
+    "role": "killer",
+    "kind": "buff",
+    "summary": "Tăng tốc độ di chuyển của Killer theo các bậc khi duy trì Chase đủ lâu; dùng Power, đánh trúng hoặc phá Pallet có thể làm mất hiệu ứng.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.bloodlust"
+  },
+  {
+    "id": "status.broken",
+    "slug": "broken",
+    "name": "Broken",
+    "localizedName": "Gãy sức",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Ngăn Survivor hồi lại một Health State trong thời gian hiệu ứng còn hoạt động.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.broken"
+  },
+  {
+    "id": "status.deep-wound",
+    "slug": "deep-wound",
+    "name": "Deep Wound",
+    "localizedName": "Vết thương sâu",
+    "aliases": [
+      "DeepWound"
+    ],
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Cần thực hiện hành động Mend trước khi bộ đếm cạn; để hết thời gian sẽ khiến Survivor rơi vào Dying State.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.deep-wound"
+  },
+  {
+    "id": "status.endurance",
+    "slug": "endurance",
+    "name": "Endurance",
+    "localizedName": "Kiên cường",
+    "role": "both",
+    "kind": "buff",
+    "summary": "Bảo vệ Survivor khỏi một đòn gây mất Health State khi đủ điều kiện; đòn đó thường chuyển thành Deep Wound. Không cứu được Survivor đã ở Deep Wound khỏi bị hạ gục.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.endurance"
+  },
+  {
+    "id": "status.exhausted",
+    "slug": "exhausted",
+    "name": "Exhausted",
+    "localizedName": "Kiệt sức",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Không thể kích hoạt Perk thuộc nhóm Exhaustion trong lúc hiệu ứng còn tác dụng.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.exhausted"
+  },
+  {
+    "id": "status.exposed",
+    "slug": "exposed",
+    "name": "Exposed",
+    "localizedName": "Phơi bày",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Một đòn Basic Attack có thể hạ Survivor khỏe xuống Dying State. Đây không phải hiệu ứng đọc Aura.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.exposed"
+  },
+  {
+    "id": "status.haste",
+    "slug": "haste",
+    "name": "Haste",
+    "localizedName": "Tăng tốc",
+    "aliases": [
+      "Speed"
+    ],
+    "role": "both",
+    "kind": "buff",
+    "summary": "Tăng tốc độ di chuyển; mức tăng và thời lượng được quyết định bởi Perk, Power hoặc nguồn gây hiệu ứng.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.haste"
+  },
+  {
+    "id": "status.hindered",
+    "slug": "hindered",
+    "name": "Hindered",
+    "localizedName": "Cản trở",
+    "role": "both",
+    "kind": "debuff",
+    "summary": "Giảm tốc độ di chuyển. Mức giảm cụ thể phụ thuộc vào nguồn gây hiệu ứng.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.hindered"
+  },
+  {
+    "id": "status.incapacitated",
+    "slug": "incapacitated",
+    "name": "Incapacitated",
+    "localizedName": "Mất khả năng tương tác",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Không thể tương tác với một số vật thể hoặc Survivor; danh sách hành động bị chặn phụ thuộc cơ chế gây hiệu ứng.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.incapacitated"
+  },
+  {
+    "id": "status.madness",
+    "slug": "madness",
+    "name": "Madness",
+    "localizedName": "Điên loạn",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Hiệu ứng riêng của The Doctor, gây ảo giác và các trở ngại khác tăng theo cấp Madness.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.madness"
+  },
+  {
+    "id": "status.mangled",
+    "slug": "mangled",
+    "name": "Mangled",
+    "localizedName": "Trọng thương",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Làm chậm quá trình hồi từ Injured về khỏe; hiệu ứng có thời hạn và chỉ áp dụng theo cơ chế của nguồn gây ra nó.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.mangled"
+  },
+  {
+    "id": "status.oblivious",
+    "slug": "oblivious",
+    "name": "Oblivious",
+    "localizedName": "Vô tri",
+    "role": "survivor",
+    "kind": "debuff",
+    "summary": "Survivor không nghe Terror Radius hoặc nhịp tim cảnh báo của Killer; nhạc Chase vẫn nghe được khi đang bị truy đuổi.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.oblivious"
+  },
+  {
+    "id": "status.undetectable",
+    "slug": "undetectable",
+    "name": "Undetectable",
+    "localizedName": "Không thể phát hiện",
+    "role": "killer",
+    "kind": "buff",
+    "summary": "Che giấu các tín hiệu phát hiện của Killer, gồm Terror Radius và vệt đỏ; điều kiện Aura Reading của Survivor cũng bị hạn chế theo hiệu ứng này.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.undetectable"
+  },
+  {
+    "id": "status.elusive",
+    "slug": "elusive",
+    "name": "Elusive",
+    "localizedName": "Ẩn dấu",
+    "role": "survivor",
+    "kind": "buff",
+    "summary": "Che tiếng rên đau, dấu chân, vũng máu và Aura của Survivor; đòn đánh hoặc rơi vào Dying State có thể kết thúc hiệu ứng sớm.",
+    "verifiedVersion": "10.3.1",
+    "sourceIds": [
+      "wiki-status-hud"
+    ],
+    "assetId": "local.dbd.status-effect-icon.status.elusive"
+  }
+]

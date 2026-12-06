@@ -1,0 +1,6 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import PerkBrowser from '../../components/PerkBrowser.jsx';
+import perks from '../../data/repositories/perks.js';
+---
+<SiteLayout title="Killer & Survivor Perks Database | FOGLOG" description="Tra cứu Perk Killer và Survivor theo vai trò, chủ sở hữu, nhóm cơ chế, trạng thái xác minh và phiên bản 10.3.1."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">DATABASE / KILLER + SURVIVOR PERKS</p><h1>Perk <span>Index</span></h1><p class="page-lead">Tìm perk của cả Killer và Survivor theo vai trò, chủ sở hữu hoặc nhóm hiệu ứng. Cơ chế chưa xác minh được ghi rõ và không xuất hiện trong Build Creator.</p></div><div class="directory-count"><strong>{perks.length}</strong><span>PERK RECORDS</span><small>{perks.filter((perk)=>perk.detailsStatus==='verified').length} cơ chế · {perks.filter((perk)=>perk.assetId).length} hồ sơ có ảnh</small></div></div><PerkBrowser perks={perks} client:load /></main></SiteLayout>

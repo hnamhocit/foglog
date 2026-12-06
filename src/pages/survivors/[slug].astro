@@ -1,0 +1,25 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import SurvivorDetails from '../../components/SurvivorDetails.jsx';
+import survivorsData from '../../data/repositories/survivors.js';
+import perksData from '../../data/repositories/perks.js';
+
+export function getStaticPaths() {
+  const perksById = new Map(perksData.map((perk) => [perk.id, perk]));
+  return survivorsData.records.map((survivor) => ({
+    params: { slug: survivor.slug },
+    props: {
+      survivor,
+      uniquePerks: survivor.uniquePerks.map((perk) => {
+        const record = perksById.get(perk.id);
+        return record ? { ...record, ...perk, assetId: record.assetId } : perk;
+      }),
+    },
+  }));
+}
+
+const { survivor, uniquePerks } = Astro.props;
+---
+<SiteLayout title={`${survivor.name} — Survivor Guide | FOGLOG`} description={`Hồ sơ Survivor ${survivor.name} trong Dead by Daylight: ba Perk riêng, phong cách chơi biên tập, tóm tắt lore và trạng thái nguồn (${survivorsData.supportedVersion}).`}>
+  <SurvivorDetails survivor={survivor} uniquePerks={uniquePerks} />
+</SiteLayout>

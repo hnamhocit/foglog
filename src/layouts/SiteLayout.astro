@@ -1,0 +1,248 @@
+---
+import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
+import GlobalHeader from '../components/GlobalHeader.jsx';
+import version from '../data/repositories/game-version.js';
+
+const { title = 'FOGLOG — Dead by Daylight Field Archive', description = 'Kho tham chiếu Dead by Daylight cho Killer và Survivor: character, perk, loadout, chiến thuật và lore bằng tiếng Việt.' } = Astro.props;
+const path = Astro.url.pathname;
+const canonicalUrl = Astro.site ? new URL(path, Astro.site).href : undefined;
+const socialImageUrl = Astro.site ? new URL('/images/foglog-social.png', Astro.site).href : undefined;
+const isHomePage = path === '/';
+const breadcrumbLabels = {
+  killers: 'Killer Archive',
+  survivors: 'Survivor Archive',
+  characters: 'Character Archive',
+  perks: 'Perk Index',
+  addons: 'Add-on Index',
+  builds: 'Build Workshop',
+  'tier-list': 'Killer Tier Board',
+  lore: 'Lore Archive',
+  knowledge: 'Knowledge Archive',
+  items: 'Items & Item Add-ons',
+  'offerings-status': 'Offerings & Status Effects',
+  updates: 'Patch Tracker',
+  coverage: 'Data Coverage',
+};
+const pathParts = path.split('/').filter(Boolean);
+const breadcrumbItems = [{ name: 'FOGLOG', url: Astro.site ? new URL('/', Astro.site).href : undefined }];
+for (let index = 0; index < pathParts.length; index += 1) {
+  const part = pathParts[index];
+  const href = `/${pathParts.slice(0, index + 1).join('/')}/`;
+  const isCurrentPage = index === pathParts.length - 1;
+  breadcrumbItems.push({
+    name: isCurrentPage ? title.replace(/\s*[|—]\s*FOGLOG.*$/i, '') : breadcrumbLabels[part] || part,
+    url: Astro.site ? new URL(href, Astro.site).href : undefined,
+  });
+}
+const structuredData = [
+  ...(isHomePage && canonicalUrl ? [{
+    '@type': 'WebSite',
+    '@id': `${canonicalUrl}#website`,
+    name: 'FOGLOG',
+    alternateName: 'Dead by Daylight Field Archive',
+    url: canonicalUrl,
+    inLanguage: 'vi',
+  }] : []),
+  ...(canonicalUrl ? [{
+    '@type': 'WebPage',
+    '@id': `${canonicalUrl}#webpage`,
+    name: title,
+    description,
+    url: canonicalUrl,
+    inLanguage: 'vi',
+    isPartOf: { '@id': `${new URL('/', Astro.site).href}#website` },
+  }] : []),
+  ...(canonicalUrl && breadcrumbItems.length > 1 ? [{
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbItems.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  }] : []),
+];
+const structuredDataJson = JSON.stringify({ '@context': 'https://schema.org', '@graph': structuredData }).replace(/</g, '\\u003c');
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0B0C0E" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:site_name" content="FOGLOG" />
+    <meta property="og:type" content={path.startsWith('/lore/') ? 'article' : 'website'} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    {socialImageUrl && <>
+      <meta property="og:image" content={socialImageUrl} />
+      <meta property="og:image:secure_url" content={socialImageUrl} />
+      <meta property="og:image:type" content="image/png" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content="FOGLOG — kho tham chiếu Dead by Daylight bằng tiếng Việt" />
+    </>}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {socialImageUrl && <meta name="twitter:image" content={socialImageUrl} />}
+    <meta name="twitter:image:alt" content="FOGLOG — kho tham chiếu Dead by Daylight bằng tiếng Việt" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" is:inline set:html={structuredDataJson}></script>
+    <ClientRouter />
+    <title>{title}</title>
+  </head>
+  <body>
+    <div id="page-loading" class="page-loading" role="status" aria-label="Đang tải trang" hidden transition:persist>
+      <span class="loading-mark"><img src="/images/foglog-logo.png" width="256" height="256" alt="" /><img class="loading-mark-fill" src="/images/foglog-logo.png" width="256" height="256" alt="" /></span>
+      <span>Đang mở hồ sơ…</span>
+    </div>
+    <script is:inline>
+      if (document.readyState === 'loading') {
+        document.getElementById('page-loading').hidden = false;
+        document.addEventListener('DOMContentLoaded', () => {
+          const loader = document.getElementById('page-loading');
+          if (loader) loader.hidden = true;
+        }, {once:true});
+      }
+    </script>
+    <script>
+      let loadingTimeout: ReturnType<typeof setTimeout>;
+      const finishLoading = () => {
+        clearTimeout(loadingTimeout);
+        const loader = document.getElementById('page-loading');
+        if (loader) loader.hidden = true;
+        document.querySelector('main')?.removeAttribute('aria-busy');
+      };
+      document.addEventListener('astro:before-preparation', () => {
+        const loader = document.getElementById('page-loading');
+        if (loader) loader.hidden = false;
+        document.querySelector('main')?.setAttribute('aria-busy', 'true');
+        clearTimeout(loadingTimeout);
+        loadingTimeout = setTimeout(finishLoading, 15000);
+      });
+      document.addEventListener('astro:after-swap', finishLoading);
+      document.addEventListener('astro:page-load', finishLoading);
+      window.addEventListener('pageshow', finishLoading);
+    </script>
+    <script>
+      let sectionObserver: IntersectionObserver | undefined;
+      const bindSectionTracking = () => {
+        sectionObserver?.disconnect();
+        const nav = document.querySelector<HTMLElement>('.section-nav');
+        if (!nav) return;
+        const links = [...nav.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')];
+        const targets = links.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1)))).filter((target): target is HTMLElement => Boolean(target));
+        const setActive = (id: string) => links.forEach((link) => {
+          const active = link.hash === `#${id}`;
+          if (active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+        sectionObserver = new IntersectionObserver((entries) => {
+          const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          if (visible[0]?.target instanceof HTMLElement) setActive(visible[0].target.id);
+        }, { rootMargin: '-105px 0px -68% 0px', threshold: [0, .1, .4] });
+        targets.forEach((target) => sectionObserver?.observe(target));
+        const hash = decodeURIComponent(location.hash.slice(1));
+        if (targets.some((target) => target.id === hash)) setActive(hash);
+      };
+      document.addEventListener('astro:page-load', bindSectionTracking);
+      bindSectionTracking();
+    </script>
+    <div class="site-grain" aria-hidden="true"></div>
+    <GlobalHeader path={path} client:load />
+    <slot />
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="site-footer-grid">
+          <section class="footer-identity" aria-labelledby="footer-identity-title">
+            <a class="brand brand-small" href="/" aria-label="FOGLOG — trang chủ"><img class="brand-mark" src="/images/foglog-logo.png" alt="" aria-hidden="true" /><span>FOGLOG</span></a>
+            <p class="eyebrow">FIELD ARCHIVE / GAME VERSION {version.supportedVersion}</p>
+            <h2 id="footer-identity-title">Through <span>the fog.</span></h2>
+            <p>Kho tham chiếu fan-made, độc lập, dùng để tra cứu Killer, Survivor, Perk, Add-on, loadout và lore. Mọi cơ chế được ghi kèm nguồn cùng mốc phiên bản.</p>
+            <small class="footer-disclaimer">Không được Behaviour Interactive bảo trợ. Dead by Daylight và tài sản game thuộc Behaviour Interactive hoặc bên cấp phép tương ứng.</small>
+          </section>
+          <nav class="footer-nav" aria-label="Điều hướng kho dữ liệu">
+            <h2>Archive index</h2>
+            <a href="/killers/">Killer roster <span>↗</span></a>
+            <a href="/survivors/">Survivor roster <span>↗</span></a>
+            <a href="/characters/">Character archive <span>↗</span></a>
+            <a href="/perks/">Perk index <span>↗</span></a>
+            <a href="/addons/">Add-on index <span>↗</span></a>
+            <a href="/builds/">Build workshop <span>↗</span></a>
+            <a href="/tier-list/">Tier archive <span>↗</span></a>
+            <a href="/lore/">Lore archive <span>↗</span></a>
+          </nav>
+          <nav class="footer-nav footer-reference-nav" aria-label="Nguồn và điều khoản">
+            <h2>Sources & terms</h2>
+            <a href="/coverage/">Coverage & sources <span>↗</span></a>
+            <a href="/updates/">Patch tracker <span>↗</span></a>
+            <a href="https://support.deadbydaylight.com/hc/en-us/articles/4437901307668-General-guidelines-on-fan-created-content" target="_blank" rel="noreferrer">Fan-content guidelines <span>↗</span></a>
+            <a href="https://www.bhvr.com/terms-of-use/" target="_blank" rel="noreferrer">Behaviour Terms of Use <span>↗</span></a>
+          </nav>
+        </div>
+        <div class="site-footer-baseline"><span>DATASET {version.supportedVersion} · CHECKED {version.verifiedAt}</span><small>© 2015–2023 Behaviour Interactive Inc. All rights reserved.</small></div>
+      </div>
+    </footer>
+    <script is:inline>
+      (() => {
+        const showFallback = (image) => {
+          image.hidden = true;
+          const fallback = image.parentElement?.querySelector('.game-asset-fallback');
+          if (fallback) fallback.hidden = false;
+        };
+        const initializeImages = () => document.querySelectorAll('[data-asset-image]').forEach((image) => {
+          if (image.complete && image.naturalWidth > 0) image.dataset.loaded = 'true';
+          if (image.complete && image.naturalWidth === 0) showFallback(image);
+        });
+        initializeImages();
+        document.addEventListener('astro:page-load', initializeImages);
+        document.addEventListener('load', (event) => {
+          if (event.target instanceof HTMLImageElement && event.target.matches('[data-asset-image]')) event.target.dataset.loaded = 'true';
+        }, true);
+        document.addEventListener('error', (event) => {
+          if (event.target instanceof HTMLImageElement && event.target.matches('[data-asset-image]')) showFallback(event.target);
+        }, true);
+      })();
+    </script>
+    <script is:inline>
+      (() => {
+        let revealObserver;
+        const bindScrollReveals = () => {
+          revealObserver?.disconnect();
+          const root = document.documentElement;
+          const targets = [...document.querySelectorAll('#main-content > *')];
+          if (!targets.length || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            root.classList.remove('scroll-reveals-enabled');
+            return;
+          }
+
+          targets.forEach((target) => {
+            target.setAttribute('data-scroll-reveal', '');
+            const bounds = target.getBoundingClientRect();
+            target.classList.toggle('is-in-view', bounds.top < window.innerHeight && bounds.bottom > 0);
+          });
+          root.classList.add('scroll-reveals-enabled');
+          revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => entry.target.classList.toggle('is-in-view', entry.isIntersecting));
+          }, { threshold: 0.02, rootMargin: '0px 0px -40px 0px' });
+          targets.forEach((target) => revealObserver.observe(target));
+        };
+        document.addEventListener('astro:page-load', bindScrollReveals);
+        bindScrollReveals();
+      })();
+    </script>
+  </body>
+</html>

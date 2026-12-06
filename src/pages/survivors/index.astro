@@ -1,0 +1,18 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import SurvivorRoster from '../../components/SurvivorRoster.jsx';
+import survivorsData from '../../data/repositories/survivors.js';
+const survivors = survivorsData.records;
+const originalCount = survivors.filter((entry) => entry.origin === 'original').length;
+const licensedCount = survivors.filter((entry) => entry.origin === 'licensed').length;
+const portraitCount = survivors.filter((entry) => entry.artwork?.assetId).length;
+const localPortraitCount = survivors.filter((entry) => entry.artwork?.sourceType === 'user-provided-local').length;
+---
+<SiteLayout title="Survivor Roster | FOGLOG" description="Duyệt Survivor trong Dead by Daylight theo tên, chapter, nguồn gốc, yêu thích và các phân loại biên tập từ unique Perks.">
+  <main id="main-content" class="directory-page page-width">
+    <div class="page-title-row"><div><p class="eyebrow">DATABASE / CHARACTER FILES</p><h1>Survivor <span>Roster</span></h1><p class="page-lead">Tìm nhân vật theo tên, chapter, nguồn gốc hoặc unique Perks. Gợi ý lối chơi là phân loại biên tập; mọi Survivor có thể dùng Perk đã mở khóa.</p></div><div class="directory-count"><strong>{survivors.length}</strong><span>SURVIVOR RECORDS</span><small>{originalCount} Original · {licensedCount} Licensed</small></div></div>
+    <SurvivorRoster survivors={survivors} client:load />
+    <div class="completeness-callout"><span class="status-flag status-partial">ARTWORK COVERAGE</span><p>Portrait có asset registry: {portraitCount}/{survivors.length}; {localPortraitCount} là ảnh local do người dùng cung cấp, nguồn gốc và quyền gốc chưa được xác minh độc lập. Thiếu ảnh không làm ẩn Survivor hay Perk record.</p></div>
+    <div class="completeness-callout"><span class="status-flag status-partial">DATA COVERAGE</span><p>Roster gồm nhân vật hiện có và Laurie Strode ở trạng thái legacy: chỉ tài khoản đã sở hữu trước khi chapter rời cửa hàng mới tiếp tục chơi được. Mechanics theo tier, lore tiếng Việt và nguồn artwork sẽ chỉ được đánh dấu hoàn tất sau khi đối chiếu riêng.</p></div>
+  </main>
+</SiteLayout>

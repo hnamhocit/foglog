@@ -1,0 +1,8 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import AddonBrowser from '../../components/AddonBrowser.jsx';
+import addons from '../../data/repositories/addons.js';
+import catalogs from '../../data/repositories/addon-catalogs.js';
+import version from '../../data/repositories/game-version.js';
+---
+<SiteLayout title="Killer Add-ons Database | FOGLOG" description="Tìm kiếm, lọc và so sánh Killer Add-on theo rarity, hiệu ứng và game version."><main id="main-content" class="directory-page page-width"><div class="page-title-row"><div><p class="eyebrow">DATABASE / POWER MODIFIERS</p><h1>Add-on <span>Index</span></h1><p class="page-lead">Tra cứu đủ {catalogs.length} catalog Killer với 20 add-on mỗi nhân vật · phiên bản {version.supportedVersion}. Tìm theo tên, cơ chế hoặc độ hiếm và so sánh hai lựa chọn trước khi tạo build.</p></div><div class="directory-count"><strong>{addons.length}</strong><span>ADD-ON RECORDS</span><small>{catalogs.length} full Killer catalogs</small></div></div><AddonBrowser addons={addons} client:load /></main></SiteLayout>

@@ -1,0 +1,50 @@
+---
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import GameAsset from '../../../components/GameAsset.jsx';
+import offerings from '../../../data/repositories/offerings.js';
+import statusEffects from '../../../data/repositories/status-effects.js';
+import references from '../../../data/repositories/references.js';
+
+const source = (id) => references.find((entry) => entry.id === id);
+const categories = [...new Set(offerings.map((entry) => entry.category))];
+---
+<SiteLayout title="Offerings & Status Effects | FOGLOG" description="Tra cứu ví dụ Offering và Status Effect có icon local trong Dead by Daylight.">
+  <main id="main-content" class="directory-page page-width knowledge-reference-page">
+    <a class="knowledge-back-link" href="/knowledge/">← Knowledge Archive</a>
+    <header class="knowledge-reference-header">
+      <p class="eyebrow">TRIAL REFERENCE / HUD EFFECTS</p>
+      <h1>Offerings <span>&amp; Effects</span></h1>
+      <p class="page-lead">Offerings thay đổi điều kiện của Trial; Status Effects báo các buff và debuff đang tác động lên người chơi.</p>
+      <div class="knowledge-reference-stats"><span><strong>{offerings.length}</strong> Offering có icon local</span><span><strong>{statusEffects.length}</strong> Status Effect có icon local</span><span>Hồ sơ Status HUD <strong>10.3.1</strong></span></div>
+    </header>
+
+    <section class="knowledge-reference-section" aria-labelledby="offerings-title">
+      <div class="knowledge-section-heading"><div><p class="eyebrow">BURN BEFORE THE TRIAL</p><h2 id="offerings-title">Offerings</h2></div><p>Ví dụ được chọn để nhận diện các kiểu tác động. Danh sách này chưa phải catalog toàn bộ Offering.</p></div>
+      <div class="knowledge-offering-grid">
+        {offerings.map((offering) => <article class="knowledge-offering-entry">
+          <GameAsset entityId={offering.id} assetId={offering.assetId} alt={`${offering.name} offering icon`} fit="contain" className="knowledge-offering-icon" sizes="72px" />
+          <div><p class="knowledge-entry-meta">{offering.category} <span>· {offering.side}</span></p><h3>{offering.name}</h3><p class="knowledge-entry-localized">{offering.localizedName}</p><p>{offering.effect}</p></div>
+        </article>)}
+      </div>
+      <div class="knowledge-category-list" aria-label="Nhóm Offering trong các ví dụ">{categories.map((category) => <span>{category}</span>)}</div>
+      <p class="knowledge-source-note">Snapshot DBD Source build 10.2.2-3889370 ghi nhận 125 Offering, trong đó 28 đã nghỉ; số liệu này không được coi là roster 10.3.1.</p>
+    </section>
+
+    <section class="knowledge-reference-section" aria-labelledby="status-effects-title">
+      <div class="knowledge-section-heading"><div><p class="eyebrow">STATUS HUD</p><h2 id="status-effects-title">Status Effects</h2></div><p>Icon giúp nhận biết loại tác động. Cường độ, thời lượng và ngoại lệ do Perk, Power hoặc Add-on gây ra sẽ khác nhau.</p></div>
+      <div class="knowledge-status-list">
+        {statusEffects.map((effect) => <article class="knowledge-status-entry">
+          <GameAsset entityId={effect.id} assetId={effect.assetId} alt={`${effect.name} status effect icon`} fit="contain" className="knowledge-status-icon" sizes="48px" />
+          <div class="knowledge-status-main"><div class="knowledge-status-title"><h3>{effect.name}</h3><span class={`knowledge-effect-kind is-${effect.kind}`}>{effect.kind === 'buff' ? 'Buff' : 'Debuff'}</span><span class="knowledge-effect-role">{effect.role === 'both' ? 'Hai phe' : effect.role === 'killer' ? 'Killer' : 'Survivor'}</span></div><p>{effect.summary}</p></div>
+        </article>)}
+      </div>
+      <p class="knowledge-source-note">Danh mục Status Effects trên trang này chỉ gồm 15 hiệu ứng có mapping ảnh local và phần mô tả đã đối chiếu. Các hình trong thư mục <code>StatusEffects/</code> còn có icon hoạt động/proficiency; chúng không bị gộp nhầm vào danh sách này.</p>
+    </section>
+
+    <details class="knowledge-source-disclosure"><summary>Nguồn và tình trạng đối chiếu</summary><ul>
+      <li><a href={source('dbd-source-offerings')?.url} target="_blank" rel="noreferrer">Offerings — DBD Source</a>: snapshot build 10.2.2-3889370; năm bản ghi được chọn làm ví dụ, chưa phải toàn bộ catalog 10.3.1.</li>
+      <li><a href={source('wiki-status-hud')?.url} target="_blank" rel="noreferrer">Status HUD — Official Dead by Daylight Wiki</a>: mô tả loại buff/debuff, vai trò áp dụng và giới hạn chung.</li>
+      <li>Icon là file local do chủ dự án cung cấp; tác giả và quyền sử dụng chưa được xác minh độc lập.</li>
+    </ul></details>
+  </main>
+</SiteLayout>

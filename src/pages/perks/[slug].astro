@@ -1,0 +1,9 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import PerkDetails from '../../components/PerkDetails.jsx';
+import perks from '../../data/repositories/perks.js';
+import builds from '../../data/repositories/builds.js';
+export function getStaticPaths(){return perks.map((perk)=>({params:{slug:perk.slug},props:{perk}}));}
+const {perk}=Astro.props;
+---
+<SiteLayout title={`${perk.localizedName || perk.name} (${perk.name}) — Perk | FOGLOG`} description={`Tra cứu Perk ${perk.name} trong Dead by Daylight: hiệu ứng theo Tier, vai trò, chủ sở hữu, điều kiện kích hoạt và nguồn xác minh ${perk.verifiedVersion || 'hiện có'}.`}><PerkDetails perk={perk} builds={builds} /></SiteLayout>

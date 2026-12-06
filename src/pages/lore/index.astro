@@ -1,0 +1,7 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import LoreArchive from '../../components/LoreArchive.jsx';
+import killers from '../../data/repositories/killers.js';
+import entries from '../../data/repositories/lore.js';
+---
+<SiteLayout title="Lore Archive | FOGLOG" description="Hồ sơ lore Dead by Daylight bằng tiếng Việt, tách bạch canonical summary và diễn giải biên tập."><LoreArchive killers={killers} entries={entries} /></SiteLayout>

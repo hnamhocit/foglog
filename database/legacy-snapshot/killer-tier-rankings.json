@@ -1,0 +1,289 @@
+{
+  "id": "foglog-killer-gameplay-ranking-10-3-1",
+  "title": "Killer gameplay tier reference — user-provided Patch 10.3.0 list",
+  "version": "10.3.1",
+  "rankingType": "user-provided-reference",
+  "sourceIds": [],
+  "criteria": [
+    "chase potential",
+    "mobility",
+    "map pressure",
+    "anti-loop",
+    "consistency",
+    "counterplay"
+  ],
+  "methodology": "Default placements transcribe the S–D rows visible in the user-provided screenshot headed “What is the DBD Killer tier list for Patch 10.3.0?”. The screenshot does not show its author or source URL, so no third-party source is attributed. FOGLOG does not independently score these placements. The order within each tier follows the screenshot. Tier is a strength classification, not a difficulty rating.",
+  "placements": [
+    {
+      "killerId": "killer.nurse",
+      "tier": "S",
+      "sourceTier": "S",
+      "rationale": "Tier S theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.blight",
+      "tier": "S",
+      "sourceTier": "S",
+      "rationale": "Tier S theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.hillbilly",
+      "tier": "S",
+      "sourceTier": "S",
+      "rationale": "Tier S theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.spirit",
+      "tier": "S",
+      "sourceTier": "S",
+      "rationale": "Tier S theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.ghoul",
+      "tier": "S",
+      "sourceTier": "S",
+      "rationale": "Tier S theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.judgment",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.executioner",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.mastermind",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.huntress",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.xenomorph",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.lich",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.dark-lord",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.animatronic",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.slasher",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.first",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.krasue",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.artist",
+      "tier": "A",
+      "sourceTier": "A",
+      "rationale": "Tier A theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.good-guy",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.twins",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.terrifier",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.houndmaster",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.unknown",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.singularity",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.oni",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.plague",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.knight",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.nemesis",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.dredge",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.wraith",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.nightmare",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.trickster",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.cenobite",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.doctor",
+      "tier": "B",
+      "sourceTier": "B",
+      "rationale": "Tier B theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.shape",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.legion",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.deathslinger",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.hag",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.pig",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.clown",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.ghost-face",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.demogorgon",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.onryo",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.cannibal",
+      "tier": "C",
+      "sourceTier": "C",
+      "rationale": "Tier C theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.trapper",
+      "tier": "D",
+      "sourceTier": "D",
+      "rationale": "Tier D theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    },
+    {
+      "killerId": "killer.skull-merchant",
+      "tier": "D",
+      "sourceTier": "D",
+      "rationale": "Tier D theo ảnh tier list Patch 10.3.0 do người dùng cung cấp; FOGLOG không chấm hạng độc lập."
+    }
+  ],
+  "referenceLabel": "Ảnh tier list Patch 10.3.0 do người dùng cung cấp; tác giả và URL không hiển thị."
+}

@@ -1,0 +1,2050 @@
+[
+  {
+    "id": "power.trapper",
+    "killerId": "killer.trapper",
+    "name": "Bear Trap",
+    "status": "partial",
+    "summary": "The Trapper bắt đầu Trial với 2 Bear Traps và 8 bẫy đã tháo nằm rải trên bản đồ; hắn có thể mang tối đa 2. Bear Trap có thể gây sát thương cho Survivor khỏe mạnh khi bắt dính. Khi đặt bẫy, Trapper nhận +7.5% Haste trong 5 giây.",
+    "mechanics": [
+      "Aura của Bear Traps luôn được hiển thị với Trapper. Nhặt bẫy bằng tương tác; giữ Power để đặt hoặc reset bẫy đã tháo.",
+      "Bear Trap đang đặt sẽ giữ chân Survivor giẫm vào và làm họ bị thương nếu đang khỏe mạnh; họ có thể tự thoát qua các lần thử hoặc chờ đồng đội giải cứu.",
+      "Trapper cũng có thể tự giẫm bẫy đang đặt; cần thoát chân và reset bẫy. Có thể tương tác với Survivor đang bị kẹp để nhấc họ lên vai."
+    ],
+    "limits": [
+      "Chỉ mang tối đa 2 Bear Traps cùng lúc; muốn đặt ở nhiều vị trí cần nhặt thêm bẫy trên bản đồ.",
+      "+7.5% Haste chỉ xuất hiện 5 giây sau hành động đặt bẫy; đây là tăng tốc có điều kiện, không phải tốc độ đi thường trực."
+    ],
+    "misconceptions": [
+      "Bẫy thấy rõ hoặc đặt xa Generator/loop đang có lý do giao tranh thường không đổi thành áp lực thực tế.",
+      "Bị kẹp không tự động đồng nghĩa với bắt được Survivor: họ có thể tự thoát hoặc được cứu."
+    ],
+    "examples": [
+      "Đặt sau mặt khuất của pallet hoặc trên lối vault thường dùng để cắt lựa chọn; kiểm tra Survivor đã quan sát bẫy chưa.",
+      "Giữ bẫy quanh một cụm Generator có thể bảo vệ, thay vì tản lực để phủ mọi góc bản đồ."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Bẫy bắt đầu",
+        "value": "2 mang theo + 8 trên bản đồ"
+      },
+      {
+        "label": "Sức chứa",
+        "value": "Tối đa 2 Bear Traps"
+      },
+      {
+        "label": "Đặt bẫy",
+        "value": "+7.5% Haste · 5 giây"
+      },
+      {
+        "label": "Aura bẫy",
+        "value": "Trapper luôn thấy aura"
+      }
+    ],
+    "sourceIds": [
+      "wiki-power-trapper",
+      "wiki-killer-roster"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "internalAssetNames": [
+      "Trap"
+    ],
+    "assetId": "local.dbd.power-icon.power.trapper"
+  },
+  {
+    "id": "power.huntress",
+    "killerId": "killer.huntress",
+    "name": "Hunting Hatchets",
+    "status": "partial",
+    "summary": "Huntress mang 7 Hatchets. Giữ Power để lấy đà, thả để ném: rìu bay từ 25 m/s ở mức nạp tối thiểu đến 40 m/s khi nạp đầy. Rìu bổ sung tại Locker.",
+    "mechanics": [
+      "Wind-up tối thiểu mất 0.9 giây; giai đoạn nạp tiếp theo kéo dài 1 giây để đạt tốc độ tối đa. Ném ngay khi vừa hết wind-up sẽ có tốc độ bay tối thiểu.",
+      "Locker mất 3 giây để nạp; khi hết rìu, aura Locker có Hatchet tự hiện trong 36 m.",
+      "Sau ném, hồi chiêu 2 giây. Trong giai đoạn wind-up, tốc độ di chuyển khoảng 3.08 m/s; hồi chiêu ném khoảng 3.74 m/s."
+    ],
+    "limits": [
+      "Tốc độ đi cơ bản 4.4 m/s; Terror Radius 20 m; lullaby 45 m. Các tốc độ pha ném là conditional, không phải tốc độ đi cơ bản.",
+      "Hatchet bị vật thể chặn; đạn bay theo quỹ đạo và thời gian bay, nên phải ngắm vào điểm Survivor sẽ tới."
+    ],
+    "misconceptions": [
+      "Lullaby 45 m không phải Terror Radius và không đồng nghĩa Survivor đã ở trong chase.",
+      "Ném mù qua tường không xuyên vật cản; từng lần ném cũng tiêu tốn nhịp power và có thể buộc phải nạp lại."
+    ],
+    "examples": [
+      "Giữ ngắm khi Survivor lao về cửa sổ, rồi thả lúc họ commit vault để giảm thời gian đổi hướng.",
+      "Nạp ở sau góc khuất, sau đó bước ra với đường ngắm sạch để Survivor có ít thời gian phản ứng hơn."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Hatchets",
+        "value": "7"
+      },
+      {
+        "label": "Wind-up / charge",
+        "value": "0.9 giây + tối đa 1 giây"
+      },
+      {
+        "label": "Tốc độ rìu",
+        "value": "25–40 m/s"
+      },
+      {
+        "label": "Hồi chiêu sau ném",
+        "value": "2 giây"
+      },
+      {
+        "label": "Nạp Locker",
+        "value": "3 giây"
+      },
+      {
+        "label": "Aura Locker",
+        "value": "36 m khi hết rìu"
+      }
+    ],
+    "sourceIds": [
+      "wiki-power-huntress",
+      "wiki-killer-roster"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.huntress"
+  },
+  {
+    "id": "power.blight",
+    "killerId": "killer.blight",
+    "name": "Blighted Corruption",
+    "status": "partial",
+    "summary": "Blight bắt đầu Trial với 5 Power Tokens; mỗi Rush tiêu thụ 1 token. Rush kéo dài tối đa 3 giây ở 9.2 m/s. Va vào vật thể hợp lệ tạo Chain Rush để dùng Lethal Rush.",
+    "mechanics": [
+      "Nhấn Power để Rush: Blight lao nhanh, giảm khả năng xoay và không thể đánh trong trạng thái này. Va vào tường/vật thể hợp lệ tạo Slam và mở cửa sổ Chain Rush.",
+      "Trong Chain Rush, nhấn Power để nối Lethal Rush; ở pha này có thể nhấn Attack để tấn công Survivor hoặc phá Pallet/Breakable Wall.",
+      "Power nạp lại với tốc độ 1 token mỗi 2 giây. Phá Pallet bằng đòn Lethal Rush đặt lượng token hiện có về 3."
+    ],
+    "limits": [
+      "Rush và Lethal Rush tối đa 3 giây mỗi nhịp; Chain Rush Window là 1.25 giây. Không va được vật thể để tạo Slam sẽ kết thúc chuỗi.",
+      "Sau khi chuỗi kết thúc hoặc không tạo được Slam, Blight vào Fatigue 2.5 giây. Tốc độ 9.2 m/s chỉ áp dụng trong Rush; đi thường là 4.4 m/s."
+    ],
+    "misconceptions": [
+      "Rush đầu chỉ để di chuyển/va chạm, không thể đánh; đòn đánh chỉ thực hiện trong Lethal Rush.",
+      "Không phải mọi bề mặt đều tạo góc Slam thuận lợi; tuyến va chạm và hitbox map quyết định khả năng nối chuỗi."
+    ],
+    "examples": [
+      "Dùng Rush đầu để tới góc va chạm có chủ đích; trước khi bắt đầu Chain Rush, chọn phía loop muốn cắt.",
+      "Nếu va chạm đầu đẩy Blight sang góc xấu, dừng ý định commit chuỗi dài và dùng token còn lại để tái định vị."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tokens",
+        "value": "5 · nạp 1 token mỗi 2 giây"
+      },
+      {
+        "label": "Rush",
+        "value": "Tối đa 3 giây · 9.2 m/s"
+      },
+      {
+        "label": "Chain Rush Window",
+        "value": "1.25 giây"
+      },
+      {
+        "label": "Fatigue",
+        "value": "2.5 giây"
+      },
+      {
+        "label": "Phá Pallet bằng Lethal Rush",
+        "value": "Đặt tokens về 3"
+      }
+    ],
+    "sourceIds": [
+      "wiki-power-blight",
+      "wiki-killer-roster"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.blight"
+  },
+  {
+    "id": "power.wraith",
+    "killerId": "killer.wraith",
+    "name": "Wailing Bell",
+    "status": "verified",
+    "summary": "Wraith bắt đầu Trial trong trạng thái Cloaked. Rung Wailing Bell để chuyển trạng thái: khi Cloaked, hắn đi nhanh 6 m/s và nhận Undetectable; ở xa hơn 20 m gần như vô hình hoàn toàn, nhưng ở cự ly gần vẫn có thể bị nhìn thấy. Muốn tấn công hoặc tương tác với Survivor, Wraith phải Uncloak.",
+    "mechanics": [
+      "Cloak mất 1.5 giây; Uncloak mất 3 giây. Khi Uncloak, Wraith bị chậm trong hoạt ảnh rồi nhận cú tăng tốc ngắn sau khi hiện hình.",
+      "Trong Cloaked State: tốc độ 6 m/s, Undetectable; có thể tương tác với props nhưng không thể tấn công hay tương tác Survivor.",
+      "Wailing Bell có thể được nghe trong phạm vi 24 m; âm thanh chuyển trạng thái “whoosh” vươn tới 40 m. Chuông bắt đầu vang trễ trong hoạt ảnh Uncloak, cho phép áp sát nhưng vẫn phát tín hiệu.",
+      "Sau khi Uncloak, dùng đòn Basic Attack; đòn Surprise Attack là Score Event khi hit trong 5 giây, không phải Special Attack."
+    ],
+    "limits": [
+      "Tốc độ Cloaked không cho phép tấn công. Wraith cần hoàn tất Uncloak trước khi dùng Basic Attack.",
+      "Hắn hoàn toàn vô hình khi Survivor cách hơn 20 m; ở gần hơn vẫn có shimmer/hiện hình một phần, và khi đứng yên có thể trở nên trong suốt hơn.",
+      "Ánh chuông và tiếng whoosh có phạm vi riêng; Undetectable không làm mất âm thanh power.",
+      "Lightburn không còn là cơ chế hiện hành từ Patch 6.7.0; flashlight không làm Wraith bị stun chỉ vì đang Cloaked."
+    ],
+    "misconceptions": [
+      "Cloaked không đồng nghĩa vô hình tuyệt đối ở mọi cự ly.",
+      "Terror Radius bị triệt tiêu khi Cloaked, nhưng tiếng chuông vẫn cảnh báo Survivor.",
+      "Surprise Attack chỉ là Score Event; sát thương vẫn là Basic Attack."
+    ],
+    "examples": [
+      "Tiếp cận Generator khi Cloaked, vòng qua vật cản để tránh bị nhìn xuyên ở cự ly gần, rồi Uncloak trước khi vào tầm đánh.",
+      "Khi Survivor chạy tới pallet, Uncloak sớm hơn một nhịp để không mất thời gian hoạt ảnh ngay tại mép loop; dùng tiếng chuông để đọc phản ứng đổi hướng."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tốc độ Cloaked",
+        "value": "6.0 m/s"
+      },
+      {
+        "label": "Cloak / Uncloak",
+        "value": "1.5 giây / 3 giây"
+      },
+      {
+        "label": "Tầm nghe chuông",
+        "value": "24 m"
+      },
+      {
+        "label": "Tầm nghe whoosh",
+        "value": "40 m"
+      },
+      {
+        "label": "Vô hình hoàn toàn",
+        "value": "Trên 20 m; gần hơn vẫn có thể thấy shimmer"
+      },
+      {
+        "label": "Tăng tốc sau Uncloak",
+        "value": "150% tốc độ trong 1 giây"
+      }
+    ],
+    "sourceIds": [
+      "official-wraith",
+      "wiki-wraith"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "internalAssetNames": [
+      "Bell"
+    ],
+    "assetId": "local.dbd.power-icon.power.wraith"
+  },
+  {
+    "id": "power.shape",
+    "killerId": "killer.shape",
+    "name": "Evil Within",
+    "status": "partial",
+    "summary": "Michael chuyển đổi giữa ba trạng thái: Stalker để nạp sức mạnh và tiếp cận kín đáo, Pursuer để áp sát, rồi Evil Incarnate để tung đòn kết liễu.",
+    "mechanics": [
+      "Stalker Mode đi 4.2 m/s, Undetectable và có thể stalk Survivor trong tầm tối đa 32 m; vừa di chuyển vừa stalk giảm tốc độ tích lũy.",
+      "Pursuer Mode đi 4.6 m/s, Terror Radius 16 m và tăng tốc vault, phá vật cản, hồi stun cùng tầm lunge.",
+      "Khi thanh Stalk đầy, chuyển sang Evil Incarnate tối đa 60 giây: có Slaughtering Strike và có thể Mori Survivor đã đủ 2 Hook Stage."
+    ],
+    "limits": [
+      "Đổi mode có thời gian và trạng thái riêng; Stalker không dùng được khi thanh đầy.",
+      "Stalk không vô hạn theo một Survivor nếu thiếu line of sight hoặc đang ngoài tầm; Evil Incarnate có thời lượng ngắn."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Tích Stalk trước khi áp sát mục tiêu; đừng hút thanh vô định khi Survivor có thể nhìn thấy và rời vùng.",
+      "Dùng Pursuer để rút ngắn vòng loop; giữ Evil Incarnate cho vùng có nhiều tuyến ép hoặc mục tiêu đủ Hook Stage."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Stalker",
+        "value": "4.2 m/s · Undetectable · Stalk tới 32 m"
+      },
+      {
+        "label": "Pursuer",
+        "value": "4.6 m/s · Terror Radius 16 m"
+      },
+      {
+        "label": "Evil Incarnate",
+        "value": "60 giây · Terror Radius 32 m"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-shape"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.shape"
+  },
+  {
+    "id": "power.cannibal",
+    "killerId": "killer.cannibal",
+    "name": "Bubba’s Chainsaw",
+    "status": "partial",
+    "summary": "Bubba dùng Chainsaw Sweep nhiều nhịp để quét một vùng và đánh ngã Survivor bằng Special Attack; dùng nhiều charge kéo dài chuỗi quét nhưng tăng hồi chiêu và nguy cơ Tantrum.",
+    "mechanics": [
+      "Bắt đầu Trial với 3 Token; Token tự hồi 0.25 mỗi giây khi không dùng Chainsaw.",
+      "Giữ Power để charge rồi Sweep 2.5 giây; tốc độ tăng dần tối đa khoảng 5.35 m/s và hit gây hai lần sát thương.",
+      "Nhấn Power trong Sweep để nối Dash, reset timer và tiêu thụ thêm Token; đụng vật cản hoặc quá nhiệt gây Tantrum."
+    ],
+    "limits": [
+      "Mỗi lần Sweep tiêu thụ Token; hồi chiêu tăng theo số Token dùng.",
+      "Trong Tantrum tốc độ di chuyển giảm mạnh và Token còn lại bị mất."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Bắt đầu charge ngoài tầm nhìn khi Survivor bị buộc vào đường thẳng hoặc vừa vault.",
+      "Ở pallet, canh góc để tránh tự đâm tường; dừng charge khi Survivor đổi tuyến quá gắt."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Token đầu trận",
+        "value": "3 · hồi 0.25/giây khi Chainsaw nghỉ"
+      },
+      {
+        "label": "Sweep",
+        "value": "2.5 giây · hit đặc biệt gây 2 Health State"
+      },
+      {
+        "label": "Tốc độ tối đa",
+        "value": "Khoảng 5.35 m/s"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-cannibal"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.cannibal"
+  },
+  {
+    "id": "power.nightmare",
+    "killerId": "killer.nightmare",
+    "name": "Dream Demon",
+    "status": "partial",
+    "summary": "Freddy kéo Survivor vào Dream World; ở đó hắn dùng Dream Snare hoặc Dream Pallet để thắng loop, đồng thời Dream Projection cho phép dịch chuyển tới Generator.",
+    "mechanics": [
+      "Survivor thức dần chìm vào giấc ngủ; Freddy tàng hình với người thức từ xa và hiện rõ hơn khi tiến gần.",
+      "Dream Snares làm chậm và vô hiệu hóa Fast Vault trong thời gian hiệu ứng; Dream Pallets là bẫy giả có thể vỡ khi Survivor dùng.",
+      "Dream Projection cho phép Freddy xuất hiện ở Generator; Survivor có thể thức bằng Alarm Clock hoặc tương tác đồng đội theo điều kiện game."
+    ],
+    "limits": [
+      "Dream Snare và Dream Pallet có giới hạn vị trí/charge; đặt sai sẽ mất thời gian setup.",
+      "Dream Projection bị ảnh hưởng bởi Generator đã hoàn tất và có thể bị Survivor đọc qua tín hiệu."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Đặt Snare ở lối thoát khỏi pallet/window, không ném thẳng vào khoảng trống dễ né.",
+      "Dùng Projection như áp lực map, hủy sớm nếu Generator mục tiêu không còn người sửa."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Dream Snare",
+        "value": "Hindered và khóa Fast Vault ngắn hạn"
+      },
+      {
+        "label": "Projection",
+        "value": "Dịch chuyển tới Generator hợp lệ"
+      },
+      {
+        "label": "Survivor counter",
+        "value": "Alarm Clock / đánh thức theo cơ chế"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-nightmare"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.nightmare",
+    "internalAssetNames": [
+      "Dream Master"
+    ]
+  },
+  {
+    "id": "power.pig",
+    "killerId": "killer.pig",
+    "name": "Jigsaw’s Baptism",
+    "status": "partial",
+    "summary": "Amanda kết hợp Crouch để ẩn Terror Radius, Ambush Dash để đánh bất ngờ và Reverse Bear Trap để buộc Survivor rời Generator đi tìm Jigsaw Box.",
+    "mechanics": [
+      "Bắt đầu với 4 Reverse Bear Trap; có 5 Jigsaw Box. Gắn bẫy lên Survivor đang nằm; bẫy hoạt động khi Generator hoàn tất.",
+      "Crouch cho Undetectable và giảm tốc độ xuống 4.0 m/s; Ambush Dash đạt 7.1 m/s trong 2.3 giây.",
+      "Bẫy đang hoạt động đếm 150 giây; timer tạm dừng khi nạn nhân đang Dying, Hooked hoặc bị Pig chase. Survivor phải tìm chìa ở Jigsaw Box."
+    ],
+    "limits": [
+      "Bẫy không giết ngay khi được gắn; chúng chỉ active sau Generator completion.",
+      "Bẫy không thể bổ sung khi đã dùng hết; Survivor có thể thoát qua Hatch khi còn bẫy."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Gắn bẫy lên người bị down khi muốn ép đội chia thời gian; đừng chờ bên cạnh nạn nhân.",
+      "Ambush charge từ sau cover và nhắm đường dự đoán thay vì dash trực diện."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Reverse Bear Trap",
+        "value": "4 bẫy · 150 giây khi active"
+      },
+      {
+        "label": "Jigsaw Box",
+        "value": "5 hộp trên bản đồ"
+      },
+      {
+        "label": "Ambush Dash",
+        "value": "7.1 m/s · 2.3 giây"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-pig"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.pig",
+    "internalAssetNames": [
+      "Reverse Bear Trap"
+    ]
+  },
+  {
+    "id": "power.ghost-face",
+    "killerId": "killer.ghost-face",
+    "name": "Night Shroud",
+    "status": "partial",
+    "summary": "Danny có thể bước vào Night Shroud để nhận Undetectable và stalk Survivor, giữ tầm nhìn để Marked họ; Survivor có thể nhìn về phía hắn để reveal và phá stealth.",
+    "mechanics": [
+      "Night Shroud hồi sau khi bị phá; Basic Attack kết thúc trạng thái và làm cạn Power Gauge.",
+      "Stalking ở khoảng cách phù hợp tích Stalk Meter; Leaning từ cover tăng tốc độ tích. Khi đầy, Survivor bị Marked và Exposed 60 giây.",
+      "Crouch giảm tốc độ còn 4.0 m/s; Survivor cần thấy đủ hình thể trong vùng nhìn để reveal hắn."
+    ],
+    "limits": [
+      "Sau khi bị reveal, Ghost Face mất stealth và bị khóa Killer Instinct ngắn; đừng tiếp tục stalk cùng một góc.",
+      "Stalk meter của mục tiêu có thể mất giá trị nếu không chọn thời điểm bắt đầu chase."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Lean qua góc cover để tích Mark nhanh mà giảm exposure; ưu tiên mục tiêu đang bận máy.",
+      "Khi bị phát hiện, rút khỏi đường nhìn rồi đổi góc thay vì cố lao thẳng."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Mark",
+        "value": "100 điểm · Exposed 60 giây"
+      },
+      {
+        "label": "Night Shroud",
+        "value": "Undetectable · cooldown 15 giây"
+      },
+      {
+        "label": "Crouch",
+        "value": "4.0 m/s"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-ghost-face"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.ghost-face"
+  },
+  {
+    "id": "power.demogorgon",
+    "killerId": "killer.demogorgon",
+    "name": "Of the Abyss",
+    "status": "partial",
+    "summary": "Demogorgon mở Portal để di chuyển xuyên bản đồ qua Upside Down, dò Survivor gần Portal và dùng Shred lao tới tấn công qua khoảng cách.",
+    "mechanics": [
+      "Đặt các Portal ở vị trí kín nhưng nối các vùng Generator quan trọng; đi vào Portal để dùng mạng Tunnel.",
+      "Khi channel Of the Abyss, phát hiện Survivor gần Portal; Shred là cú lao tấn công đặc biệt có thể vượt pallet/window và tạo áp lực ở loop.",
+      "Survivor có thể đóng Portal; Portal đang hoạt động và được dùng thường xuyên tạo lợi thế di chuyển cho Demogorgon."
+    ],
+    "limits": [
+      "Shred cần charge và đọc đường chạy; miss hoặc đụng vật cản làm mất nhịp.",
+      "Portal lộ hoặc nằm ngoài tuyến di chuyển thường ít tạo giá trị; đặt quá nhiều xa mục tiêu làm giảm chase pressure."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Đặt cặp Portal gần cụm máy nhưng tránh ngay trên điểm Survivor dễ nhìn.",
+      "Dùng Shred sau khi Survivor commit qua pallet/window hoặc ở hành lang dài."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tốc độ chạy",
+        "value": "4.6 m/s"
+      },
+      {
+        "label": "Shred",
+        "value": "Special Attack · lao nhanh"
+      },
+      {
+        "label": "Mạng lưới",
+        "value": "Portal / Tunnel"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-demogorgon"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.demogorgon"
+  },
+  {
+    "id": "power.executioner",
+    "killerId": "killer.executioner",
+    "name": "Rites of Judgement",
+    "status": "partial",
+    "summary": "Pyramid Head kéo Great Knife để tạo Torment Trail; đòn Punishment of the Damned xuyên đường thẳng, còn Survivor bị Torment có thể bị gửi vào Cage of Atonement.",
+    "mechanics": [
+      "Vẽ Torment Trail khi di chuyển với tốc độ 4.2 m/s; thanh năng lượng 10 charge, dùng tối đa 10 giây liên tục.",
+      "Trail tồn tại 90 giây. Punishment of the Damned bắn đường tấn công tới 10 m và tiêu thụ 2 charge.",
+      "Survivor chạm Trail khi không cúi sẽ bị Torment; Pyramid Head có thể gửi người bị down vào Cage hoặc dùng Final Judgement khi đủ điều kiện Hook Stage."
+    ],
+    "limits": [
+      "Cú Punishment có cảnh báo/đường thẳng; Survivor có thể né nếu Killer báo trước quá lâu.",
+      "Torment chỉ được gỡ qua tương tác Cage/Hook phù hợp; Trail không phải bẫy sát thương tức thì."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Giữ Power khi Survivor bị ép hành lang hoặc commit vault; nhả đòn khi đường chạy được khóa.",
+      "Đặt trail qua lối cắt ngắn và vòng Hook, tránh vẽ dài ở nơi không có chase."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Trail",
+        "value": "10 charge · 90 giây tồn tại"
+      },
+      {
+        "label": "Draw speed",
+        "value": "4.2 m/s"
+      },
+      {
+        "label": "Punishment",
+        "value": "Tầm 10 m · tốn 2 charge"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-executioner"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.executioner"
+  },
+  {
+    "id": "power.nemesis",
+    "killerId": "killer.nemesis",
+    "name": "T-Virus",
+    "status": "partial",
+    "summary": "Nemesis dùng Tentacle Strike để lây nhiễm và nâng Mutation Rate; Zombies tuần tra, ép Survivor đổi đường và bổ sung thông tin khi tấn công.",
+    "mechanics": [
+      "Survivor chưa nhiễm bị Contaminated qua Tentacle hoặc Zombie; hit tiếp theo với người đã nhiễm gây sát thương theo trạng thái.",
+      "Mutation Rate mở rộng tầm/hiệu quả Tentacle qua các cấp; Virus Supply Case cấp Vaccine giới hạn để Survivor tự chữa.",
+      "Hai Zombie đi quanh bản đồ, phát hiện và tấn công Survivor; Nemesis có thể dùng Tentacle đánh chúng để nhận tiến triển đột biến."
+    ],
+    "limits": [
+      "Tentacle không gây sát thương Health State khi đánh Survivor chưa nhiễm; Vaccine chữa nhiễm nhưng nguồn cung bị giới hạn.",
+      "Zombie có thể mắc địa hình và bị Survivor đánh lạc hướng; không xem chúng như kiểm soát bản đồ chắc chắn."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Lây nhiễm bằng Tentacle trước khi dồn chase; ưu tiên đòn sau khi mục tiêu nhiễm.",
+      "Quan sát Aura/tiếng Zombie để quyết định có cần đổi vùng hay tự xử lý Zombie."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Movement",
+        "value": "4.6 m/s · Terror Radius 32 m"
+      },
+      {
+        "label": "Đối tượng",
+        "value": "Tentacle Strike · 2 Zombie"
+      },
+      {
+        "label": "Counter resource",
+        "value": "Vaccine trong Supply Case"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-nemesis"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.nemesis",
+    "internalAssetNames": [
+      "T-virus 1"
+    ]
+  },
+  {
+    "id": "power.cenobite",
+    "killerId": "killer.cenobite",
+    "name": "Summons of Pain",
+    "status": "partial",
+    "summary": "Pinhead mở Gateway để điều khiển Possessed Chain trói Survivor; Lament Configuration kích hoạt Chain Hunt nếu đội bỏ mặc, nhưng người nhặt hộp sẽ bị Pinhead truy đuổi qua teleport.",
+    "mechanics": [
+      "Giữ Power để tạo Gateway trong tầm tối đa 16 m; điều khiển Possessed Chain đánh trúng Survivor để khóa chuyển động.",
+      "Lament Configuration xuất hiện trên bản đồ; nếu không ai giải, Chain Hunt bắt đầu và các chain liên tục quấy rối Survivor.",
+      "Survivor nhặt hộp có thể giải để dừng Hunt; Pinhead nhận thông báo và có thể teleport tới người đang giải."
+    ],
+    "limits": [
+      "Chain có thể bị môi trường phá và cần aim đúng; chain không gây damage trực tiếp như hit thường.",
+      "Người giữ hộp không thể rời qua Exit Gate cho đến khi xử lý hộp theo luật power."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Dùng chain khi Survivor vừa rời pallet hoặc bị lộ đường để buộc họ mất thời gian phá chain.",
+      "Đừng chase hộp xa nếu một chase gần Generator có khả năng kết thúc nhanh hơn."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Gateway range",
+        "value": "Tối đa 16 m"
+      },
+      {
+        "label": "Chain Hunt",
+        "value": "Bắt đầu nếu Lament Configuration bị bỏ mặc"
+      },
+      {
+        "label": "Counterplay",
+        "value": "Tìm, nhặt và giải hộp"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-cenobite"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.cenobite"
+  },
+  {
+    "id": "power.mastermind",
+    "killerId": "killer.mastermind",
+    "name": "Virulent Bound",
+    "status": "partial",
+    "summary": "Wesker lao Bound liên tiếp để nhấc/đẩy Survivor, gây Uroboros Infection và vượt qua địa hình; va chạm có thể quăng nạn nhân vào tường hoặc người khác.",
+    "mechanics": [
+      "Bắt đầu với 2 Token; nạp Power giảm tốc độ, rồi phóng Bound thứ nhất. Trong cửa sổ Chain Bound, nhấn lại để dùng cú thứ hai nếu còn Token.",
+      "Survivor bị va chạm có thể bị ném; đập vào địa hình tạo sát thương, còn va chạm Survivor khác có thể gây tương tác đặc biệt.",
+      "Uroboros Virus tích lũy Infection; Vaccine trong Supply Case giúp giảm/loại trạng thái theo cơ chế."
+    ],
+    "limits": [
+      "Cú lao cần không gian và góc; va chạm xấu có thể mất Token và thời gian hồi.",
+      "Đường thẳng mở cho phản ứng Survivor; góc tường và window tạo cơ hội slam/vault hơn."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Nạp ngoài tầm rồi nhắm vào điểm chặn, không vào vị trí hiện tại của Survivor.",
+      "Tận dụng lần Bound hai để chỉnh góc sau khi cú đầu khiến Survivor đổi hướng."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Token",
+        "value": "2 · hồi theo thời gian"
+      },
+      {
+        "label": "Bound speed",
+        "value": "Tối đa khoảng 14 m/s"
+      },
+      {
+        "label": "Infection",
+        "value": "Uroboros Virus"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-mastermind"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.mastermind"
+  },
+  {
+    "id": "power.lich",
+    "killerId": "killer.lich",
+    "name": "Vile Darkness",
+    "status": "partial",
+    "summary": "Vecna luân phiên các phép Mage Hand, Flight of the Damned và Dispelling Sphere, đồng thời có thể bay qua địa hình bằng Fly; dụng cụ Eye/Hand of Vecna tạo tương tác loot đặc biệt cho Survivor.",
+    "mechanics": [
+      "Mage Hand nâng hoặc khóa Pallet tạm thời; Flight of the Damned phóng các luồng năng lượng theo hướng ngắm; Dispelling Sphere xóa một số hiệu ứng và dò Survivor.",
+      "Fly cho phép Vecna bay nhanh qua chướng ngại; từng phép có cooldown riêng, chọn phép theo loop/địa hình.",
+      "Loot Chest có thể chứa Hand of Vecna hoặc Eye of Vecna; vật phẩm cho Survivor năng lực đặc biệt và tạo thông tin cho Killer khi lấy lại theo điều kiện."
+    ],
+    "limits": [
+      "Mỗi phép có cách né và giới hạn khác nhau; chọn sai phép ở cự ly gần có thể khiến Vecna mất nhịp.",
+      "Các tương tác với vật phẩm chỉ xuất hiện theo hệ thống Chest và không thay thế power cơ bản."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Mage Hand dùng để khóa pallet đã drop trước khi Survivor vòng lại; Flight of the Damned dùng ở lối hẹp.",
+      "Fly dùng để rút ngắn tuyến vòng, không phải chọn đường mù xuyên mọi vật cản."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Phép",
+        "value": "Mage Hand · Flight of the Damned · Dispelling Sphere"
+      },
+      {
+        "label": "Di chuyển",
+        "value": "Fly"
+      },
+      {
+        "label": "Đồ vật",
+        "value": "Eye / Hand of Vecna"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-lich"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.lich"
+  },
+  {
+    "id": "power.good-guy",
+    "killerId": "killer.good-guy",
+    "name": "Playtime’s Over",
+    "status": "partial",
+    "summary": "Chucky bật Hidey-Ho để ẩn Terror Radius, tạo Illusory Footfalls đánh lạc hướng, rồi dùng Slice & Dice lao cắt chase; Scamper cho phép luồn dưới pallet/window.",
+    "mechanics": [
+      "Hidey-Ho cấp Undetectable và tạo bước chân giả quanh Chucky; Slice & Dice là cú lao dài gây sát thương khi trúng.",
+      "Scamper cho Chucky đi dưới Pallet hoặc Window; tận dụng camera góc nhìn thấp và kích thước nhỏ để giấu hướng tiếp cận.",
+      "Chucky dùng camera third-person, trong khi Charles hiện diện khi mang Survivor."
+    ],
+    "limits": [
+      "Slice & Dice khó đổi hướng gắt; hụt cú lao thường cho Survivor khoảng cách.",
+      "Scamper không phải xuyên pallet miễn phí nếu Survivor giữ vị trí và buộc Chucky đoán hướng."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Tạo Illusory Footfalls ở một phía rồi vòng phía còn lại.",
+      "Dùng Scamper khi Survivor đã commit qua tile; tránh chọn đường có thể bị chặn bởi địa hình."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Hidey-Ho",
+        "value": "Undetectable khoảng 14 giây"
+      },
+      {
+        "label": "Slice & Dice",
+        "value": "Cú lao tăng tốc"
+      },
+      {
+        "label": "Góc nhìn",
+        "value": "Third-person camera"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-good-guy"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.good-guy"
+  },
+  {
+    "id": "power.xenomorph",
+    "killerId": "killer.xenomorph",
+    "name": "Hidden Pursuit",
+    "status": "partial",
+    "summary": "Xenomorph di chuyển trong mạng Tunnel nối bảy Control Station, dò Survivor ở gần và bước vào Crawler Mode để dùng tail attack tầm xa.",
+    "mechanics": [
+      "Khi ở Tunnel, Xenomorph di chuyển nhanh giữa các điểm kết nối; Control Station hoạt động đồng thời là điểm đặt Flame Turret.",
+      "Ở Crawler Mode, Terror Radius thay bằng cảnh báo đặc trưng và Xenomorph có thể quất đuôi qua khoảng trống/vật cản thấp.",
+      "Survivor có thể lấy Flame Turret để đẩy Xenomorph khỏi Crawler Mode; Turret chịu quá nhiệt và cần phối hợp đặt."
+    ],
+    "limits": [
+      "Turret khiến power bị ngắt khi bắn trúng; không thể tấn công thường trong Crawler Mode.",
+      "Tail strike cần canh tầm và nhịp; kéo đuôi quá sớm cho Survivor cơ hội né."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Dùng Tunnel để chuyển trạm tới Generator có áp lực, rồi lên mặt đất ở góc tiếp cận kín.",
+      "Quất đuôi sau khi Survivor commit vault/pallet; theo dõi vị trí Turret trước khi vào Crawler Mode."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Control Stations",
+        "value": "7 điểm trên bản đồ"
+      },
+      {
+        "label": "Power mode",
+        "value": "Crawler Mode · Tail Attack"
+      },
+      {
+        "label": "Counter",
+        "value": "Flame Turret"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-xenomorph"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.xenomorph",
+    "internalAssetNames": [
+      "Hidden Pursuit Active"
+    ]
+  },
+  {
+    "id": "power.dark-lord",
+    "killerId": "killer.dark-lord",
+    "name": "Vampire, Wolf & Bat Forms",
+    "status": "partial",
+    "summary": "Dracula đổi giữa ba hình thái: Vampire phóng Hellfire, Wolf dùng vệt mùi và cú vồ, Bat bay nhanh và dịch chuyển qua Window/Pallet để tạo áp lực map.",
+    "mechanics": [
+      "Vampire form dùng Hellfire thành cột lửa xuyên vật cản thấp; Wolf form di chuyển nhanh và có Pounce; Bat form tăng tốc, mất Terror Radius và có thể teleport qua các điểm vượt hợp lệ.",
+      "Chuyển form theo nhu cầu: tấn công tầm xa, chase hoặc rotate.",
+      "Mỗi form có bộ di chuyển/tấn công và tín hiệu âm thanh riêng để Survivor nhận biết."
+    ],
+    "limits": [
+      "Không thể dùng cùng lúc toàn bộ khả năng ba form; đổi dạng có animation và cooldown.",
+      "Hellfire có đường bay/độ cao cụ thể; không xuyên mọi vật cản."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Dùng Bat để vượt map và đổi tầng; chuyển Vampire trước điểm loop để đe dọa Hellfire.",
+      "Wolf Pounce phù hợp cắt khoảng cách; đừng lao qua cửa mở mà Survivor đã đổi góc."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Forms",
+        "value": "Vampire · Wolf · Bat"
+      },
+      {
+        "label": "Power attacks",
+        "value": "Hellfire · Pounce"
+      },
+      {
+        "label": "Map movement",
+        "value": "Bat teleport qua điểm hợp lệ"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-dark-lord"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.dark-lord"
+  },
+  {
+    "id": "power.ghoul",
+    "killerId": "killer.ghoul",
+    "name": "One-Eyed Terror",
+    "status": "partial",
+    "summary": "Kaneki dùng Kagune để lao bằng tốc độ cao và tấn công bằng tentacle; chuỗi leap thành công kích hoạt trạng thái Enraged, tăng khả năng truy đuổi liên tục.",
+    "mechanics": [
+      "Có thể tích tối đa hai Token Leap; Leap đi xa, giữ hướng để bao phủ khoảng trống và áp sát Survivor.",
+      "Sau cú Leap đầu, có thể nối cú thứ hai; cú grab/tentacle hit và điều kiện power đưa Kaneki vào Enraged.",
+      "Trong Enraged, tốc độ và khả năng tiếp cận tăng nhưng cần quản lý thời lượng, đường chạy và vị trí đáp."
+    ],
+    "limits": [
+      "Leap cần đọc trước hướng Survivor; dùng trong tile hẹp dễ va chướng ngại.",
+      "Không lao liên tục nếu không có line-of-sight để chọn điểm hạ cánh."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Dùng cú đầu ép Survivor đổi hướng, cú sau mới khóa lựa chọn ở cửa sổ/pallet.",
+      "Giữ Token cho chase có xác suất hit cao, tránh dùng để di chuyển ngẫu nhiên."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Leap tokens",
+        "value": "Tối đa 2"
+      },
+      {
+        "label": "Leap distance",
+        "value": "Tối đa khoảng 14 m"
+      },
+      {
+        "label": "Mode",
+        "value": "Enraged sau chuỗi power hit"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-ghoul"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.ghoul"
+  },
+  {
+    "id": "power.first",
+    "killerId": "killer.first",
+    "name": "Test Subject #001",
+    "status": "partial",
+    "summary": "Henry dùng Focus Ground để đặt vùng quyền năng, điều khiển các cấu trúc và tạo đòn tấn công tầm xa; các vật thể/đường đặt tạo áp lực khu vực theo hướng người chơi lựa chọn.",
+    "mechanics": [
+      "Đặt Focus Ground ở vị trí có thể kiểm soát đường chạy và tuyến nối Generator; kích hoạt power để tạo đòn/hiệu ứng theo vùng.",
+      "Dùng power để ép Survivor rời vị trí an toàn và tận dụng nhịp họ đổi hướng cho basic attack.",
+      "Các hiệu ứng liên quan bản đồ và tương tác power có nguồn mô tả trong hồ sơ nhân vật; số liệu chưa được phổ biến ở tất cả tương tác."
+    ],
+    "limits": [
+      "Các thao tác đặt/đổi mục tiêu cần thời gian; không thay thế áp lực chase trực tiếp.",
+      "Một số chi tiết vật lý/phạm vi chưa được xác minh độc lập ngoài profile version hiện hành."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Đặt vùng kiểm soát tại lối thoát khỏi loop thay vì giữa khoảng trống.",
+      "Nếu Survivor đã rời vùng, hủy đầu tư chase và rotate theo cụm máy."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Power",
+        "value": "Test Subject #001"
+      },
+      {
+        "label": "Placement",
+        "value": "Focus Ground"
+      },
+      {
+        "label": "Data note",
+        "value": "Cơ chế cốt lõi; một số thông số chưa công bố trong record"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-first"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.first"
+  },
+  {
+    "id": "power.animatronic",
+    "killerId": "killer.animatronic",
+    "name": "Fazbear’s Fright",
+    "status": "partial",
+    "summary": "Springtrap dùng Fire Axe ném để tạo áp lực từ xa và di chuyển giữa hệ thống Security Door; camera và các cửa khiến Survivor phải cân nhắc tuyến đi cũng như cách thu hồi Axe.",
+    "mechanics": [
+      "Ném Fire Axe theo quỹ đạo; Axe có thể ghim vào Survivor hoặc địa hình, tạo cơ hội follow-up/Killer Instinct theo điều kiện.",
+      "Security Doors tạo mạng di chuyển và tương tác camera; Springtrap dùng chúng để đổi vị trí, Survivor có thể theo dõi/đóng tuyến theo resource.",
+      "Power kết hợp Axe projectile, cửa an ninh và các cơ chế map-control."
+    ],
+    "limits": [
+      "Ném Axe cần tính đường bay và vật cản; ném trượt tạo thời gian hồi/thu hồi.",
+      "Security Door có thể bị Survivor đọc qua camera và cản tuyến nếu di chuyển thiếu kế hoạch."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Ném Axe qua cửa sổ/pallet khi Survivor cam kết vault; không phóng khi đường ngắm bị khuất.",
+      "Chọn cửa an ninh đặt gần nhóm Generator để giảm thời gian rotate."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Power",
+        "value": "Fazbear’s Fright"
+      },
+      {
+        "label": "Attack",
+        "value": "Fire Axe projectile"
+      },
+      {
+        "label": "Traversal",
+        "value": "Security Doors / Cameras"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-animatronic"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "icon.import.power.animatronic"
+  },
+  {
+    "id": "power.slasher",
+    "killerId": "killer.slasher",
+    "name": "Omnipresent Evil",
+    "status": "partial",
+    "summary": "Jason có thể trở nên vô hình và Undetectable, lần dấu Survivor qua Mist Clouds/footprints rồi Jump Scare để bứt tốc phá/vault; Spike ném gây sát thương và tạo trạng thái Impaled.",
+    "mechanics": [
+      "Omnipresent Evil che Jason nhưng cũng hạn chế tầm nhìn của hắn; Mist Clouds lộ Survivor đứng yên, footprints cho đường di chuyển.",
+      "Nhìn vào Pallet, Window hoặc Breakable Wall để Jump Scare tới và thực hiện tương tác đặc biệt; kết thúc mode và nhận Haste/Killer Instinct khi phát hiện mục tiêu.",
+      "Nhặt Scrap/Hook Spike, ngắm và ném; trúng Survivor có thể gây damage, Hook Spike tạo Impaled và có tương tác bổ sung khi va tường."
+    ],
+    "limits": [
+      "Tàng hình làm mất tầm nhìn Survivor/Scratch Marks; dựa sai dấu vết dễ mất chase.",
+      "Spike cần thu hồi/tái bổ sung theo map; phát ném có thể lộ hướng và tạo khoảng né."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Dùng Jump Scare ở vật cản mà Survivor đang vòng lại; chỉnh mặt xuất hiện trước khi lao.",
+      "Giữ Spike cho đường thẳng/hành lang, ưu tiên Hook Spike khi cần khóa chữa trị."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Omnipresent Evil",
+        "value": "Undetectable · hạn chế nhìn mục tiêu"
+      },
+      {
+        "label": "Jump Scare",
+        "value": "Tới Pallet / Window / Breakable Wall"
+      },
+      {
+        "label": "Throwing Spikes",
+        "value": "Damage + Impaled theo loại Spike"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-slasher"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1"
+  },
+  {
+    "id": "power.terrifier",
+    "killerId": "killer.terrifier",
+    "name": "Bag of Toys",
+    "status": "partial",
+    "summary": "Art chọn hai món đồ chơi ngẫu nhiên từ túi, sau đó dùng từng món một lần để tấn công hoặc tạo hiệu ứng Torture; chọn công cụ phù hợp với khoảng cách và loop.",
+    "mechanics": [
+      "Mở Bag of Toys để chọn 2 trong số các Toy ngẫu nhiên; đóng túi tạo cooldown 10 giây.",
+      "Acid Bottle tạo puddle gây Torture; Flail đánh quét qua một số vật cản; Handgun bắn thẳng; Flamethrower tạo vùng lửa; từng Toy dùng một lần.",
+      "Toy gây damage cho Survivor khỏe mạnh hoặc Torture lên người bị thương, tùy hiệu ứng riêng."
+    ],
+    "limits": [
+      "Túi không thể mở lại trong thời gian cooldown; bộ Toy ngẫu nhiên hạn chế kế hoạch cứng.",
+      "Mỗi Toy chỉ dùng một lần; kỹ năng projectile cần aim và kiểm soát khoảng cách."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Chọn Toy theo cấu trúc tile: Acid ở cửa sổ/lối hẹp, projectile ở đoạn thẳng, Flail khi Survivor dựa pallet.",
+      "Đừng mở túi khi chưa xác định mối đe dọa; đổi góc trước khi dùng Toy đã chọn."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Bag cooldown",
+        "value": "10 giây sau khi đóng"
+      },
+      {
+        "label": "Toys",
+        "value": "Acid · Flail · Handgun · Flamethrower · Bike Horn"
+      },
+      {
+        "label": "Uses",
+        "value": "Mỗi Toy dùng một lần"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-terrifier"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1"
+  },
+  {
+    "id": "power.onryo",
+    "killerId": "killer.onryo",
+    "name": "Deluge of Fear",
+    "status": "partial",
+    "summary": "Sadako luân phiên Manifested và Demanifested, dịch chuyển qua TV để gây Condemned, còn Survivor phải quản lý Cursed Tape để tắt TV và giảm nguy cơ bị kết liễu.",
+    "mechanics": [
+      "Bắt đầu Demanifested, Undetectable và khó nhìn từ xa; Manifest để đánh, tương tác, hoặc đổi lại trạng thái ẩn.",
+      "Project qua TV đang bật; nếu thanh Power đầy, Survivor quanh TV có thể nhận thêm Condemned. TV tắt tạm sau khi bị dùng Tape hoặc Sadako project qua.",
+      "Condemned tích theo tương tác TV/Tape; đủ 7 stack khiến Survivor có thể bị Mori khi đang down. Cursed Tape có thể chuyển tới TV khác để giảm 3 stack."
+    ],
+    "limits": [
+      "Demanifested không thể đánh Survivor; Manifest/Demanifest có tín hiệu và thời gian chuyển đổi.",
+      "TV là resource bản đồ; tắt sai TV có thể để lại tuyến project an toàn cho Killer."
+    ],
+    "misconceptions": [],
+    "examples": [
+      "Project qua TV gần Generator có người; tránh lặp cùng TV khiến Survivor dự đoán được.",
+      "Survivor nên lấy Tape khi phù hợp và đi tới TV xa tuyến pressure để giảm Condemned."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "TV power-on",
+        "value": "Tự bật sau 30 giây"
+      },
+      {
+        "label": "Projection",
+        "value": "+1 Condemned quanh TV nếu Power đầy"
+      },
+      {
+        "label": "Condemned",
+        "value": "7 stack · nguy cơ Mori"
+      }
+    ],
+    "sourceIds": [
+      "wiki-profile-onryo"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "assetId": "local.dbd.power-icon.power.onryo"
+  },
+  {
+    "id": "power.hillbilly",
+    "killerId": "killer.hillbilly",
+    "name": "Chainsaw",
+    "status": "partial",
+    "summary": "Chainsaw cho phép Hillbilly lao nhanh và gây sát thương kép khi trúng Survivor. Việc nạp và chạy cưa tích Overdrive, tạo một khoảng Power được tăng cường.",
+    "mechanics": [
+      "Giữ Power để nạp Chainsaw rồi bắt đầu Chainsaw Sprint.",
+      "Sprint tăng mạnh tốc độ nhưng giảm khả năng xoay; va địa hình và nhịp kết thúc đòi hỏi chọn đường rõ.",
+      "Thanh Overdrive tích khi nạp hoặc Sprint, giảm nếu không dùng cưa lâu; khi đầy sẽ tăng tốc Sprint, nạp cưa và cải thiện hồi trong thời lượng giới hạn."
+    ],
+    "limits": [
+      "Basic Attack vẫn cần thiết ở vùng không có đường cưa; Power không tự bỏ mọi vật cản.",
+      "Trạng thái Overdrive có thời lượng, không phải tăng tốc thường trực."
+    ],
+    "misconceptions": [
+      "Cố dùng cưa ở mọi loop dù Basic Attack đang chắc hơn.",
+      "Nạp lại ngay sau va mà chưa sửa hướng."
+    ],
+    "examples": [
+      "Đổi góc để ép họ rời vật cản; nếu không có đường lao sạch, dùng chase cơ bản thay vì liên tục đâm vào góc.",
+      "Kiểm tra đường tới máy có thoáng không rồi mới Sprint; dành điểm dừng để quan sát lối rút của Survivor."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Chainsaw Sprint",
+        "value": "10,12 m/s"
+      },
+      {
+        "label": "Overdrive Sprint",
+        "value": "12 m/s"
+      },
+      {
+        "label": "Overdrive",
+        "value": "20 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-hillbilly",
+      "wiki-the-hillbilly",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.hillbilly"
+  },
+  {
+    "id": "power.nurse",
+    "killerId": "killer.nurse",
+    "name": "Spencer's Last Breath",
+    "status": "partial",
+    "summary": "Spencer's Last Breath dùng token để Blink xuyên chướng ngại và nối thêm một lần dịch chuyển. Kết thúc chuỗi dẫn tới Fatigue, nên điểm đến và quyết định đánh phải được tính cùng nhau.",
+    "mechanics": [
+      "Giữ Power để nạp Blink, nhả để dịch chuyển; mỗi Blink hoặc Chain Blink tiêu một token.",
+      "Blink đầu có tầm xa hơn Chain Blink; hướng nhìn và thời gian nạp tác động tới điểm xuất hiện, kể cả khác tầng.",
+      "Sau Blink đầu, cửa sổ Chain Blink mở nếu còn token; khi cửa sổ hoặc Blink cuối kết thúc, Nurse vào Fatigue."
+    ],
+    "limits": [
+      "Dịch chuyển không đồng nghĩa một đòn đánh chắc; Survivor có thể đổi hướng ở ngoài tầm nhìn.",
+      "Số token và Fatigue giới hạn nhịp tấn công; không thể Blink liên tục vô hạn."
+    ],
+    "misconceptions": [
+      "Vung đòn sau mọi Blink dù chưa thấy mục tiêu.",
+      "Tiêu hết token để đuổi theo một hướng đã mất dấu."
+    ],
+    "examples": [
+      "Blink đến gần góc để lấy lại tầm nhìn trước; giữ một lần Blink để sửa thay vì xuyên thật sâu theo phỏng đoán.",
+      "Đọc chuyển động của họ rồi đánh nếu đủ chắc; không nối thêm chỉ vì còn token."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Token đầu trận",
+        "value": "2"
+      },
+      {
+        "label": "Blink đầu",
+        "value": "Tối đa 20 m"
+      },
+      {
+        "label": "Chain Blink",
+        "value": "Tối đa 12 m · cửa sổ 1,5 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-nurse",
+      "wiki-the-nurse",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "internalAssetNames": [
+      "Breath"
+    ],
+    "assetId": "local.dbd.power-icon.power.nurse"
+  },
+  {
+    "id": "power.hag",
+    "killerId": "killer.hag",
+    "name": "Blackened Catalyst",
+    "status": "partial",
+    "summary": "Blackened Catalyst đặt các Phantasm Trap trên đất. Survivor kích bẫy làm xuất hiện Mud Phantasm, cho Hag cơ hội Teleport tới để gây áp lực.",
+    "mechanics": [
+      "Hag có tối đa mười Phantasm Trap; đặt vượt giới hạn sẽ thay bẫy cũ nhất.",
+      "Survivor đi vào vùng bẫy có thể kích phantasm, bị kéo hướng camera và nghe Terror Radius giả.",
+      "Hag chọn một bẫy đang kích hoạt trong tầm để Teleport; Survivor có thể cúi tránh kích hoặc xóa bẫy bằng thao tác phù hợp."
+    ],
+    "limits": [
+      "Bẫy thường phải được kích hoạt và nằm trong tầm để Teleport; một số add-on thay đổi quy tắc này.",
+      "Phantasm gây rối và tạo đích Teleport, không tự là một đòn gây sát thương."
+    ],
+    "misconceptions": [
+      "Setup quá lâu trước khi tạo chase đầu tiên.",
+      "Teleport tới mọi bẫy bị bật bất kể mục tiêu."
+    ],
+    "examples": [
+      "Giữ vị trí quanh mục tiêu quan trọng; chỉ phản ứng nếu Teleport tạo đòn trúng hoặc chặn đường thực sự.",
+      "Chọn phantasm có vị trí ra tốt và đường tiếp cận rõ; Teleport không nhất thiết phải đi đến người chạy gần nhất."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Số bẫy",
+        "value": "10"
+      },
+      {
+        "label": "Tầm Teleport cơ bản",
+        "value": "48 m"
+      },
+      {
+        "label": "Xóa bẫy",
+        "value": "Tương tác khi cúi · 4 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-hag",
+      "wiki-the-hag",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.hag"
+  },
+  {
+    "id": "power.doctor",
+    "killerId": "killer.doctor",
+    "name": "Carter's Spark",
+    "status": "partial",
+    "summary": "Carter's Spark dùng Shock Therapy và Static Blast để tăng Madness, phát hiện Survivor và ngắt tương tác. Doctor vẫn phải chuyển thông tin và cửa sổ ngắt thao tác thành đòn đánh.",
+    "mechanics": [
+      "Shock Therapy là đợt sốc phía trước, có thời gian nạp và trễ phát nổ; trúng sẽ tăng Madness và tạm khóa tương tác, gồm Pallet và Window.",
+      "Static Blast lan trong Terror Radius và xuyên chướng ngại; Survivor trong Locker tránh được đợt Blast.",
+      "Madness tăng qua các cấp, gây tiếng hét và skill check bất thường; ở cấp III, Survivor phải Snap Out of It để trở về cấp I và phục hồi khả năng thực hiện các tương tác bị khóa."
+    ],
+    "limits": [
+      "Shock và Blast không tự lấy Health State của Survivor.",
+      "Dùng shock quá muộn không đảo ngược một thao tác Survivor đã thực hiện trước khi hiệu ứng chạm."
+    ],
+    "misconceptions": [
+      "Cho rằng shock tự lấy một Health State.",
+      "Spam Shock Therapy khiến khoảng cách không bao giờ rút ngắn."
+    ],
+    "examples": [
+      "Nạp shock đủ sớm để hiệu ứng chạm trước thao tác của họ, rồi tiến lên; quá muộn thì chấp nhận phá Pallet.",
+      "Kiểm tra Locker và vùng ngoài Terror Radius dựa trên thông tin khác; đừng đứng lặp Blast ở cùng chỗ."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Shock Therapy",
+        "value": "Tầm 12 m"
+      },
+      {
+        "label": "Trễ phát nổ",
+        "value": "0,65 giây"
+      },
+      {
+        "label": "Khóa tương tác khi shock trúng",
+        "value": "2,5 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-doctor",
+      "wiki-the-doctor",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.doctor"
+  },
+  {
+    "id": "power.clown",
+    "killerId": "killer.clown",
+    "name": "The Afterpiece Tonic",
+    "status": "partial",
+    "summary": "Afterpiece Tonic và Antidote dùng chung kho chai. Khí tím gây Intoxication cho Survivor, còn khí vàng sau khi hoạt hóa tạo Invigoration cho cả hai phía.",
+    "mechanics": [
+      "Chuyển loại chai bằng Secondary Power; ném bằng Power và có thể nạp lại kho chai.",
+      "Tonic tạo khí làm Survivor chậm, ho và không Fast Vault trong tác động; Clown không chịu Intoxication của mình.",
+      "Antidote cần thời gian hoạt hóa rồi tạo Haste cho người đi qua. Hai loại khí hoặc hiệu ứng đối lập có thể trung hòa nhau."
+    ],
+    "limits": [
+      "Chai vàng có thể giúp Survivor nếu họ đi qua đúng lúc.",
+      "Ném khí không thay thế đòn đánh; cần vị trí đứng để khai thác tuyến đã bị ép."
+    ],
+    "misconceptions": [
+      "Ném sau lưng Survivor mà không cắt tuyến chạy.",
+      "Vô tình cho đối thủ Antidote trên lối thoát."
+    ],
+    "examples": [
+      "Ném về lối nối nếu đủ gần; nếu không, giữ chai và chạy theo tuyến ngắn thay vì ném với tới.",
+      "Tính nguy cơ họ dùng tốc độ vàng trước bạn; đổi góc ném nếu đám mây giúp đường thoát của họ."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Kho chai chung",
+        "value": "6"
+      },
+      {
+        "label": "Nạp lại",
+        "value": "2,5 giây"
+      },
+      {
+        "label": "Antidote hoạt hóa",
+        "value": "Sau 1,6 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-clown",
+      "wiki-the-clown",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "internalAssetNames": [
+      "Gas Bomb"
+    ],
+    "assetId": "local.dbd.power-icon.power.clown"
+  },
+  {
+    "id": "power.spirit",
+    "killerId": "killer.spirit",
+    "name": "Yamaoka's Haunting",
+    "status": "partial",
+    "summary": "Yamaoka's Haunting cho Spirit rời hình nhân để Phase-Walk nhanh. Trong phase cô không thấy trực tiếp Survivor, nhưng vẫn có thể theo tiếng động và vết cào.",
+    "mechanics": [
+      "Nạp Power để bắt đầu Phase-Walk, để lại Husk ở vị trí xuất phát.",
+      "Spirit đi nhanh trong phase, còn Survivor biến mất khỏi tầm nhìn trực tiếp; vết cào vẫn cung cấp tín hiệu nếu add-on không thay đổi.",
+      "Phase phát âm thanh có hướng trong tầm; Husk giữ Terror Radius riêng. Ngoài Phase-Walk, Passive Phasing làm hình ảnh Spirit ngắt quãng."
+    ],
+    "limits": [
+      "Phase-Walk không phải trạng thái hoàn toàn không có tín hiệu để Survivor nhận biết.",
+      "Power có thời lượng và hồi; kéo dài lúc mất dấu có thể tiêu hết cơ hội áp sát."
+    ],
+    "misconceptions": [
+      "Cho rằng phase vẫn thấy Survivor như khi đi bộ.",
+      "Tiêu hết Power dù đã mất tín hiệu."
+    ],
+    "examples": [
+      "Kết hợp âm thanh để chọn nhánh; nếu không chắc, ra phase tại góc đủ nhìn hai lối.",
+      "Kiểm tra tiếng thở và tiếng đau, đừng chỉ bám chuỗi vết cào đã kết thúc."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Phase-Walk",
+        "value": "Tối đa 5 giây"
+      },
+      {
+        "label": "Hồi cơ bản",
+        "value": "15 giây"
+      },
+      {
+        "label": "Âm phase có hướng",
+        "value": "Trong 24 m"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-spirit",
+      "wiki-the-spirit",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.spirit"
+  },
+  {
+    "id": "power.legion",
+    "killerId": "killer.legion",
+    "name": "Feral Frenzy",
+    "status": "partial",
+    "summary": "Feral Frenzy tăng tốc và mở Feral Vault, Feral Slash để gây Deep Wound, đọc Killer Instinct và nối nhiều mục tiêu. Kết thúc Power dẫn tới Fatigue.",
+    "mechanics": [
+      "Kích hoạt khi đầy thanh để chạy nhanh và vault Pallet, Window bằng Feral Vault.",
+      "Feral Slash trúng gây thương tích, Deep Wound, nạp lại thanh và báo Killer Instinct của các Survivor trong Terror Radius chưa Deep Wound.",
+      "Các đòn trúng nối tiếp tăng tốc; đòn thứ năm có sát thương kép. Hụt hoặc đánh người đã Deep Wound trước điều kiện đó kết thúc Frenzy."
+    ],
+    "limits": [
+      "Không phải mọi đòn Feral Slash vào người bị thương đều hạ gục.",
+      "Fatigue sau Power tạo khoảng Survivor có thể dùng để chuyển khu."
+    ],
+    "misconceptions": [
+      "Chỉ gây Deep Wound suốt trận mà không chuyển thành Hook.",
+      "Đánh một mục tiêu Deep Wound như thể mọi đòn đều hạ gục."
+    ],
+    "examples": [
+      "Đánh giá thời lượng còn lại; nếu không tới kịp, kết thúc Power ở vị trí giữ chase được.",
+      "Dùng đòn Frenzy để lấy thông tin nếu cần, rồi chuyển sang công cụ kết thúc thay vì đánh lặp Deep Wound."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Frenzy cơ bản",
+        "value": "Tối đa 11 giây"
+      },
+      {
+        "label": "Nạp lại",
+        "value": "15 giây"
+      },
+      {
+        "label": "Đòn thứ năm",
+        "value": "Sát thương kép"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-legion",
+      "wiki-the-legion",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.legion"
+  },
+  {
+    "id": "power.plague",
+    "killerId": "killer.plague",
+    "name": "Vile Purge",
+    "status": "partial",
+    "summary": "Vile Purge gây Sickness lên Survivor và vật thể. Survivor nhiễm đầy bị thương, Broken; dùng Pool để cleanse vừa chữa họ vừa cung cấp Corruption cho Plague.",
+    "mechanics": [
+      "Vile Purge gây nhiễm, các lần trúng thêm làm đầy Sickness Meter; vật thể trúng có thể lây cho người tương tác.",
+      "Sickness đầy khiến Survivor bị thương và Broken. Cleanse ở Pool sạch xóa Sickness và hồi đầy, đồng thời làm Pool bị nhiễm.",
+      "Hấp thụ Pool nhiễm đổi Vile Purge sang Corrupt Purge gây sát thương trực tiếp; khi mọi Pool đều nhiễm, Power tự chuyển và các Pool được đặt lại."
+    ],
+    "limits": [
+      "Vile Purge và Corrupt Purge có vai trò khác nhau, không thể coi mọi chất nôn là sát thương trực tiếp.",
+      "Bị stun trong Corrupt Purge trả Power về Vile Purge."
+    ],
+    "misconceptions": [
+      "Tiếp tục phun Vile lên người đã nhiễm đầy mà không đạt lợi ích mới.",
+      "Lấy Corrupt Purge quá xa giao tranh."
+    ],
+    "examples": [
+      "Dùng trạng thái bị thương để tìm đòn Basic Attack; không chờ mãi việc đối thủ tạo Pool.",
+      "Lấy Power trước khi ép giao tranh nếu tuyến tiếp cận còn đủ thời gian khai thác."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Pool đầu trận",
+        "value": "5 sạch + 1 nhiễm"
+      },
+      {
+        "label": "Corrupt Purge",
+        "value": "60 giây"
+      },
+      {
+        "label": "Vật thể giữ nhiễm cơ bản",
+        "value": "40 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-plague",
+      "wiki-the-plague",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.plague"
+  },
+  {
+    "id": "power.oni",
+    "killerId": "killer.oni",
+    "name": "Yamaoka's Wrath",
+    "status": "partial",
+    "summary": "Yamaoka's Wrath tích từ thương tích và Blood Orb để mở Blood Fury. Trong trạng thái này, Oni dùng Demon Dash để di chuyển và Demon Strike để gây đòn mạnh.",
+    "mechanics": [
+      "Basic Attack vào Survivor khỏe tạo tiến độ Power; Survivor bị thương để lại Blood Orb cho Oni hút.",
+      "Khi thanh đầy, kích Blood Fury để dùng Demon Dash và Demon Strike.",
+      "Giữ Attack tạo Demon Strike nạp có sát thương kép; bấm đòn ngắn chỉ gây sát thương đơn. Dash tăng tốc nhưng hạn chế điều khiển."
+    ],
+    "limits": [
+      "Tích lũy thụ động một mình không tự hoàn thành toàn bộ Power Gauge.",
+      "Power không thay thế nhu cầu gây thương tích và tìm mục tiêu trước khi kích hoạt."
+    ],
+    "misconceptions": [
+      "Bật Fury chỉ vì vừa đầy thanh mà chưa có mục tiêu.",
+      "Hút Orb trong lúc có thể kết thúc chase."
+    ],
+    "examples": [
+      "Tìm thông tin trước khi kích hoạt; Power có thời lượng nên dùng mù có thể lãng phí cả đợt.",
+      "Dừng Dash để chỉnh vị trí Strike hoặc quay lại chase thường; không lặp cú lao cùng góc."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Thanh Power",
+        "value": "100 charge"
+      },
+      {
+        "label": "Giới hạn tích thụ động",
+        "value": "98 charge"
+      },
+      {
+        "label": "Mỗi Blood Orb",
+        "value": "2,5 charge"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-oni",
+      "wiki-character-guide-oni",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.oni"
+  },
+  {
+    "id": "power.deathslinger",
+    "killerId": "killer.deathslinger",
+    "name": "The Redeemer",
+    "status": "partial",
+    "summary": "The Redeemer bắn đạn có xích để ghim và kéo Survivor tới một Basic Attack. Kéo thành công đòi hỏi đường đi và khả năng giữ xích khỏi đứt.",
+    "mechanics": [
+      "Ngắm bằng Power rồi Attack để bắn; mỗi phát cần nạp lại.",
+      "Giữ Power khi đã ghim để kéo mục tiêu. Khi đủ gần, Attack bẻ xích và thực hiện Basic Attack gây Deep Wound.",
+      "Địa hình và lực căng làm xích chịu stress; đứt xích khiến Killer bị stun, còn Survivor thoát bị thương và Deep Wound."
+    ],
+    "limits": [
+      "Bắn trúng qua một khe chưa bảo đảm có thể kéo mục tiêu tới.",
+      "Đứt xích và Basic Attack khi kéo là hai kết quả khác nhau, nhất là với điều kiện perk."
+    ],
+    "misconceptions": [
+      "Bắn được nhưng không có cách kéo tới đòn đánh.",
+      "Ngắm quá lâu khiến khoảng cách chỉ tăng."
+    ],
+    "examples": [
+      "Kiểm tra xích đang bị địa hình cản và có thể đi vòng đến mục tiêu không; đừng mặc định cú bắn đã là cú hạ.",
+      "Giữ khoảng cách tiếp cận và đợi nhịp di chuyển rõ hơn; ngắm lâu mà không tiến có thể giúp họ tới vật cản."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tầm bắn",
+        "value": "18 m"
+      },
+      {
+        "label": "Nạp lại",
+        "value": "2,6 giây"
+      },
+      {
+        "label": "Stun do đứt xích",
+        "value": "2,7 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-deathslinger",
+      "wiki-character-guide-deathslinger",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.twins",
+    "killerId": "killer.twins",
+    "name": "Blood Bond",
+    "status": "partial",
+    "summary": "Blood Bond cho phép chuyển điều khiển giữa Charlotte và Victor. Victor nhanh và có Pounce; Charlotte thực hiện phần theo đuổi, mang người và Hook sau đó.",
+    "mechanics": [
+      "Thả Victor để chuyển điều khiển, trong khi Charlotte ở trạng thái Dormant; có thể đổi qua lại hoặc recall Victor.",
+      "Victor không thấy vết cào nhưng thấy máu rõ. Pounce vào người khỏe làm bị thương và bám; vào người đã bị thương có thể hạ gục.",
+      "Victor bám gây các hạn chế cho mục tiêu; Survivor có thể tháo hắn. Victor ngủ hoặc sau một số lần Pounce có thể bị nghiền; khi Charlotte điều khiển, Victor còn tạo vùng cảnh giới."
+    ],
+    "limits": [
+      "Victor không tự vác và Hook Survivor; vị trí Charlotte vẫn quyết định khả năng lấy Hook.",
+      "Pounce hụt có khoảng dễ bị phản công, còn vật cản cao có thể làm Victor bị trả về."
+    ],
+    "misconceptions": [
+      "Thả Victor khi Charlotte không có đường theo sau.",
+      "Pounce vội qua góc hoặc vật cản quá cao."
+    ],
+    "examples": [
+      "Ước lượng đường đi và đồng đội gần đó; ưu tiên chuyển thành Hook nếu đuổi tiếp khiến người nằm được cứu ngay.",
+      "Dùng vị trí Charlotte và thông tin hiện có; recall khi việc đuổi theo chỉ kéo bạn khỏi vùng máy."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tốc độ Victor",
+        "value": "6 m/s"
+      },
+      {
+        "label": "Tháo Victor đang bám",
+        "value": "8 giây"
+      },
+      {
+        "label": "Pounce hụt",
+        "value": "Dễ bị nghiền trong 3 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-twins",
+      "wiki-character-guide-twins",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "internalAssetNames": [
+      "Blood Bond 01"
+    ],
+    "assetId": "local.dbd.power-icon.power.twins"
+  },
+  {
+    "id": "power.trickster",
+    "killerId": "killer.trickster",
+    "name": "Showstopper",
+    "status": "partial",
+    "summary": "Showstopper ném Blades để tích Laceration. Hệ thống Style Ranks thưởng chuỗi hành động và mở Main Event tại S-Rank; đây là cơ chế hiện hành, khác cách tích Main Event cũ.",
+    "mechanics": [
+      "Vào Throw State để ném từng Blade hoặc liên tiếp; Blades nạp lại tại Locker.",
+      "Blade tích Laceration, đầy meter làm mất một Health State. Không tiếp tục trúng trong thời gian đủ dài sẽ để meter giảm; Basic Attack cũng làm giảm lượng Laceration còn lại.",
+      "Các hành động nối tiếp cho Style Points và tăng rank từ E tới S. Ở S-Rank có thể dùng Main Event để ném không giới hạn trong thời lượng của nó, rồi trở lại chu kỳ Power."
+    ],
+    "limits": [
+      "Main Event không luôn sẵn sàng và không kích hoạt được sát Hook đang có Survivor.",
+      "Vật cản cao và thời gian trong Throw State làm việc giữ góc quan trọng hơn ném thật nhiều."
+    ],
+    "misconceptions": [
+      "Dùng hướng dẫn Main Event cũ mà bỏ qua Style Ranks.",
+      "Ném liên tục vào góc không thấy Survivor."
+    ],
+    "examples": [
+      "Rời Throw State để đuổi theo hoặc đổi mục tiêu; không phung phí Blade vào tầm nhìn đã mất.",
+      "Kiểm tra điều kiện kích hoạt Main Event và vị trí người khác; đừng mặc định có thể dùng ngay tại mọi khoảng cách."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Kho Blades đầu trận",
+        "value": "36"
+      },
+      {
+        "label": "Mất một Health State",
+        "value": "6 charge Laceration"
+      },
+      {
+        "label": "Style Ranks",
+        "value": "E, D, C, B, A, S"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-trickster",
+      "wiki-character-guide-trickster",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "internalAssetNames": [
+      "Showstopper 01"
+    ],
+    "assetId": "local.dbd.power-icon.power.trickster"
+  },
+  {
+    "id": "power.artist",
+    "killerId": "killer.artist",
+    "name": "Birds of Torment",
+    "status": "partial",
+    "summary": "Birds of Torment đặt rồi phóng Dire Crows theo đường đã chọn. Đường bay gần có thể gây sát thương; sau đó quạ trở thành Swarm để dò đường và bám Survivor.",
+    "mechanics": [
+      "Tiêu token để đặt từng Dire Crow và phóng các quạ đang chờ theo Flight Path riêng.",
+      "Quạ vượt Flight Path hoặc chạm chướng ngại chuyển thành Swarm, xuyên địa hình và có thể bám Survivor.",
+      "Swarm cho thông tin vị trí của người bị bám; Swarm tiếp theo trúng người đang bị bám gây sát thương. Survivor có thể Repel hoặc vào Locker để xóa đàn quạ."
+    ],
+    "limits": [
+      "Lần Swarm bám đầu ở xa không tự tương đương một Health State.",
+      "Dire Crow đứng chờ có giới hạn tồn tại; kế hoạch đặt quạ phải tính lúc phóng."
+    ],
+    "misconceptions": [
+      "Nhầm mọi lần Swarm chạm đều gây sát thương ngay.",
+      "Bắn hết quạ vào máy không có tín hiệu."
+    ],
+    "examples": [
+      "Đặt quạ theo một đường vòng và tự ép phía còn lại; quan sát họ rời loop trước khi cam kết phóng.",
+      "Chọn giữa phóng tiếp và di chuyển tùy nhịp Repel; không giả định Aura sẽ hiện mãi."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Token cơ bản",
+        "value": "3"
+      },
+      {
+        "label": "Flight Path gây sát thương gần",
+        "value": "7,5 m"
+      },
+      {
+        "label": "Repel",
+        "value": "8 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-artist",
+      "wiki-character-guide-artist",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.artist"
+  },
+  {
+    "id": "power.dredge",
+    "killerId": "killer.dredge",
+    "name": "Reign of Darkness",
+    "status": "partial",
+    "summary": "Reign of Darkness dùng Locker để Teleport và Remnant để quay lại vị trí. Nightfall tăng khả năng di chuyển, che tín hiệu và làm Survivor khó quan sát môi trường.",
+    "mechanics": [
+      "Giữ Power tạo Remnant và vào The Gloaming; chọn Locker để Teleport bằng token hoặc hủy để trở lại Remnant còn tồn tại.",
+      "Remnant mất sau Teleport đầu hoặc khi Survivor chạm. Locker có thể bị khóa, làm Dredge thoát chậm hơn; khóa dùng hết sẽ vỡ.",
+      "Nightfall tích thụ động và nhờ tương tác Power, thương tích, Hook. Khi đầy sẽ cho Dredge Undetectable và Teleport nhanh, hồi ngắn hơn."
+    ],
+    "limits": [
+      "Trong The Gloaming không thể đánh hoặc tương tác như khi đi thường.",
+      "Mạng Locker và trạng thái khóa giới hạn điểm đến hữu ích; không thể Teleport tùy ý đến mọi vị trí."
+    ],
+    "misconceptions": [
+      "Ngồi Locker chờ mà không có tín hiệu mục tiêu.",
+      "Quên Remnant đã mất sau Teleport hoặc bị chạm."
+    ],
+    "examples": [
+      "Giữ áp lực từ phía đang đứng và đọc thời điểm họ định chạm Remnant; không quay về tự động.",
+      "Tính thêm thời gian thoát và hướng rút của Survivor; chọn đích khác nếu cửa này không còn chặn được đường."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Token Teleport",
+        "value": "3"
+      },
+      {
+        "label": "Nightfall",
+        "value": "60 giây"
+      },
+      {
+        "label": "Hồi The Gloaming",
+        "value": "10 giây ban ngày · 4 giây Nightfall"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-dredge",
+      "wiki-character-guide-dredge",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.dredge"
+  },
+  {
+    "id": "power.knight",
+    "killerId": "killer.knight",
+    "name": "Guardia Compagnia",
+    "status": "partial",
+    "summary": "Guardia Compagnia triệu hồi Guard để Patrol, Hunt Survivor hoặc thực hiện Order lên vật cản và Generator. Knight quyết định vị trí bản thân để khai thác áp lực từ Guard.",
+    "mechanics": [
+      "Chọn Guard rồi vào chế độ vẽ Patrol Path, hoặc đưa Order lên vật thể hợp lệ.",
+      "Carnifex làm Order nhanh, Assassin mạnh về tốc độ Hunt và Deep Wound, Jailer có lợi thế tuần tra và phát hiện.",
+      "Guard phát hiện sẽ mở Hunt và để Standard tại điểm phát hiện. Survivor có thể chấm dứt Hunt bằng Standard, unhook hoặc sống qua thời lượng; Knight đứng sát Guard làm Hunt tiêu hao nhanh hơn."
+    ],
+    "limits": [
+      "Không thấy trực tiếp Survivor, vết cào và máu khi đang vẽ đường.",
+      "Guard Order không được mặc định kích mọi perk yêu cầu Knight tự damage Generator."
+    ],
+    "misconceptions": [
+      "Đi sát Guard suốt Hunt.",
+      "Nhầm damage của Guard với thao tác kích mọi perk kick máy."
+    ],
+    "examples": [
+      "Đổi đường Knight để cắt lối thoát; chỉ bám theo Guard có thể khiến Hunt hết sớm mà không tạo thêm áp lực.",
+      "Knight tự damage máy để đáp ứng điều kiện perk; không gán hiệu ứng đó cho Guard Order."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Patrol Path tối đa",
+        "value": "32 m"
+      },
+      {
+        "label": "Đường cần cho Patrol",
+        "value": "Ít nhất 10 m"
+      },
+      {
+        "label": "Đứng sát Guard",
+        "value": "Trong 8 m: Hunt tiêu hao ×3"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-knight",
+      "wiki-character-guide-knight",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.skull-merchant",
+    "killerId": "killer.skull-merchant",
+    "name": "Eyes in the Sky",
+    "status": "partial",
+    "summary": "Eyes in the Sky triển khai Drone quét tuyến, tích Lock On rồi gắn Claw Trap. Radar hiển thị người có thể theo dõi để Skull Merchant chọn cách tiếp cận.",
+    "mechanics": [
+      "Đặt Drone tạo scan line xoay; từng lần phát hiện hợp lệ cộng Lock On.",
+      "Đủ Lock On gây thương tích hoặc Deep Wound tùy trạng thái và gắn Claw Trap. Người mang Trap bị quét tiếp có thể chịu Hindered và Killer Instinct.",
+      "Radar giúp xem người bị theo dõi cùng cao độ tương đối; Killer có thể thu hồi Drone hoặc đổi chiều xoay. Survivor có thể hack để vô hiệu hóa Drone."
+    ],
+    "limits": [
+      "Cúi, đứng yên hoặc các điều kiện né scan khác có thể ngăn bị phát hiện.",
+      "Radar là thông tin, không tự bảo đảm một đòn trúng hoặc giữ mục tiêu."
+    ],
+    "misconceptions": [
+      "Đặt toàn bộ Drone rồi ngừng di chuyển.",
+      "Nhầm radar là một đòn trúng được bảo đảm."
+    ],
+    "examples": [
+      "Dùng radar và hướng họ phải đi sau hack để chọn cuộc săn; đừng chỉ đợi Drone trở lại.",
+      "Tìm cầu thang hoặc lối nối phù hợp; khoảng cách trên mặt bằng không thể hiện đầy đủ đường đi."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Drone cơ bản",
+        "value": "6"
+      },
+      {
+        "label": "Đủ Lock On",
+        "value": "3 stack"
+      },
+      {
+        "label": "Pin Claw Trap",
+        "value": "45 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-skull-merchant",
+      "wiki-character-guide-skull-merchant",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.singularity",
+    "killerId": "killer.singularity",
+    "name": "Quantum Instantiation",
+    "status": "partial",
+    "summary": "Quantum Instantiation đặt Biopod để quan sát, gắn Temporal Slipstream và Teleport tới Survivor. Teleport mở Overclock để tiếp tục chase; EMP là công cụ phản kháng của Survivor.",
+    "mechanics": [
+      "Điều khiển Biopod có tầm nhìn hợp lệ để gắn Slipstream; trạng thái có thể lây giữa Survivor gần nhau.",
+      "Teleport tới mục tiêu Slipstream bằng pod hoặc bắn trực tiếp, rồi nhận Overclock cải thiện tốc độ hành động.",
+      "Chống stun hoặc phá Pallet bằng một số tương tác Power đưa Killer vào Overheat. Survivor dùng EMP để xóa Slipstream và vô hiệu hóa pod trong vùng."
+    ],
+    "limits": [
+      "Pod cần tầm nhìn và phạm vi; đặt cao nhưng bị che không tạo góc nhắm tốt.",
+      "Overclock không loại bỏ mọi đánh đổi; Overheat làm chậm và khóa thao tác pod tạm thời."
+    ],
+    "misconceptions": [
+      "Xem camera quá lâu mà không chuyển thành chase.",
+      "Cho rằng Overclock xóa mọi hình phạt từ Pallet."
+    ],
+    "examples": [
+      "Thoát để giữ chase và tìm góc thay thế; đừng ngồi chờ hồi trong khi mục tiêu đã chạy xa.",
+      "Đọc vị trí Teleport và trạng thái Overclock; nếu Pallet bị phá, tính cả giai đoạn Overheat sau đó."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Tầm tag từ pod",
+        "value": "20 m"
+      },
+      {
+        "label": "Overclock cơ bản",
+        "value": "5,7 giây"
+      },
+      {
+        "label": "EMP vô hiệu pod",
+        "value": "45 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-singularity",
+      "wiki-character-guide-singularity",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier.",
+    "assetId": "local.dbd.power-icon.power.singularity"
+  },
+  {
+    "id": "power.unknown",
+    "killerId": "killer.unknown",
+    "name": "UVX",
+    "status": "partial",
+    "summary": "UVX ném đạn nảy tạo Blast Area để gây Weakened rồi sát thương. Hallucination mở mạng Teleport nhưng có thể bị Survivor Dispel.",
+    "mechanics": [
+      "Nạp rồi phóng UVX; chạm đạn đang bay gây Hindered, còn Blast Area gây Weakened hoặc sát thương nếu mục tiêu đã Weakened.",
+      "Survivor nhìn trực tiếp Unknown đủ thời gian trong tầm có thể xóa Weakened.",
+      "Hallucination tích rồi xuất hiện theo vị trí Killer và các điều kiện sinh; Unknown có thể Teleport đến, để lại Decoy. Survivor tiếp cận để Dispel và có rủi ro nếu thao tác thất bại."
+    ],
+    "limits": [
+      "Chạm trực tiếp đạn và chạm vùng nổ là hai cơ chế riêng.",
+      "Hallucination có giới hạn số lượng, khoảng đặt và có thể bị loại bỏ; Teleport cũng cần hồi."
+    ],
+    "misconceptions": [
+      "Coi mọi chạm UVX là sát thương ngay.",
+      "Teleport đến vùng không có người hoặc mục tiêu."
+    ],
+    "examples": [
+      "Đổi góc UVX và dùng địa hình để tạo áp lực; đừng chỉ đi thẳng cho họ xóa Weakened miễn phí.",
+      "Chọn lại tuyến đi và điểm xuất hiện kế tiếp; không dựa kế hoạch phòng thủ vào một đích đã mất."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "UVX hồi cơ bản",
+        "value": "6,25 giây"
+      },
+      {
+        "label": "Hallucination tối đa",
+        "value": "4"
+      },
+      {
+        "label": "Teleport hồi cơ bản",
+        "value": "25 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-unknown",
+      "wiki-character-guide-unknown",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.houndmaster",
+    "killerId": "killer.houndmaster",
+    "name": "Scent of Blood",
+    "status": "partial",
+    "summary": "Scent of Blood điều khiển Dog theo Search hoặc Chase. Search dò người và tạo đường tăng tốc; Chase cùng Redirect đưa Dog tới Grab, để Houndmaster tiếp cận.",
+    "mechanics": [
+      "Chuyển giữa hai lệnh; Search gửi Dog tới điểm hoặc vật thể để phát hiện Survivor bằng Houndsense.",
+      "Chase phóng Dog theo hướng chọn; có thể chuyển điều khiển tạm thời để Redirect.",
+      "Dog Grab kéo và hạn chế Survivor nhưng có thể bị stun hoặc được người khác giải. Houndsense làm thay đổi hậu quả khi Survivor mất Health State."
+    ],
+    "limits": [
+      "Dog có đường đi và khả năng bị phản công; gửi lệnh không tự bảo đảm Grab hay đòn trúng.",
+      "Search Path chỉ cho lợi ích di chuyển trong điều kiện của tuyến, không phải tăng tốc thường trực."
+    ],
+    "misconceptions": [
+      "Gửi Dog xa rồi không có đường theo sau.",
+      "Cho rằng Grab luôn tương đương một đòn đánh chắc chắn."
+    ],
+    "examples": [
+      "Tiếp cận từ phía khiến Survivor khó vừa thả Pallet vừa tránh bạn; đừng đứng chờ Dog kéo xuyên địa hình.",
+      "Nếu còn cửa sổ Redirect và có góc khác, dùng nó; nếu không, giữ vị trí để tiếp tục chase cơ bản."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Dog Grab cơ bản",
+        "value": "Tối đa 8 giây"
+      },
+      {
+        "label": "Mục tiêu có Endurance",
+        "value": "Grab tối đa 2 giây"
+      },
+      {
+        "label": "Trên Search Path",
+        "value": "Có thể đạt 6 m/s"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-houndmaster",
+      "wiki-character-guide-houndmaster",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.krasue",
+    "killerId": "killer.krasue",
+    "name": "Unbodied Flesh",
+    "status": "partial",
+    "summary": "Unbodied Flesh đổi giữa Body Form và Head Form. Gland gây Leeched; Head Form dùng Flight để di chuyển và Intestinal Whip để khai thác người đã nhiễm.",
+    "mechanics": [
+      "Body Form dùng Regurgitate phóng Gland có thể nảy và tách; trúng làm đầy Leech Meter tới Leeched I.",
+      "Head Form dùng Headlong Flight tiêu charge và Intestinal Whip. Whip vừa tăng Leech Meter vừa gây sát thương nếu mục tiêu đã có Leeched.",
+      "Leeched I tiếp tục tăng thụ động lên Leeched II gây thương tích và Broken. Survivor có thể ăn Glowing Fungus để giảm meter theo thời gian."
+    ],
+    "limits": [
+      "Head Form vault Pallet thay vì basic-break Pallet đã thả như dạng cơ thể.",
+      "Flight đòi lượng charge tối thiểu và tiêu hao; Whip lên người chưa Leeched không được đánh giá như cùng một đòn gây sát thương."
+    ],
+    "misconceptions": [
+      "Quên phân biệt Whip gây charge với Whip gây sát thương trên người đã Leeched.",
+      "Bay hết charge mà không tính điểm dừng."
+    ],
+    "examples": [
+      "Tìm đường Gland hợp lệ để gây trạng thái trước, thay vì mặc định Whip đầu tiên sẽ làm họ bị thương.",
+      "Chọn vault, đổi dạng hoặc chuyển tuyến theo vị trí đối thủ; không lặp thao tác phá mà dạng này không có."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Body Form",
+        "value": "4,6 m/s"
+      },
+      {
+        "label": "Head Form",
+        "value": "4,8 m/s"
+      },
+      {
+        "label": "Headlong Flight",
+        "value": "7 m/s"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-krasue",
+      "wiki-character-guide-krasue",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  },
+  {
+    "id": "power.judgment",
+    "killerId": "killer.judgment",
+    "name": "Will of the Gods",
+    "status": "partial",
+    "summary": "Will of the Gods điều khiển rồi Cast Divine Light để gây thương tích và Heresy. Người Heretic bị hạ có thể được đưa vào Exile; hành động đó mở Zealous và thay đổi cách dùng Light.",
+    "mechanics": [
+      "Giữ Power điều khiển cột Light, Attack để Cast. Khi đang điều khiển chưa có sát thương; thời gian điều khiển ảnh hưởng pha Cast và độ trễ trước sát thương.",
+      "Divine Light trúng tạo Heresy. Heretic có hình phạt khi sửa máy và có thể bị Exile khi Dying; Shrine hỗ trợ xóa Heresy hoặc cứu người khỏi Exile.",
+      "Exile tăng Hook Stage và có Seeds of Punishment; người trong đó dùng Searcher's Pendant thu Exiled Souls. Exile hoặc Heretic Kill mở Zealous để tăng cường Divine Light."
+    ],
+    "limits": [
+      "Cast cần thực hiện trong cửa sổ điều khiển; chờ quá lâu đưa Power vào hồi.",
+      "Không tự mặc định Exile đáp ứng mọi điều kiện perk yêu cầu Hook; cần đọc từng tương tác riêng."
+    ],
+    "misconceptions": [
+      "Coi Light đang điều khiển là sát thương tức thì.",
+      "Mất cửa sổ Cast vì chỉ theo mục tiêu bằng camera."
+    ],
+    "examples": [
+      "Cast theo tuyến dự đoán mới nếu còn thời gian, hoặc chấp nhận hủy; đừng chờ quá cửa sổ và mất cả Power.",
+      "Đọc Shrine có thể dùng để cứu và tìm người còn ngoài bản đồ; đứng cạnh một vị trí không bảo đảm ngăn mọi đường cứu."
+    ],
+    "mechanicsDetails": [
+      {
+        "label": "Cửa sổ điều khiển",
+        "value": "3 giây"
+      },
+      {
+        "label": "Hồi Light cơ bản",
+        "value": "6 giây"
+      },
+      {
+        "label": "Zealous",
+        "value": "60 giây"
+      }
+    ],
+    "sourceIds": [
+      "deadbyme-profile-judgment",
+      "wiki-character-guide-judgment",
+      "patch-10-3-1"
+    ],
+    "lastVerifiedAt": "2026-12-05",
+    "verifiedVersion": "10.3.1",
+    "coverageNote": "Core mechanics and selected reference values reviewed. This is not an exhaustive list of every interaction or modifier."
+  }
+]

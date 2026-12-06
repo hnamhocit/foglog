@@ -1,0 +1,38 @@
+{
+  "name": "foglog-dbd-guide",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "db:migrate": "bun scripts/db/migrate.mjs",
+    "db:import": "bun scripts/db/import-legacy.mjs",
+    "db:validate": "bun scripts/db/validate.mjs",
+    "db:sync-generated": "bun scripts/db/sync-generated-edits.mjs",
+    "data:generate": "bun scripts/db/generate-static-data.mjs && node scripts/build-runtime-assets.mjs && node scripts/build-search-index.mjs",
+    "measure:static": "bun scripts/measure-static-performance.mjs",
+    "dev": "bun run db:migrate && bun run db:validate && bun run data:generate && bun run assets:local && bun run images:responsive && bun run db:sync-generated && bun run db:validate && bun run data:generate && bun run assets:report && astro dev",
+    "build": "bun run content:check && astro build",
+    "preview": "astro preview",
+    "content:check": "node scripts/validate-content.mjs",
+    "media:check": "node scripts/check-media-urls.mjs",
+    "routes:check": "node scripts/check-built-links.mjs",
+    "qa": "bun run db:migrate && bun run db:validate && bun run data:generate && bun run assets:local && bun run images:responsive && bun run db:sync-generated && bun run db:validate && bun run data:generate && bun run content:check && bun run assets:check && bun run db:sync-generated && bun run db:validate && bun run data:generate && bun run assets:report && bun run test && astro build && bun run routes:check",
+    "assets:report": "bun scripts/db/run-asset-task.mjs report",
+    "assets:local": "bun scripts/db/run-asset-task.mjs local",
+    "assets:runtime": "bun run data:generate",
+    "images:responsive": "node scripts/responsive-images.mjs",
+    "assets:discover": "bun scripts/db/run-asset-task.mjs discover",
+    "assets:import": "bun scripts/db/run-asset-task.mjs import",
+    "assets:sources": "bun scripts/db/run-asset-task.mjs sources",
+    "assets:template": "bun scripts/db/run-asset-task.mjs template",
+    "assets:check": "bun run images:responsive && node scripts/check-asset-pipeline.mjs && node scripts/check-responsive-images.mjs && node scripts/check-local-dbd-assets.mjs && bun run db:sync-generated && bun run db:validate && bun run data:generate",
+    "test": "bun run db:migrate && bun run data:generate && bun test"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.9",
+    "@tailwindcss/vite": "^4.1.11",
+    "astro": "7.4.14",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.11"
+  }
+}

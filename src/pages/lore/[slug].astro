@@ -1,0 +1,56 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import LoreStory from '../../components/LoreStory.jsx';
+import killers from '../../data/repositories/killers.js';
+import entries from '../../data/repositories/lore.js';
+import addons from '../../data/repositories/addons.js';
+export function getStaticPaths(){return entries.map((entry)=>({params:{slug:killers.find((killer)=>killer.id===entry.killerId)?.slug},props:{entry}}));}
+const {entry}=Astro.props; const killer=killers.find((item)=>item.id===entry.killerId);
+const relatedCharacters=(entry.relatedCharacters||[]).map((relationship)=>({
+  ...relationship,
+  character:killers.find((item)=>item.id===relationship.killerId),
+})).filter((relationship)=>relationship.character);
+const relatedAddons=(entry.relatedAddons||[]).map(({addonId,note})=>({addon:addons.find((item)=>item.id===addonId),note})).filter((item)=>item.addon);
+const title=entry.editorialTitle?`${killer.name}: ${entry.editorialTitle} | FOGLOG`:`${killer.name} Lore | FOGLOG`;
+const description=entry.shortSummary||`Tóm tắt lore của ${killer.name}, phân biệt canonical summary với diễn giải biên tập.`;
+---
+<SiteLayout title={title} description={description}>
+  <LoreStory killer={killer} entry={entry} relatedCharacters={relatedCharacters} relatedAddons={relatedAddons} />
+</SiteLayout>
+
+<script>
+  let removeProgressListeners;
+  const bindLoreProgress = () => {
+    removeProgressListeners?.();
+    const article = document.querySelector('[data-reading-article]');
+    const progress = document.querySelector('.lore-progress');
+    const fill = progress?.querySelector('[data-reading-progress]');
+    if (!article || !progress || !fill) return;
+
+    let frame = 0;
+    const update = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const bounds = article.getBoundingClientRect();
+        const travel = Math.max(1, article.scrollHeight - window.innerHeight);
+        const value = Math.max(0, Math.min(100, (-bounds.top / travel) * 100));
+        fill.style.transform = `scaleX(${value / 100})`;
+        progress.setAttribute('aria-valuenow', String(Math.round(value)));
+      });
+    };
+    const cleanup = () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+    };
+    window.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update, {passive:true});
+    update();
+    removeProgressListeners = cleanup;
+  };
+  document.addEventListener('astro:page-load', bindLoreProgress);
+  document.addEventListener('astro:before-swap', () => removeProgressListeners?.());
+  bindLoreProgress();
+</script>
